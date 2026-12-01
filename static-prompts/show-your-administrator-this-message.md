@@ -1,0 +1,1 @@
+Show your administrator this message: the MCP server '${…}' answered a hook that counts as your organization's, and Claude Code cannot confirm that your organization provided that server or that it is your own. Its answers can block an action or ask about it, but cannot approve an action or change a tool's input. ${…}

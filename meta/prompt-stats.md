@@ -1,13 +1,13 @@
-# Prompt Stats 2.1.333
+# Prompt Stats 2.1.334
 
 | Kind | Prompt | Chars | Tokens | Init | Last edit |
 |---|---|---:|---:|---|---|
-| agent | [Claude](../system-prompts/agent-prompt-claude.md) | 3862 | 940 | 2.1.332 | 2.1.333 |
-| agent | [Explore](../system-prompts/agent-prompt-explore.md) | 3973 | 955 | 2.1.332 | 2.1.333 |
-| agent | [General Purpose](../system-prompts/agent-prompt-general-purpose.md) | 3463 | 800 | 2.1.332 | 2.1.333 |
-| agent | [Plan](../system-prompts/agent-prompt-plan.md) | 4333 | 1070 | 2.1.332 | 2.1.333 |
-| agent | [Statusline Setup](../system-prompts/agent-prompt-statusline-setup.md) | 15292 | 4322 | 2.1.332 | 2.1.333 |
-| system | [Main](../system-prompts/system-prompt-main.md) | 16387 | 4123 | 2.1.332 | 2.1.333 |
+| agent | [Claude](../system-prompts/agent-prompt-claude.md) | 3862 | 940 | 2.1.332 | 2.1.334 |
+| agent | [Explore](../system-prompts/agent-prompt-explore.md) | 3973 | 955 | 2.1.332 | 2.1.334 |
+| agent | [General Purpose](../system-prompts/agent-prompt-general-purpose.md) | 3463 | 800 | 2.1.332 | 2.1.334 |
+| agent | [Plan](../system-prompts/agent-prompt-plan.md) | 4333 | 1070 | 2.1.332 | 2.1.334 |
+| agent | [Statusline Setup](../system-prompts/agent-prompt-statusline-setup.md) | 15292 | 4322 | 2.1.332 | 2.1.334 |
+| system | [Main](../system-prompts/system-prompt-main.md) | 16383 | 4123 | 2.1.332 | 2.1.334 |
 | tool | [Agent](../system-prompts/tool-description-agent.md) | 5520 | 1370 | 2.1.332 | 2.1.332 |
 | tool | [Bash](../system-prompts/tool-description-bash.md) | 3998 | 1080 | 2.1.332 | 2.1.332 |
 | tool | [Cron Create](../system-prompts/tool-description-cron-create.md) | 5252 | 1582 | 2.1.332 | 2.1.332 |

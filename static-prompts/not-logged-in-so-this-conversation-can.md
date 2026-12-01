@@ -1,0 +1,1 @@
+Not logged in, so this conversation can't be resumed. Log in to the organization it's from with claude auth login or /login, then resume it. If you are logged in, Claude Code couldn't read your login: unlock the keychain (on a Mac, security unlock-keychain) or fix access to the credentials file, then try again.

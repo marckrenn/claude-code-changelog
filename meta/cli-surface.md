@@ -3,12 +3,12 @@
 ## Summary
 
 - Commands: 58
-- Options: 133
-- Env vars: 400
+- Options: 134
+- Env vars: 403
 - Config keys: 0
 - Tools: 23
 - Skills: 13
-- Models: 223
+- Models: 224
 - Providers: 8
 
 ## Commands
@@ -165,6 +165,7 @@
 - `--betas`
 - `--callback-port`
 - `--case`
+- `--check`
 - `--chrome`
 - `--claudeai`
 - `--client-id`
@@ -301,6 +302,7 @@
 - `--betas <betas...>`
 - `--callback-port <port>`
 - `--case <glob>`
+- `--check <checks...>`
 - `--chrome`
 - `--claudeai`
 - `--client-id <clientId>`
@@ -657,8 +659,11 @@
 - `GH_ENTERPRISE_TOKEN`
 - `GH_HOST`
 - `GH_TOKEN`
+- `GIT_CEILING_DIRECTORIES`
 - `GIT_CONFIG_COUNT`
 - `GIT_CONFIG_GLOBAL`
+- `GIT_DIR`
+- `GIT_DISCOVERY_ACROSS_FILESYSTEM`
 - `GIT_SSH_COMMAND`
 - `GITHUB_ACTION_PATH`
 - `GITHUB_ACTIONS`
@@ -1056,6 +1061,7 @@ _None detected_
 - `claude-tag-troubleshoot`
 - `claude-team-lead-entry-v1`
 - `claude-test`
+- `claude-upload-`
 - `claude-vscode`
 - `claude-wt-admin-`
 - `gemini-extension.json`

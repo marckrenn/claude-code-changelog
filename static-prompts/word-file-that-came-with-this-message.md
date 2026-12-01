@@ -1,0 +1,1 @@
+The Word file that came with this message was read before your reply. The `${…}` call and result that follow are that read. You did not make it. The result shows no pictures, charts or formatting. If the answer may be in one of those, or to edit the file, open the file itself with a skill or a shell command: `${…}` does not open Word files for you.

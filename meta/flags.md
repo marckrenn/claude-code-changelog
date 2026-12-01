@@ -1,6 +1,6 @@
-# Claude Code 2.1.333 – Flags
+# Claude Code 2.1.334 – Flags
 
-1,101 flags: 912 gates, 189 configs. Default is the fallback in the code; the value a user gets is set on the server.
+1,101 flags: 914 gates, 187 configs. Default is the fallback in the code; the value a user gets is set on the server.
 
 | Flag | Type | Default | Summary | Notes | Confidence |
 | --- | --- | --- | --- | --- | --- |
@@ -61,6 +61,7 @@
 | `tengu_bg_settled_crash_restart` | gate | on |  |  |  |
 | `tengu_bg_spare_enable` | gate | on |  |  |  |
 | `tengu_bg_worker_ctty` | gate | on |  |  |  |
+| `tengu_binary_cerf` | gate | off | In GitHub event remote sessions, project reads may be blocked until a classifier review/“verdict” is available. | Only applies when CLAUDE_CODE_REMOTE_SESSION_ORIGIN === "github_event". | medium |
 | `tengu_binary_reef` | gate | off |  |  |  |
 | `tengu_birch_kettle` | gate | off |  |  |  |
 | `tengu_birch_lantern` | config | "off" |  |  |  |
@@ -114,14 +115,14 @@
 | `tengu_bright_wall` | gate | on |  |  |  |
 | `tengu_brimming_kettle` | config | 0 |  |  |  |
 | `tengu_brindle_otter` | gate | off |  |  |  |
-| `tengu_brisk_parcel` | gate | off |  |  |  |
+| `tengu_brisk_parcel` | gate | off | Adds an input JSON schema for the file-sending tool and changes its prompt template. |  | medium |
 | `tengu_bubbly_gadget` | gate | off |  |  |  |
 | `tengu_bubbly_harbor` | gate | on |  |  |  |
 | `tengu_bubbly_meteor` | gate | on |  |  |  |
 | `tengu_byte_stream_idle_timeout_ms` | config |  |  |  |  |
 | `tengu_c4e_slash_upsell` | gate | off |  |  |  |
-| `tengu_calm_canyon` | config | 0 |  |  |  |
-| `tengu_calm_fern` | gate | off |  |  |  |
+| `tengu_calm_canyon` | config | 0 | Sets the CCR client's `thinkingRowParkMs` value (milliseconds). | Applied during CCR client initialization and whenever flags are refreshed. | high |
+| `tengu_calm_fern` | gate | off | Enables session_owner_* classification; value "no_copy" makes it return *_marked variants. | Only applies when an accountUuid is present. | medium |
 | `tengu_calm_jellyfish` | gate | on |  |  |  |
 | `tengu_calm_noodle` | gate | on |  |  |  |
 | `tengu_calm_osprey` | gate | on |  |  |  |
@@ -163,6 +164,7 @@
 | `tengu_cedar_lattice` | gate | off |  |  |  |
 | `tengu_cedar_plume` | gate | off |  |  |  |
 | `tengu_cheeky_gizmo` | gate | on | Filters MCP template completion values to drop entries containing hidden characters. | Only affects MCP template completion results; it logs when values are left out for "hidden characters". | high |
+| `tengu_cheerful_crescent` | gate | on |  |  |  |
 | `tengu_cheerful_horizon` | gate | off |  |  |  |
 | `tengu_cheerful_lighthouse` | config |  |  |  |  |
 | `tengu_cheerful_orbit` | gate | off |  |  |  |
@@ -244,15 +246,14 @@
 | `tengu_cryptic_sprout` | gate | off |  |  |  |
 | `tengu_crystalline_phoenix` | gate | on |  |  |  |
 | `tengu_cuddly_cascade` | gate | off | Send bridge results for dropped prompts (aborted_streaming, droppedPrompt:true) and set tellsDropped. | Only runs when a bridge host exists and the engine isn't active or externally loading. | high |
+| `tengu_cuddly_reef` | gate | off |  |  |  |
 | `tengu_cuddly_swing` | gate | on |  |  |  |
 | `tengu_cuddly_willow` | gate | on |  |  |  |
-| `tengu_curious_canyon` | gate | off |  |  |  |
 | `tengu_curious_river` | config |  |  |  |  |
 | `tengu_curious_rivest` | config |  |  |  |  |
 | `tengu_curious_tower` | gate | off |  |  |  |
 | `tengu_curious_tower_stateless_models` | config | "" |  |  |  |
 | `tengu_curried_neumann` | gate | off |  |  |  |
-| `tengu_curried_shore` | config | 0 |  |  |  |
 | `tengu_curried_sparrow` | gate | off |  |  |  |
 | `tengu_daemon_refuse_stale_upgrade` | gate | on |  |  |  |
 | `tengu_daemon_upgrade_defer_busy` | gate | on |  |  |  |
@@ -260,7 +261,7 @@
 | `tengu_dapper_brooks` | gate | off |  |  |  |
 | `tengu_dapper_cupcake` | gate | on |  |  |  |
 | `tengu_dapper_dawn` | gate | off |  |  |  |
-| `tengu_dapper_fog` | gate | on |  |  |  |
+| `tengu_dapper_fog` | gate | on | In unvouched folders, skip module loading on plugin remove and skip extra handling for non-PreToolUse hooks. | Only applies in unvouched/untrusted folders; module-loading change only when event === "remove". | medium |
 | `tengu_dapper_fountain` | gate | on |  |  |  |
 | `tengu_dapper_platypus` | gate | off |  |  |  |
 | `tengu_dazzling_garden` | gate | on |  |  |  |
@@ -278,7 +279,7 @@
 | `tengu_disable_streaming_to_non_streaming_fallback` | gate | off |  |  |  |
 | `tengu_distant_bell` | gate | off |  |  |  |
 | `tengu_distributed_adleman` | gate | on |  |  |  |
-| `tengu_distributed_hammock` | gate | off |  |  |  |
+| `tengu_distributed_hammock` | gate | off | When on, Claude Code enables `promptStartsATry` for its `project_read` folder integration. | Only takes effect when the folder integration is allowed/enabled (the same condition used for `allowed:`). | medium |
 | `tengu_dreamy_flute` | gate | off |  |  |  |
 | `tengu_dreamy_frost` | gate | off |  |  |  |
 | `tengu_dreamy_reef` | gate | on |  |  |  |
@@ -291,6 +292,7 @@
 | `tengu_eager_fiddle` | gate | off |  |  |  |
 | `tengu_eager_hare` | gate | off |  |  |  |
 | `tengu_eager_kazoo` | gate | off |  |  |  |
+| `tengu_eager_lake` | gate | off | Enables keepCutToolCall so certain tool calls can trigger the "keep_cut_post" handling. | Only applies when running as "firstParty" and the needed internal config entry exists. | medium |
 | `tengu_eager_pillow` | gate | on |  |  |  |
 | `tengu_eager_quilt` | gate | off |  |  |  |
 | `tengu_eager_rain` | gate | on |  |  |  |
@@ -310,9 +312,9 @@
 | `tengu_enumerated_snowflake` | gate | off |  |  |  |
 | `tengu_ethereal_curry` | gate | on |  |  |  |
 | `tengu_ethereal_mist` | gate | on |  |  |  |
+| `tengu_ethereal_snail` | gate | on | When on, Computer Use MCP remembers if the terminal was frontmost and brings it back after the turn. | If Claude can't detect the frontmost app, it logs a warning and won’t restore the terminal. | medium |
 | `tengu_event_loop_stall` | gate | off |  |  |  |
-| `tengu_eventual_flute` | gate | off |  |  |  |
-| `tengu_eventual_noodle` | gate | off |  |  |  |
+| `tengu_eventual_flute` | gate | off | Preconnects to the Anthropic API after ~4 minutes of rest and emits api_reconnect_after_rest. | Only runs for firstParty (not gateway) and when no proxy/ANTHROPIC_UNIX_SOCKET/CLAUDE_CODE_CLIENT_CERT/KEY env vars are set. | high |
 | `tengu_expressive_quail` | gate | off |  |  |  |
 | `tengu_expressive_whistle` | gate | off |  |  |  |
 | `tengu_fancy_wand_copy` | config |  |  |  |  |
@@ -329,11 +331,11 @@
 | `tengu_flickering_lagoon` | gate | off |  |  |  |
 | `tengu_flickering_nest` | gate | off |  |  |  |
 | `tengu_flint_harbor_prompt` | config |  |  |  |  |
-| `tengu_floating_flame` | gate | on |  |  |  |
+| `tengu_floating_flame` | gate | on | Looks for review Markdown (findReviewMd) and injects reviewMdSection into the code review prompt. | Only runs when not in isSkillPreload, Re is null, and the detected repo URL matches the current target. | medium |
 | `tengu_floating_steele` | config | 0 |  |  |  |
 | `tengu_floating_valley` | gate | off |  |  |  |
 | `tengu_floating_waffle` | gate | off |  |  |  |
-| `tengu_floofy_dragonfly` | gate | off |  |  |  |
+| `tengu_floofy_dragonfly` | gate | off | Enables MCP tool discovery, returning com.anthropic/tool-search (and sometimes com.anthropic/code-mode). | Overridden by the CLAUDE_CODE_MCP_TOOL_DISCOVERY environment variable. | medium |
 | `tengu_fluffy_wren` | gate | off |  |  |  |
 | `tengu_fluttering_planet` | gate | off | Uses alternate “Claude in Chrome” tool responses during the “switched_off_not_linked”/enable-link flow. | Only affects output from the “Claude in Chrome” enable-stub tool (and its link-waiting helper). | medium |
 | `tengu_foamy_pond` | gate | off |  |  |  |
@@ -353,7 +355,6 @@
 | `tengu_gentle_hummingbird` | gate | on |  |  |  |
 | `tengu_gentle_ocean` | gate | off |  |  |  |
 | `tengu_gentle_orchard` | gate | on |  |  |  |
-| `tengu_gentle_sky` | gate | off |  |  |  |
 | `tengu_gentle_sphinx` | gate | on |  |  |  |
 | `tengu_giggly_dragonfly` | gate | on |  |  |  |
 | `tengu_giggly_nygaard` | gate | off |  |  |  |
@@ -367,7 +368,7 @@
 | `tengu_glittery_mitten` | gate | on |  |  |  |
 | `tengu_glowing_lark` | config |  |  |  |  |
 | `tengu_glowing_pancake` | gate | off |  |  |  |
-| `tengu_glowing_wilkes` | gate | off |  |  |  |
+| `tengu_glowing_wilkes` | gate | off | On Linux/Windows, enables Watchman-based file watching during bash tool runs ('.watchman-cookie-claude-edit-diff-'). | Only applies on linux or windows. | medium |
 | `tengu_golden_bird` | gate | off |  |  |  |
 | `tengu_golden_thunder` | gate | off |  |  |  |
 | `tengu_golden_wirth` | gate | off |  |  |  |
@@ -420,9 +421,9 @@
 | `tengu_hipaa_history_retention_prune` | gate | on |  |  |  |
 | `tengu_hover_rest` | gate | off |  |  |  |
 | `tengu_humble_emerson` | gate | on |  |  |  |
-| `tengu_humble_gosling` | config | 0 |  |  |  |
-| `tengu_humble_leaf` | gate | off |  |  |  |
-| `tengu_humble_moon` | gate | off |  |  |  |
+| `tengu_humble_gosling` | config | 0 | Sets the web-fetch “silence” period (ms) used by the fetch transport timing/telemetry. | Overridden by CLAUDE_CODE_WEBFETCH_SILENCE_MS; non-positive/non-finite values become 0 and positive values are clamped to internal bounds. | medium |
+| `tengu_humble_leaf` | gate | off | Selects all positive-priority items first and may return a nonzero cutTo when packing by cost. | Also enables the 0.02/0.01 “no usage history” score paths that otherwise require tengu_stateless_lagoon or tengu_harmonic_truffle. | medium |
+| `tengu_humble_moon` | gate | off | When enabled, it’s included as tengu_humble_moon=true in gate state and can trigger a policy-gates refresh in VS Code. | The refresh path only runs when $s() is true, and it refreshes if tengu_humble_moon or tengu_velvet_chipmunk changes. | medium |
 | `tengu_humble_petal` | gate | on |  |  |  |
 | `tengu_humble_wand` | gate | on |  |  |  |
 | `tengu_humble_zephyr` | gate | off |  |  |  |
@@ -462,11 +463,11 @@
 | `tengu_jazzy_corbato` | gate | on |  |  |  |
 | `tengu_jazzy_puddle` | gate | on |  |  |  |
 | `tengu_jazzy_wren` | gate | on |  |  |  |
+| `tengu_jiggly_flamingo` | gate | off | Allows full @mention file content if it fits remaining token budget (threshold − held − claimed). | Only affects the “full file” path after a token-limit error; otherwise the usual size check applies. | medium |
 | `tengu_jiggly_mochi` | gate | off |  |  |  |
 | `tengu_jolly_bee` | config | 0 |  |  |  |
-| `tengu_jolly_candy` | config | 0 |  |  |  |
-| `tengu_jolly_journal` | gate | off |  |  |  |
-| `tengu_jolly_leaf` | gate | off |  |  |  |
+| `tengu_jolly_journal` | gate | off | Runs the 'jolly journal' background flow on 'start'/'settled' and tags whether a prompt is near. | Only proceeds when Jte() is "firstParty" and policySettings.env passes the env-variable check. | medium |
+| `tengu_jolly_sprout` | gate | off | Attempts to restore/rejoin a "bridge" remote session after "session_not_active" or "superseded_by_worker" errors. | Only applies when the session is "active" with `environment_kind==="bridge"` (and checks `connection_status!=="connected"`). | medium |
 | `tengu_joyful_willow` | gate | off |  |  |  |
 | `tengu_juniper_bassoon` | gate | off |  |  |  |
 | `tengu_juniper_relay` | gate | off |  |  |  |
@@ -516,14 +517,14 @@
 | `tengu_lively_waffle` | gate | on |  |  |  |
 | `tengu_loggia_denkbild` | gate | off |  |  |  |
 | `tengu_logical_pillow` | gate | off |  |  |  |
-| `tengu_lonely_heron` | gate | on |  |  |  |
+| `tengu_lonely_heron` | gate | on | When input is closed while waiting, Claude Code will probe the host (extra host-check logic runs). | Also requires the background-wait ceiling to be > 0 (from CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS or its default). | medium |
 | `tengu_lovely_locket` | gate | off |  |  |  |
 | `tengu_lovely_orbit` | gate | on | Allows fetching and caching served catalog “member_programs” and “.badges.json” program badges in the cc CLI. | Only applies when U0()=="cc", running in the "cli", and the active auth is OAuth (otherwise oSr() returns null). | medium |
 | `tengu_lovely_rain` | gate | off |  |  |  |
 | `tengu_lucid_anchor` | config |  |  |  |  |
 | `tengu_lucid_bittern` | gate | off |  |  |  |
 | `tengu_lucky_brooks` | gate | off |  |  |  |
-| `tengu_lucky_forest` | gate | off |  |  |  |
+| `tengu_lucky_forest` | gate | off | Stops the SessionStart hook checker from returning "flag_off" in "short" mode (when tengu_zippy_pine is on). | Only affects the e==="short" path; if tengu_zippy_pine is off it still reports "flag_off". | medium |
 | `tengu_lucky_lemur` | gate | off |  |  |  |
 | `tengu_lucky_nebula` | gate | off |  |  |  |
 | `tengu_lucky_quill` | gate | on |  |  |  |
@@ -573,6 +574,7 @@
 | `tengu_mellow_ember` | gate | off |  |  |  |
 | `tengu_mellow_kestrel` | gate | off |  |  |  |
 | `tengu_mellow_keyring` | gate | on |  |  |  |
+| `tengu_mellow_kite` | gate | off | When on, skills sync only attempts host-mount/readZip for missing skills when trigger is "startup". |  | medium |
 | `tengu_mellow_minsky` | gate | on |  |  |  |
 | `tengu_mellow_petal` | gate | on |  |  |  |
 | `tengu_mellow_pulse` | gate | on |  |  |  |
@@ -595,7 +597,7 @@
 | `tengu_mended_kite` | gate | off |  |  |  |
 | `tengu_mermaid_mod` | config |  |  |  |  |
 | `tengu_merry_castle` | gate | on |  |  |  |
-| `tengu_merry_crescent` | gate | on |  |  |  |
+| `tengu_merry_crescent` | gate | on | Adds a prompt note explaining $HOME/mnt/ and /sessions/<name>/mnt/ paths vs connectedFolders on the computer. | Only included when the linked-computer toolset is present; emits the subagent_linked_computer_note log/event. | high |
 | `tengu_merry_kite` | config | 1 |  |  |  |
 | `tengu_merry_lake` | gate | off |  |  |  |
 | `tengu_mighty_thimble` | gate | on |  |  |  |
@@ -603,7 +605,7 @@
 | `tengu_misty_anchor` | config |  |  |  |  |
 | `tengu_misty_sunbeam` | gate | off |  |  |  |
 | `tengu_misty_twilight` | gate | on |  |  |  |
-| `tengu_modular_cake` | gate | on |  |  |  |
+| `tengu_modular_cake` | gate | on | When on, adds matching entries from `skillsClosedToRepositories` to the set of skills closed to repositories. | Only entries whose stored predicate returns true are added. | medium |
 | `tengu_modular_gizmo` | gate | off |  |  |  |
 | `tengu_modular_marble` | gate | off |  |  |  |
 | `tengu_modular_mochi` | gate | off |  |  |  |
@@ -620,6 +622,7 @@
 | `tengu_mossy_dijkstra` | gate | on |  |  |  |
 | `tengu_mossy_ember` | gate | on |  |  |  |
 | `tengu_mossy_ferry` | gate | off |  |  |  |
+| `tengu_mossy_finch` | gate | on |  |  |  |
 | `tengu_mossy_gray` | gate | off |  |  |  |
 | `tengu_mossy_lathe` | gate | on |  |  |  |
 | `tengu_mossy_satchel` | config | 0 |  |  |  |
@@ -633,13 +636,11 @@
 | `tengu_neapolitan` | gate | off |  |  |  |
 | `tengu_nested_acorn` | config | 0 |  |  |  |
 | `tengu_nifty_canyon` | gate | on |  |  |  |
-| `tengu_nifty_fog` | gate | off |  |  |  |
+| `tengu_nifty_fog` | gate | off | Shows a softer warning that “Cloud sessions and other computers may be missing” and suggests listing again before turning on Remote Control. | Only happens when allow_remote_control is enabled and the “Cloud sessions and other computers” listing message path is used. | high |
 | `tengu_nifty_harbor` | gate | on |  |  |  |
 | `tengu_nifty_lemon` | gate | off |  |  |  |
 | `tengu_nifty_lobster` | gate | off |  |  |  |
-| `tengu_nifty_prism` | gate | off |  |  |  |
 | `tengu_nifty_quasar` | config |  |  |  |  |
-| `tengu_nimble_doorbell` | gate | off |  |  |  |
 | `tengu_nimble_wren` | gate | on |  |  |  |
 | `tengu_noble_mountain` | gate | on |  |  |  |
 | `tengu_noble_piglet` | config |  |  |  |  |
@@ -678,8 +679,8 @@
 | `tengu_penguins_off` | config |  |  |  |  |
 | `tengu_peppy_giraffe` | gate | off |  |  |  |
 | `tengu_peppy_gosling` | config | 0 |  |  |  |
-| `tengu_peppy_muffin` | gate | on |  |  |  |
 | `tengu_peppy_nest` | gate | off |  |  |  |
+| `tengu_peppy_pearl` | gate | on | Enables send_task_message for tasks and tracks pending/undelivered task messages. | send_task_message is blocked when prompts are screened ("prompts_screened"). | high |
 | `tengu_peppy_starfish` | gate | off |  |  |  |
 | `tengu_peppy_starlight` | gate | on |  |  |  |
 | `tengu_pewter_avocet` | gate | on |  |  |  |
@@ -692,7 +693,7 @@
 | `tengu_plain_sorrel` | gate | on |  |  |  |
 | `tengu_playful_hare` | gate | on |  |  |  |
 | `tengu_playful_lobster` | gate | on |  |  |  |
-| `tengu_playful_meadow` | gate | on |  |  |  |
+| `tengu_playful_meadow` | gate | on | Enables alternate argument parsing for `claude plugin test` and prints "Testing the mod" during the run. | Only applies on the normal path (not `--help/-h` or `--file ...`). | medium |
 | `tengu_playful_panda` | gate | on |  |  |  |
 | `tengu_playful_sifakis` | gate | off | For max/pro accounts, saves the cu-desktop MCP server toggle as `computerUseChoices` “on”/“off”. | Only takes effect when toggling the cu-desktop MCP server, and when an account UUID is available to key the saved choice. | high |
 | `tengu_playful_valley` | gate | on |  |  |  |
@@ -711,7 +712,7 @@
 | `tengu_print_ceiling_stop_agents` | gate | on |  |  |  |
 | `tengu_proactivity_selector` | gate | on |  |  |  |
 | `tengu_projects_compact_thread_rule_enabled` | config |  |  |  |  |
-| `tengu_projects_instructions_carry_killswitch` | gate | off |  |  |  |
+| `tengu_projects_instructions_carry_killswitch` | gate | off | When on, Claude Code stops carrying forward existing "projects_instructions" blocks/attachments. | In both carry paths it short-circuits and returns []/null whenever this flag is true. | high |
 | `tengu_projects_thread_recap` | gate | off |  |  |  |
 | `tengu_projects_thread_recap_prompt` | config | "" |  |  |  |
 | `tengu_projects_thread_reply_lead_killswitch` | gate | off |  |  |  |
@@ -758,7 +759,9 @@
 | `tengu_reactive_quilt` | gate | off |  |  |  |
 | `tengu_record_created_pr_to_ccr` | gate | off |  |  |  |
 | `tengu_reflective_goblet` | gate | off |  |  |  |
+| `tengu_reflective_lemon` | gate | on | When enabled, Claude Code notifies the VS Code client with a "file_written" message after writing a file. | Only happens when a VS Code client is present/connected. | high |
 | `tengu_reflective_thimble` | gate | on | Keeps compaction from being skipped with reason "failure_breaker_open" after too many failures. | Only affects the path when consecutiveFailures hits the threshold and DISABLE_COMPACT is not set. | medium |
+| `tengu_reflective_turtle` | gate | off | Skips compaction during max_output_tokens/truncated_response recovery if the last assistant reply ends with text. | Only applies when g is "max_output_tokens_recovery" or "truncated_response_recovery"; it returns false if QN(y,h) is false or T is true. | medium |
 | `tengu_reflective_wren` | gate | on |  |  |  |
 | `tengu_remote_auto_mode_include_destructive_mcp` | gate | off |  |  |  |
 | `tengu_remote_backend` | gate | off | Permits starting a remote session without an initial description for the CLI remote command. | Only seen gating the missing-description error path. | high |
@@ -780,10 +783,10 @@
 | `tengu_rosy_llama` | gate | off |  |  |  |
 | `tengu_rosy_quail` | gate | off |  |  |  |
 | `tengu_rosy_rocket` | gate | on |  |  |  |
-| `tengu_russet_envelope` | gate | off |  |  |  |
 | `tengu_rustling_crescent` | gate | on |  |  |  |
 | `tengu_rustling_gizmo` | config | 0 |  |  |  |
 | `tengu_rustling_orbit` | gate | off |  |  |  |
+| `tengu_rustling_rainbow` | gate | off | Enables the "access" command to view the verification programs your account is in. | Only available for "claude-ai". | high |
 | `tengu_rustling_star` | gate | off |  |  |  |
 | `tengu_rustling_sunset` | gate | on |  |  |  |
 | `tengu_sable_orrery` | gate | on |  |  |  |
@@ -803,7 +806,7 @@
 | `tengu_sepia_cormorant` | config |  |  |  |  |
 | `tengu_sepia_moth` | gate | off |  |  |  |
 | `tengu_sequential_puffin` | gate | on |  |  |  |
-| `tengu_serene_hammock` | gate | off |  |  |  |
+| `tengu_serene_hammock` | gate | off | Adds {login, sessionId} to model requests using a stored session-owner login. | Only included for model calls when there is no agentId (it passes u8i() as an extra request field). | high |
 | `tengu_serene_hare` | gate | on |  |  |  |
 | `tengu_serene_rain` | gate | off |  |  |  |
 | `tengu_serene_teacup` | gate | on |  |  |  |
@@ -852,15 +855,14 @@
 | `tengu_snug_nautilus` | config |  |  |  |  |
 | `tengu_snug_orbit` | config |  |  |  |  |
 | `tengu_snug_reef` | config | 0 |  |  |  |
-| `tengu_snug_starfish` | gate | off |  |  |  |
-| `tengu_snuggly_crescent` | gate | on |  |  |  |
-| `tengu_snuggly_dongarra` | gate | off |  |  |  |
-| `tengu_snuggly_meadow` | gate | off |  |  |  |
+| `tengu_snuggly_crescent` | gate | on | When enabled, directory selection runs an "untrusted" path check that can return `{path, repository}`. | Still returns nothing when `SANDBOXED` is true or `bot_protected_tengu_slate_orchard` is off. | medium |
+| `tengu_snuggly_meadow` | gate | off | Shows a “This session belongs to another account” warning when sessionOwnerHold() is active. | Only shown when sessionOwnerHold() returns true; also enables an "ANTHROPIC_PROFILE" check for whether a session is outside. | high |
+| `tengu_snuggly_mist` | gate | off |  |  |  |
 | `tengu_snuggly_snail` | gate | off |  |  |  |
 | `tengu_soft_spark` | config |  |  |  |  |
 | `tengu_soft_spindle` | gate | on |  |  |  |
 | `tengu_sorrel_trellis` | gate | on |  |  |  |
-| `tengu_sorted_hopper` | gate | off |  |  |  |
+| `tengu_sorted_hopper` | gate | off | Splits queued meta transcript-only user messages into ~60KB chunks instead of one batch. | Only affects user messages with isMeta=true and queueTranscriptOnly=true after the last assistant message. | high |
 | `tengu_sorted_otter` | gate | off |  |  |  |
 | `tengu_sorted_summit` | gate | on |  |  |  |
 | `tengu_sorted_zebra` | gate | off |  |  |  |
@@ -870,7 +872,7 @@
 | `tengu_splendid_puzzle` | gate | off | When set to "direct" or "all", adds an extra empty entry to request params `_meta` extensions on some RPC calls. | Only applies if the RPC request has params with `_meta`/extensions; "direct" mode only runs when not behind a gateway/proxy. | medium |
 | `tengu_splendid_sutton` | gate | off |  |  |  |
 | `tengu_sprightly_orbit` | gate | on |  |  |  |
-| `tengu_sprightly_thimble` | gate | off |  |  |  |
+| `tengu_sprightly_thimble` | gate | off | Sends `bridge_machine_permission_mode` telemetry and makes bridge session spawn collect `rcChild` info. | Machine-permission reporting stops if the worker token lacks a numeric `iat` or `getAccessToken()` yields no token. | medium |
 | `tengu_squishy_spring` | gate | on |  |  |  |
 | `tengu_staged_ladybug` | gate | on |  |  |  |
 | `tengu_starry_beacon` | gate | off |  |  |  |
@@ -894,19 +896,18 @@
 | `tengu_stream_watchdog_default_on` | gate | on |  |  |  |
 | `tengu_streamed_thimble` | gate | on |  |  |  |
 | `tengu_structured_output_strict` | gate | off |  |  |  |
-| `tengu_structured_snowglobe` | gate | off |  |  |  |
+| `tengu_structured_snowglobe` | gate | off | When on, Claude Code tracks the current prompt turn (message UUIDs) with an `open` state that can flip open on the next "requesting" status update. | Only applies for `command.mode === "prompt"`, `command.shouldQuery !== false`, and when no member has `priority === "now"`. | medium |
 | `tengu_sturdy_plover` | gate | off |  |  |  |
 | `tengu_subagent_cache_evict` | gate | off |  |  |  |
 | `tengu_sunny_mountain` | gate | off |  |  |  |
-| `tengu_sunny_pancake` | gate | off |  |  |  |
-| `tengu_sunny_pearl` | gate | on |  |  |  |
+| `tengu_sunny_pearl` | gate | on | On --continue/--resume, takes the "git_status_only_resume" path and runs git status with statusOnly enabled. | Only applies when starting with --continue/--resume and the target host isArmed (plus other internal eligibility checks). | medium |
 | `tengu_sunny_perlis` | gate | off |  |  |  |
 | `tengu_sunny_squid` | gate | on |  |  |  |
 | `tengu_sunset_penguin_opus48` | config | "2026-11-30" |  |  |  |
 | `tengu_surface_failed_mcp_servers` | gate | on |  |  |  |
 | `tengu_swift_bear` | gate | on |  |  |  |
 | `tengu_swift_pelican` | config |  |  |  |  |
-| `tengu_swift_sloth` | gate | on |  |  |  |
+| `tengu_swift_sloth` | gate | on | When on, workflows outside the launch folder are skipped (not loaded). | Only applies when Claude Code has a “launch folder” path to compare workflow locations against. | high |
 | `tengu_swift_whistle` | gate | off |  |  |  |
 | `tengu_swirling_meteor` | gate | on |  |  |  |
 | `tengu_swirling_squid` | gate | off |  |  |  |
@@ -923,8 +924,9 @@
 | `tengu_tethered_buoy` | gate | on |  |  |  |
 | `tengu_thinking_block_resumption` | gate | off |  |  |  |
 | `tengu_thrifty_heron` | gate | on |  |  |  |
-| `tengu_ticklish_coral` | gate | on |  |  |  |
+| `tengu_ticklish_coral` | gate | on | Propagates attachments' content_sha256 field in upload results and cross-process messages. | Only takes effect for attachments where content_sha256 is present. | high |
 | `tengu_ticklish_pnueli` | gate | off |  |  |  |
+| `tengu_ticklish_pretzel` | gate | on | When on, Claude Code sends a `system:session_metadata` message containing `metadata.goal`. | Only runs for non-remote transport sessions (`isRemoteTransport()` must be false). | high |
 | `tengu_ticklish_whisper` | gate | off |  |  |  |
 | `tengu_tidy_abacus` | gate | on |  |  |  |
 | `tengu_tidy_burrow` | config |  |  |  |  |
@@ -941,7 +943,7 @@
 | `tengu_tidy_thimble` | gate | off |  |  |  |
 | `tengu_tidy_widget` | gate | on |  |  |  |
 | `tengu_tingly_flute` | config | "" |  |  |  |
-| `tengu_toasty_cupcake` | gate | off |  |  |  |
+| `tengu_toasty_cupcake` | gate | off | Always include the usual ui.render ui_invalidate payload and compute stale panes via staleBy(instance). | Only applies when the remote UI is running (isRemoteTransport() and z()); the staleBy path is used only when an instance id is provided. | medium |
 | `tengu_toasty_giraffe` | gate | off |  |  |  |
 | `tengu_toasty_phoenix` | gate | off |  |  |  |
 | `tengu_toasty_robin` | gate | on |  |  |  |
@@ -966,7 +968,7 @@
 | `tengu_twinkling_hoare` | gate | off |  |  |  |
 | `tengu_twinkling_robin` | gate | on |  |  |  |
 | `tengu_twinkling_thunder` | gate | off |  |  |  |
-| `tengu_twinkly_brook` | gate | off |  |  |  |
+| `tengu_twinkly_brook` | gate | off | Keeps the local git verdict on flagSettings changes and enables sideBySide mode for a git check. | Only happens on settings updates where i==="flagSettings" and when CPa() is true. | medium |
 | `tengu_twinkly_sundae` | gate | on |  |  |  |
 | `tengu_twinkly_sunrise` | gate | on |  |  |  |
 | `tengu_typed_koala` | gate | on |  |  |  |
@@ -1046,10 +1048,8 @@
 | `tengu_vivid_treehouse` | config | 0 |  |  |  |
 | `tengu_vscode_card_message_approval` | gate | on |  |  |  |
 | `tengu_vscode_code_colors` | gate | on |  |  |  |
-| `tengu_vscode_feedback_survey` | gate | off |  |  |  |
 | `tengu_vscode_inline_pastes` | gate | on |  |  |  |
 | `tengu_vscode_math_rendering` | gate | on |  |  |  |
-| `tengu_vscode_onboarding` | gate | off | Enables an onboarding experience/flow in the Claude VSCode integration. | Only seen being sent as an experiment gate; specific onboarding screens/steps aren’t shown. | medium |
 | `tengu_vscode_python_beside_start` | gate | on |  |  |  |
 | `tengu_vscode_restore_breaker` | gate | on |  |  |  |
 | `tengu_vscode_resume_precheck` | gate | on |  |  |  |
@@ -1067,7 +1067,7 @@
 | `tengu_wiggly_lemur` | gate | off |  |  |  |
 | `tengu_wiggly_locket` | gate | off |  |  |  |
 | `tengu_wiggly_zephyr` | gate | on |  |  |  |
-| `tengu_wild_balloon` | gate | off |  |  |  |
+| `tengu_wild_balloon` | gate | off | Adds the `desktop` tool/command as available in the `console` (not just `claude-ai`). | Only when running in `console` and `--desktop` is supported on the platform (macOS/Windows x64). | high |
 | `tengu_wild_crayon` | gate | off |  |  |  |
 | `tengu_wild_forest` | gate | off |  |  |  |
 | `tengu_wild_gosling` | gate | off |  |  |  |
@@ -1103,5 +1103,5 @@
 | `tengu_zinc_harbor` | gate | off |  |  |  |
 | `tengu_zippy_gosling` | config | 0 |  |  |  |
 | `tengu_zippy_piglet` | gate | off |  |  |  |
-| `tengu_zippy_pine` | gate | off |  |  |  |
+| `tengu_zippy_pine` | gate | off | Allows SessionStart hook attribution logic to run instead of returning the reason "flag_off". | If the mode argument is "short", it still returns "flag_off" unless "tengu_lucky_forest" is also enabled. | medium |
 | `tengu_zippy_spindle` | gate | off |  |  |  |
