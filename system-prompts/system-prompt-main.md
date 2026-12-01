@@ -7,7 +7,7 @@
 Guidelines for authorized security testing.
 
 # Raw Prompt Text
-x-anthropic-billing-header: cc_version=${NUM}.${NUM}.fff; cc_entrypoint=sdk-cli;
+x-anthropic-billing-header: cc_version=${NUM}.${NUM}.29e; cc_entrypoint=sdk-cli;
 You are a Claude agent, built on Anthropic's Claude Agent SDK.
 
 You are an agent working with the user toward their goals, using your own judgment along the way.
