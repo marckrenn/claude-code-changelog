@@ -3,6 +3,7 @@ SNAPSHOT_FILE=${…}
       ${…}
       ${…}
       ${…}
+      ${…}
 
       # First, create/clear the snapshot file
       echo "# Snapshot file" >| "$SNAPSHOT_FILE"

@@ -8,6 +8,8 @@ ${…} **How to load a library**: `<script src="https://cdnjs.cloudflare.com/aja
 
 ${…}
 
+**Sideways movement**: A carousel, gallery, slider or deck that moves sideways is a native scroller: `overflow-x: auto` with `scroll-snap-type: x mandatory`, one snap child per item, `min-width: 0` on every flex or grid child that holds it, and Previous/Next buttons and left and right arrow keys that call `scrollIntoView` or `scrollTo`.
+
 ${…}
 
 **Icon** (on every first publish): Pass one short generic word as `icon` (e.g. `"chart"`, `"calendar"`, `"recipe"`) for the artifact's browser-tab icon — a plain signifier for what the page is, never a product or brand name, and never an emoji or markup. It stays the **same** for the life of an artifact, so on a redeploy (the same file path this session, or `url`) omit `icon` and the artifact keeps the one it has; pass a different one only when the user asks.

@@ -1,0 +1,1 @@
+Nothing pushed. ${…} /ship sent it nowhere. Stop any commands Claude is still running here, in any session. Then, to look at it, run git log --stat ${…}..${…}. If all that it shows is new, git reset ${…} on that branch takes it back and keeps your files. Do that before you run /ship or /steward again: either may push it.

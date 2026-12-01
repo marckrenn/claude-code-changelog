@@ -1,6 +1,6 @@
-# Claude Code 2.1.332 – Flags
+# Claude Code 2.1.333 – Flags
 
-1,072 flags: 879 gates, 193 configs. Default is the fallback in the code; the value a user gets is set on the server.
+1,101 flags: 912 gates, 189 configs. Default is the fallback in the code; the value a user gets is set on the server.
 
 | Flag | Type | Default | Summary | Notes | Confidence |
 | --- | --- | --- | --- | --- | --- |
@@ -9,6 +9,7 @@
 | `cai_proud_planet` | gate | off |  |  |  |
 | `tengu-model-error-overrides` | config |  |  |  |  |
 | `tengu-off-switch` | config |  |  |  |  |
+| `tengu_abstract_lake` | gate | on |  |  |  |
 | `tengu_abundant_thunder` | gate | on |  |  |  |
 | `tengu_abundant_trinket` | gate | on |  |  |  |
 | `tengu_agents_md_mod` | config |  |  |  |  |
@@ -17,8 +18,6 @@
 | `tengu_agile_waffle` | gate | off |  |  |  |
 | `tengu_alder_compass` | gate | off |  |  |  |
 | `tengu_amber_anchor` | gate | off |  |  |  |
-| `tengu_amber_doorbell` | gate | off |  |  |  |
-| `tengu_amber_ferry` | gate | off |  |  |  |
 | `tengu_amber_flint` | gate | on |  |  |  |
 | `tengu_amber_kestrel` | gate | off |  |  |  |
 | `tengu_amber_larch` | gate | on |  |  |  |
@@ -115,12 +114,14 @@
 | `tengu_bright_wall` | gate | on |  |  |  |
 | `tengu_brimming_kettle` | config | 0 |  |  |  |
 | `tengu_brindle_otter` | gate | off |  |  |  |
-| `tengu_brisk_acorn` | config | 0 |  |  |  |
+| `tengu_brisk_parcel` | gate | off |  |  |  |
 | `tengu_bubbly_gadget` | gate | off |  |  |  |
 | `tengu_bubbly_harbor` | gate | on |  |  |  |
 | `tengu_bubbly_meteor` | gate | on |  |  |  |
 | `tengu_byte_stream_idle_timeout_ms` | config |  |  |  |  |
 | `tengu_c4e_slash_upsell` | gate | off |  |  |  |
+| `tengu_calm_canyon` | config | 0 |  |  |  |
+| `tengu_calm_fern` | gate | off |  |  |  |
 | `tengu_calm_jellyfish` | gate | on |  |  |  |
 | `tengu_calm_noodle` | gate | on |  |  |  |
 | `tengu_calm_osprey` | gate | on |  |  |  |
@@ -130,8 +131,6 @@
 | `tengu_calm_whale` | gate | on |  |  |  |
 | `tengu_canary` | config |  |  |  |  |
 | `tengu_candid_heron` | gate | on |  |  |  |
-| `tengu_candid_lantern` | gate | off |  |  |  |
-| `tengu_candid_ledger` | gate | off |  |  |  |
 | `tengu_ccr_bridge` | gate |  | Enables the Tengu CCR bridge for Claude Code, with an optional minimum bridge version check. | Only gate checks and a min-version config are visible; what the bridge does beyond enabling is not shown. | medium |
 | `tengu_ccr_bundle_max_bytes` | config |  |  |  |  |
 | `tengu_ccr_bundle_seed_enabled` | gate |  | Enables seeding a CCR bundle for remote sessions when repo/env gate is set | Also influenced by CCR_FORCE_BUNDLE and CCR_ENABLE_BUNDLE env vars and various git/GitHub checks. | high |
@@ -234,9 +233,10 @@
 | `tengu_cozy_dusk` | config |  |  |  |  |
 | `tengu_cozy_eagle` | gate | on |  |  |  |
 | `tengu_cozy_fern` | gate | off |  |  |  |
-| `tengu_cozy_hamming` | gate | off |  |  |  |
+| `tengu_cozy_glade` | gate | on |  |  |  |
 | `tengu_cozy_kite` | gate | off |  |  |  |
 | `tengu_cozy_sparkle` | gate | off |  |  |  |
+| `tengu_cozy_storm` | gate | off |  |  |  |
 | `tengu_crimson_vector` | gate | off |  |  |  |
 | `tengu_crispy_flame` | gate | off |  |  |  |
 | `tengu_crispy_glade` | config | 0 |  |  |  |
@@ -260,6 +260,7 @@
 | `tengu_dapper_brooks` | gate | off |  |  |  |
 | `tengu_dapper_cupcake` | gate | on |  |  |  |
 | `tengu_dapper_dawn` | gate | off |  |  |  |
+| `tengu_dapper_fog` | gate | on |  |  |  |
 | `tengu_dapper_fountain` | gate | on |  |  |  |
 | `tengu_dapper_platypus` | gate | off |  |  |  |
 | `tengu_dazzling_garden` | gate | on |  |  |  |
@@ -277,6 +278,7 @@
 | `tengu_disable_streaming_to_non_streaming_fallback` | gate | off |  |  |  |
 | `tengu_distant_bell` | gate | off |  |  |  |
 | `tengu_distributed_adleman` | gate | on |  |  |  |
+| `tengu_distributed_hammock` | gate | off |  |  |  |
 | `tengu_dreamy_flute` | gate | off |  |  |  |
 | `tengu_dreamy_frost` | gate | off |  |  |  |
 | `tengu_dreamy_reef` | gate | on |  |  |  |
@@ -309,6 +311,7 @@
 | `tengu_ethereal_curry` | gate | on |  |  |  |
 | `tengu_ethereal_mist` | gate | on |  |  |  |
 | `tengu_event_loop_stall` | gate | off |  |  |  |
+| `tengu_eventual_flute` | gate | off |  |  |  |
 | `tengu_eventual_noodle` | gate | off |  |  |  |
 | `tengu_expressive_quail` | gate | off |  |  |  |
 | `tengu_expressive_whistle` | gate | off |  |  |  |
@@ -326,14 +329,15 @@
 | `tengu_flickering_lagoon` | gate | off |  |  |  |
 | `tengu_flickering_nest` | gate | off |  |  |  |
 | `tengu_flint_harbor_prompt` | config |  |  |  |  |
+| `tengu_floating_flame` | gate | on |  |  |  |
 | `tengu_floating_steele` | config | 0 |  |  |  |
 | `tengu_floating_valley` | gate | off |  |  |  |
 | `tengu_floating_waffle` | gate | off |  |  |  |
+| `tengu_floofy_dragonfly` | gate | off |  |  |  |
 | `tengu_fluffy_wren` | gate | off |  |  |  |
 | `tengu_fluttering_planet` | gate | off | Uses alternate “Claude in Chrome” tool responses during the “switched_off_not_linked”/enable-link flow. | Only affects output from the “Claude in Chrome” enable-stub tool (and its link-waiting helper). | medium |
 | `tengu_foamy_pond` | gate | off |  |  |  |
 | `tengu_foamy_treehouse` | gate | off |  |  |  |
-| `tengu_folded_sail` | gate | off |  |  |  |
 | `tengu_framed_osprey` | gate | off |  |  |  |
 | `tengu_fresh_heron` | config |  |  |  |  |
 | `tengu_functional_island` | gate | off |  |  |  |
@@ -345,7 +349,6 @@
 | `tengu_generic_ember` | gate | off |  |  |  |
 | `tengu_generic_papert` | config |  |  |  |  |
 | `tengu_generic_yao` | gate | on |  |  |  |
-| `tengu_gentle_anchor` | gate | on |  |  |  |
 | `tengu_gentle_brooks` | gate | on |  |  |  |
 | `tengu_gentle_hummingbird` | gate | on |  |  |  |
 | `tengu_gentle_ocean` | gate | off |  |  |  |
@@ -356,6 +359,7 @@
 | `tengu_giggly_nygaard` | gate | off |  |  |  |
 | `tengu_gleaming_fair_reuse` | gate | off |  |  |  |
 | `tengu_gleaming_spring` | gate | off |  |  |  |
+| `tengu_gleaming_whistle` | gate | off |  |  |  |
 | `tengu_glimmering_firefly` | gate | off |  |  |  |
 | `tengu_glimmering_glade` | gate | on |  |  |  |
 | `tengu_glistening_mountain` | gate | off |  |  |  |
@@ -363,6 +367,7 @@
 | `tengu_glittery_mitten` | gate | on |  |  |  |
 | `tengu_glowing_lark` | config |  |  |  |  |
 | `tengu_glowing_pancake` | gate | off |  |  |  |
+| `tengu_glowing_wilkes` | gate | off |  |  |  |
 | `tengu_golden_bird` | gate | off |  |  |  |
 | `tengu_golden_thunder` | gate | off |  |  |  |
 | `tengu_golden_wirth` | gate | off |  |  |  |
@@ -372,7 +377,6 @@
 | `tengu_gorse_sill` | gate | off |  |  |  |
 | `tengu_graceful_cake` | gate | on |  |  |  |
 | `tengu_graceful_pudding` | gate | on |  |  |  |
-| `tengu_graceful_quilt` | config |  |  |  |  |
 | `tengu_gravel_chorus` | gate | on |  |  |  |
 | `tengu_greedy_crane` | gate | on |  |  |  |
 | `tengu_groovy_dongarra` | config |  |  |  |  |
@@ -416,6 +420,9 @@
 | `tengu_hipaa_history_retention_prune` | gate | on |  |  |  |
 | `tengu_hover_rest` | gate | off |  |  |  |
 | `tengu_humble_emerson` | gate | on |  |  |  |
+| `tengu_humble_gosling` | config | 0 |  |  |  |
+| `tengu_humble_leaf` | gate | off |  |  |  |
+| `tengu_humble_moon` | gate | off |  |  |  |
 | `tengu_humble_petal` | gate | on |  |  |  |
 | `tengu_humble_wand` | gate | on |  |  |  |
 | `tengu_humble_zephyr` | gate | off |  |  |  |
@@ -428,6 +435,7 @@
 | `tengu_hushed_lantern` | gate | on |  |  |  |
 | `tengu_hushed_lark` | config |  |  |  |  |
 | `tengu_hushed_lark_text` | config |  |  |  |  |
+| `tengu_hushed_ledger` | gate | on |  |  |  |
 | `tengu_hushed_plover` | gate | on |  |  |  |
 | `tengu_ide_rc_auto_enable` | gate | off |  |  |  |
 | `tengu_idempotent_wolf` | gate | on |  |  |  |
@@ -457,6 +465,7 @@
 | `tengu_jiggly_mochi` | gate | off |  |  |  |
 | `tengu_jolly_bee` | config | 0 |  |  |  |
 | `tengu_jolly_candy` | config | 0 |  |  |  |
+| `tengu_jolly_journal` | gate | off |  |  |  |
 | `tengu_jolly_leaf` | gate | off |  |  |  |
 | `tengu_joyful_willow` | gate | off |  |  |  |
 | `tengu_juniper_bassoon` | gate | off |  |  |  |
@@ -502,18 +511,19 @@
 | `tengu_linear_quail` | config | 0 |  |  |  |
 | `tengu_linen_orbit` | gate | off |  |  |  |
 | `tengu_linked_clover` | gate | on |  |  |  |
-| `tengu_linked_rose` | gate | on |  |  |  |
 | `tengu_linked_shore` | config |  |  |  |  |
 | `tengu_lively_crown` | config | "off" |  |  |  |
 | `tengu_lively_waffle` | gate | on |  |  |  |
 | `tengu_loggia_denkbild` | gate | off |  |  |  |
 | `tengu_logical_pillow` | gate | off |  |  |  |
+| `tengu_lonely_heron` | gate | on |  |  |  |
 | `tengu_lovely_locket` | gate | off |  |  |  |
 | `tengu_lovely_orbit` | gate | on | Allows fetching and caching served catalog “member_programs” and “.badges.json” program badges in the cc CLI. | Only applies when U0()=="cc", running in the "cli", and the active auth is OAuth (otherwise oSr() returns null). | medium |
 | `tengu_lovely_rain` | gate | off |  |  |  |
 | `tengu_lucid_anchor` | config |  |  |  |  |
 | `tengu_lucid_bittern` | gate | off |  |  |  |
 | `tengu_lucky_brooks` | gate | off |  |  |  |
+| `tengu_lucky_forest` | gate | off |  |  |  |
 | `tengu_lucky_lemur` | gate | off |  |  |  |
 | `tengu_lucky_nebula` | gate | off |  |  |  |
 | `tengu_lucky_quill` | gate | on |  |  |  |
@@ -523,6 +533,7 @@
 | `tengu_luminous_seal` | gate | on |  |  |  |
 | `tengu_luminous_truffle` | gate | off |  |  |  |
 | `tengu_magical_clock` | config |  |  |  |  |
+| `tengu_magical_dewdrop` | gate | on |  |  |  |
 | `tengu_magical_pixel` | gate | off |  |  |  |
 | `tengu_malort_pedway` | config |  | Enables a “Chicago” UI feature (with coordinateMode) only for max/pro tiers. | Flag name is opaque; behavior inferred from exported getters and hotkey usage nearby. | medium |
 | `tengu_maple_pier` | gate | on |  |  |  |
@@ -558,10 +569,10 @@
 | `tengu_mcp_subagent_prompt` | gate | off |  |  |  |
 | `tengu_mcp_task_worker_wake` | gate | off |  |  |  |
 | `tengu_mcp_url_elicitation` | gate | on |  |  |  |
-| `tengu_mellow_badger` | config | 0 |  |  |  |
 | `tengu_mellow_beacon` | gate | off |  |  |  |
 | `tengu_mellow_ember` | gate | off |  |  |  |
 | `tengu_mellow_kestrel` | gate | off |  |  |  |
+| `tengu_mellow_keyring` | gate | on |  |  |  |
 | `tengu_mellow_minsky` | gate | on |  |  |  |
 | `tengu_mellow_petal` | gate | on |  |  |  |
 | `tengu_mellow_pulse` | gate | on |  |  |  |
@@ -584,6 +595,7 @@
 | `tengu_mended_kite` | gate | off |  |  |  |
 | `tengu_mermaid_mod` | config |  |  |  |  |
 | `tengu_merry_castle` | gate | on |  |  |  |
+| `tengu_merry_crescent` | gate | on |  |  |  |
 | `tengu_merry_kite` | config | 1 |  |  |  |
 | `tengu_merry_lake` | gate | off |  |  |  |
 | `tengu_mighty_thimble` | gate | on |  |  |  |
@@ -591,6 +603,7 @@
 | `tengu_misty_anchor` | config |  |  |  |  |
 | `tengu_misty_sunbeam` | gate | off |  |  |  |
 | `tengu_misty_twilight` | gate | on |  |  |  |
+| `tengu_modular_cake` | gate | on |  |  |  |
 | `tengu_modular_gizmo` | gate | off |  |  |  |
 | `tengu_modular_marble` | gate | off |  |  |  |
 | `tengu_modular_mochi` | gate | off |  |  |  |
@@ -605,9 +618,9 @@
 | `tengu_mossy_anvil` | gate | on |  |  |  |
 | `tengu_mossy_crown` | gate | on |  |  |  |
 | `tengu_mossy_dijkstra` | gate | on |  |  |  |
+| `tengu_mossy_ember` | gate | on |  |  |  |
 | `tengu_mossy_ferry` | gate | off |  |  |  |
 | `tengu_mossy_gray` | gate | off |  |  |  |
-| `tengu_mossy_kepler` | gate | off |  |  |  |
 | `tengu_mossy_lathe` | gate | on |  |  |  |
 | `tengu_mossy_satchel` | config | 0 |  |  |  |
 | `tengu_mossy_sky` | gate | off |  |  |  |
@@ -620,6 +633,7 @@
 | `tengu_neapolitan` | gate | off |  |  |  |
 | `tengu_nested_acorn` | config | 0 |  |  |  |
 | `tengu_nifty_canyon` | gate | on |  |  |  |
+| `tengu_nifty_fog` | gate | off |  |  |  |
 | `tengu_nifty_harbor` | gate | on |  |  |  |
 | `tengu_nifty_lemon` | gate | off |  |  |  |
 | `tengu_nifty_lobster` | gate | off |  |  |  |
@@ -640,11 +654,11 @@
 | `tengu_ochre_gannet` | gate | on |  |  |  |
 | `tengu_ochre_gantry` | config |  |  |  |  |
 | `tengu_ochre_plover` | gate | off |  |  |  |
-| `tengu_official_plugin_prompt_overrides` | config |  |  |  |  |
 | `tengu_on_branch_default_guard_observe` | gate |  |  |  |  |
 | `tengu_onyx_plover` | config |  |  |  |  |
 | `tengu_onyx_sluice` | gate | on |  |  |  |
 | `tengu_optimized_puzzle` | gate | on |  |  |  |
+| `tengu_optimized_tome` | gate | on |  |  |  |
 | `tengu_osier_pylon_trace` | gate | off |  |  |  |
 | `tengu_pale_kestrel` | gate | on |  |  |  |
 | `tengu_paper_halyard` | gate | off |  |  |  |
@@ -678,6 +692,7 @@
 | `tengu_plain_sorrel` | gate | on |  |  |  |
 | `tengu_playful_hare` | gate | on |  |  |  |
 | `tengu_playful_lobster` | gate | on |  |  |  |
+| `tengu_playful_meadow` | gate | on |  |  |  |
 | `tengu_playful_panda` | gate | on |  |  |  |
 | `tengu_playful_sifakis` | gate | off | For max/pro accounts, saves the cu-desktop MCP server toggle as `computerUseChoices` “on”/“off”. | Only takes effect when toggling the cu-desktop MCP server, and when an account UUID is available to key the saved choice. | high |
 | `tengu_playful_valley` | gate | on |  |  |  |
@@ -696,6 +711,7 @@
 | `tengu_print_ceiling_stop_agents` | gate | on |  |  |  |
 | `tengu_proactivity_selector` | gate | on |  |  |  |
 | `tengu_projects_compact_thread_rule_enabled` | config |  |  |  |  |
+| `tengu_projects_instructions_carry_killswitch` | gate | off |  |  |  |
 | `tengu_projects_thread_recap` | gate | off |  |  |  |
 | `tengu_projects_thread_recap_prompt` | config | "" |  |  |  |
 | `tengu_projects_thread_reply_lead_killswitch` | gate | off |  |  |  |
@@ -787,6 +803,7 @@
 | `tengu_sepia_cormorant` | config |  |  |  |  |
 | `tengu_sepia_moth` | gate | off |  |  |  |
 | `tengu_sequential_puffin` | gate | on |  |  |  |
+| `tengu_serene_hammock` | gate | off |  |  |  |
 | `tengu_serene_hare` | gate | on |  |  |  |
 | `tengu_serene_rain` | gate | off |  |  |  |
 | `tengu_serene_teacup` | gate | on |  |  |  |
@@ -827,6 +844,7 @@
 | `tengu_snappy_plum` | gate | off |  |  |  |
 | `tengu_snazzy_graham` | gate | on |  |  |  |
 | `tengu_snazzy_hare` | gate | off |  |  |  |
+| `tengu_snazzy_hopper` | gate | off |  |  |  |
 | `tengu_snug_balloon` | gate | off |  |  |  |
 | `tengu_snug_catmull` | gate | on |  |  |  |
 | `tengu_snug_cocoa` | gate | off |  |  |  |
@@ -835,11 +853,14 @@
 | `tengu_snug_orbit` | config |  |  |  |  |
 | `tengu_snug_reef` | config | 0 |  |  |  |
 | `tengu_snug_starfish` | gate | off |  |  |  |
+| `tengu_snuggly_crescent` | gate | on |  |  |  |
 | `tengu_snuggly_dongarra` | gate | off |  |  |  |
+| `tengu_snuggly_meadow` | gate | off |  |  |  |
 | `tengu_snuggly_snail` | gate | off |  |  |  |
 | `tengu_soft_spark` | config |  |  |  |  |
 | `tengu_soft_spindle` | gate | on |  |  |  |
 | `tengu_sorrel_trellis` | gate | on |  |  |  |
+| `tengu_sorted_hopper` | gate | off |  |  |  |
 | `tengu_sorted_otter` | gate | off |  |  |  |
 | `tengu_sorted_summit` | gate | on |  |  |  |
 | `tengu_sorted_zebra` | gate | off |  |  |  |
@@ -849,6 +870,7 @@
 | `tengu_splendid_puzzle` | gate | off | When set to "direct" or "all", adds an extra empty entry to request params `_meta` extensions on some RPC calls. | Only applies if the RPC request has params with `_meta`/extensions; "direct" mode only runs when not behind a gateway/proxy. | medium |
 | `tengu_splendid_sutton` | gate | off |  |  |  |
 | `tengu_sprightly_orbit` | gate | on |  |  |  |
+| `tengu_sprightly_thimble` | gate | off |  |  |  |
 | `tengu_squishy_spring` | gate | on |  |  |  |
 | `tengu_staged_ladybug` | gate | on |  |  |  |
 | `tengu_starry_beacon` | gate | off |  |  |  |
@@ -862,27 +884,33 @@
 | `tengu_stateless_treasure` | gate | off |  |  |  |
 | `tengu_steady_anchor` | gate | on |  |  |  |
 | `tengu_steady_heron` | gate | on |  |  |  |
+| `tengu_steady_kitten` | gate | on |  |  |  |
 | `tengu_steady_panda` | config |  |  |  |  |
 | `tengu_steady_plover` | gate | on |  |  |  |
 | `tengu_steady_puppy` | gate | off |  |  |  |
+| `tengu_steady_thimble` | gate | on |  |  |  |
 | `tengu_stellar_drift` | gate | off |  |  |  |
 | `tengu_still_heron` | gate | on |  |  |  |
 | `tengu_stream_watchdog_default_on` | gate | on |  |  |  |
 | `tengu_streamed_thimble` | gate | on |  |  |  |
 | `tengu_structured_output_strict` | gate | off |  |  |  |
+| `tengu_structured_snowglobe` | gate | off |  |  |  |
 | `tengu_sturdy_plover` | gate | off |  |  |  |
 | `tengu_subagent_cache_evict` | gate | off |  |  |  |
 | `tengu_sunny_mountain` | gate | off |  |  |  |
 | `tengu_sunny_pancake` | gate | off |  |  |  |
+| `tengu_sunny_pearl` | gate | on |  |  |  |
 | `tengu_sunny_perlis` | gate | off |  |  |  |
 | `tengu_sunny_squid` | gate | on |  |  |  |
 | `tengu_sunset_penguin_opus48` | config | "2026-11-30" |  |  |  |
 | `tengu_surface_failed_mcp_servers` | gate | on |  |  |  |
 | `tengu_swift_bear` | gate | on |  |  |  |
 | `tengu_swift_pelican` | config |  |  |  |  |
+| `tengu_swift_sloth` | gate | on |  |  |  |
 | `tengu_swift_whistle` | gate | off |  |  |  |
 | `tengu_swirling_meteor` | gate | on |  |  |  |
 | `tengu_swirling_squid` | gate | off |  |  |  |
+| `tengu_synthetic_graham` | gate | on |  |  |  |
 | `tengu_tab_read_sep` | gate | off |  |  |  |
 | `tengu_teal_corbel` | gate | on |  |  |  |
 | `tengu_teal_corbel_finial` | gate | on |  |  |  |
@@ -894,7 +922,8 @@
 | `tengu_terminal_sidebar` | gate | off |  |  |  |
 | `tengu_tethered_buoy` | gate | on |  |  |  |
 | `tengu_thinking_block_resumption` | gate | off |  |  |  |
-| `tengu_ticklish_moon` | gate | off |  |  |  |
+| `tengu_thrifty_heron` | gate | on |  |  |  |
+| `tengu_ticklish_coral` | gate | on |  |  |  |
 | `tengu_ticklish_pnueli` | gate | off |  |  |  |
 | `tengu_ticklish_whisper` | gate | off |  |  |  |
 | `tengu_tidy_abacus` | gate | on |  |  |  |
@@ -912,7 +941,7 @@
 | `tengu_tidy_thimble` | gate | off |  |  |  |
 | `tengu_tidy_widget` | gate | on |  |  |  |
 | `tengu_tingly_flute` | config | "" |  |  |  |
-| `tengu_tips_mod` | config |  |  |  |  |
+| `tengu_toasty_cupcake` | gate | off |  |  |  |
 | `tengu_toasty_giraffe` | gate | off |  |  |  |
 | `tengu_toasty_phoenix` | gate | off |  |  |  |
 | `tengu_toasty_robin` | gate | on |  |  |  |
@@ -926,7 +955,6 @@
 | `tengu_tranquil_gadget` | gate | off |  |  |  |
 | `tengu_tranquil_locket` | config | 0 |  |  |  |
 | `tengu_tranquil_starlight` | gate | off |  |  |  |
-| `tengu_tranquil_sun` | gate | off | When on, include alwaysLoad MCP tools from a specific server as “leading tools” even if none request anthropic/toolsPlacement=first. | Only applies when the MCP leading-tools logic runs; output differs if CLAUDE_CODE_REMOTE is set. | medium |
 | `tengu_trim_dunnock` | gate | off |  |  |  |
 | `tengu_trim_nuthatch` | gate | on |  |  |  |
 | `tengu_truncated_response_recovery` | gate | on |  |  |  |
@@ -938,6 +966,7 @@
 | `tengu_twinkling_hoare` | gate | off |  |  |  |
 | `tengu_twinkling_robin` | gate | on |  |  |  |
 | `tengu_twinkling_thunder` | gate | off |  |  |  |
+| `tengu_twinkly_brook` | gate | off |  |  |  |
 | `tengu_twinkly_sundae` | gate | on |  |  |  |
 | `tengu_twinkly_sunrise` | gate | on |  |  |  |
 | `tengu_typed_koala` | gate | on |  |  |  |
@@ -961,6 +990,7 @@
 | `tengu_vellum_anchor` | gate | off |  |  |  |
 | `tengu_vellum_siding` | gate | off |  |  |  |
 | `tengu_velvet_cairn` | gate | on |  |  |  |
+| `tengu_velvet_chipmunk` | gate | off |  |  |  |
 | `tengu_velvet_crab` | config |  |  |  |  |
 | `tengu_velvet_heron` | gate | on |  |  |  |
 | `tengu_velvet_ibis` | config |  |  |  |  |
@@ -1028,17 +1058,16 @@
 | `tengu_walnut_tiller` | gate | on |  |  |  |
 | `tengu_warm_crescent` | gate | off |  |  |  |
 | `tengu_warm_newt` | config | 0 | Sets autocompact's testPctOverride to this percentage, changing the computed compaction limit/threshold. | Only in hosted, only if the value is a number > current % and <=100, and additional internal checks pass. | medium |
-| `tengu_warm_twilight` | gate | off |  |  |  |
 | `tengu_watchdog_skip_nonstreaming_fallback` | gate | off |  |  |  |
 | `tengu_webfetch_deadline_ms` | config |  |  |  |  |
 | `tengu_whimsical_marble` | gate | on | Allows paths under claude-science-work or /home/claude/results (excluding .cache) to count as inside outputs. | Only applies if the resolved real path matches the built-in regex for those directories. | high |
-| `tengu_whimsical_trinket` | gate | off |  |  |  |
 | `tengu_wiggly_crystal` | gate | off |  |  |  |
 | `tengu_wiggly_fog` | gate | off |  |  |  |
 | `tengu_wiggly_gray` | gate | off |  |  |  |
 | `tengu_wiggly_lemur` | gate | off |  |  |  |
 | `tengu_wiggly_locket` | gate | off |  |  |  |
 | `tengu_wiggly_zephyr` | gate | on |  |  |  |
+| `tengu_wild_balloon` | gate | off |  |  |  |
 | `tengu_wild_crayon` | gate | off |  |  |  |
 | `tengu_wild_forest` | gate | off |  |  |  |
 | `tengu_wild_gosling` | gate | off |  |  |  |
@@ -1065,7 +1094,6 @@
 | `tengu_workflow_schema_lint_enforce` | gate | on |  |  |  |
 | `tengu_workflows_enabled` | gate | on |  |  |  |
 | `tengu_woven_ladder` | config |  |  |  |  |
-| `tengu_woven_tassel` | config | 0 |  |  |  |
 | `tengu_xterm_atlas_reset` | gate | on |  |  |  |
 | `tengu_zany_flask` | config | 2 |  |  |  |
 | `tengu_zazzy_dusk` | gate | off |  |  |  |
@@ -1075,4 +1103,5 @@
 | `tengu_zinc_harbor` | gate | off |  |  |  |
 | `tengu_zippy_gosling` | config | 0 |  |  |  |
 | `tengu_zippy_piglet` | gate | off |  |  |  |
+| `tengu_zippy_pine` | gate | off |  |  |  |
 | `tengu_zippy_spindle` | gate | off |  |  |  |

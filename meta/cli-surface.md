@@ -4,7 +4,7 @@
 
 - Commands: 58
 - Options: 133
-- Env vars: 409
+- Env vars: 400
 - Config keys: 0
 - Tools: 23
 - Skills: 13
@@ -675,14 +675,6 @@
 - `GOOGLE_CLOUD_PROJECT`
 - `GOOGLE_CLOUD_QUOTA_PROJECT`
 - `GOOGLE_CLOUD_WORKSTATIONS`
-- `GRPC_DEFAULT_SSL_ROOTS_FILE_PATH`
-- `GRPC_EXPERIMENTAL_ENABLE_OUTLIER_DETECTION`
-- `GRPC_NODE_TRACE`
-- `GRPC_NODE_USE_ALTERNATIVE_RESOLVER`
-- `GRPC_NODE_VERBOSITY`
-- `GRPC_SSL_CIPHER_SUITES`
-- `GRPC_TRACE`
-- `GRPC_VERBOSITY`
 - `HOME`
 - `HTTP_PROXY`
 - `HTTPS_PROXY`
@@ -721,7 +713,6 @@
 - `NODE_USE_SYSTEM_CA`
 - `OSTYPE`
 - `OTEL_EXPORTER_PROMETHEUS_HOST`
-- `OTEL_EXPORTER_PROMETHEUS_PORT`
 - `OTEL_LOG_TOOL_CONTENT`
 - `OTEL_LOGS_EXPORT_INTERVAL`
 - `P`
@@ -939,7 +930,7 @@ _None detected_
 - `claude-code-sparse-paths.json`
 - `claude-code-tools`
 - `claude-code-url-handler.desktop`
-- `claude-code-user`
+- `claude-code-userE`
 - `claude-code.hostOnlyNativeTool`
 - `claude-code.js`
 - `claude-code.state.atom`
@@ -948,6 +939,7 @@ _None detected_
 - `claude-context`
 - `claude-coworker`
 - `claude-coworker-terminal`
+- `Claude-Data`
 - `claude-design-command`
 - `claude-design-contextual`
 - `claude-desktop`
@@ -1064,7 +1056,6 @@ _None detected_
 - `claude-tag-troubleshoot`
 - `claude-team-lead-entry-v1`
 - `claude-test`
-- `claude-ultrareview-eval-`
 - `claude-vscode`
 - `claude-wt-admin-`
 - `gemini-extension.json`

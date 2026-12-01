@@ -1,0 +1,1 @@
+${…} was refused and the task list did not change. An agent working from a comment or a Slack thread can't change the list, which belongs to the main conversation. Carry on with your work without it. If someone asked for this change, say in your reply that the session's owner can make it in the main conversation.

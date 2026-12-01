@@ -1,0 +1,1 @@
+Branch '${…}' wasn't checked out: this folder isn't trusted here, and its git settings can start programs on your computer. If you trust it, start claude here from your own terminal without IS_DEMO, CI or CLAUDE_CODE_IGNORE_PERSISTED_TRUST set, accept the trust prompt, then run claude --teleport there.

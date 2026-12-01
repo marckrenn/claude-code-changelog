@@ -1,0 +1,1 @@
+ The path you gave starts like one on the user's computer. Neither ${…} nor ${…} runs there. If this session has ${…}, use it to read or search there. In its shell, connected folders are under $HOME/mnt/. Otherwise ${…} lists a folder and ${…} copies a file here. With none of these tools, tell the user that you cannot reach their computer.

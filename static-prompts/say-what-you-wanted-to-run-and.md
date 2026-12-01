@@ -1,0 +1,1 @@
+${…} Say what you wanted to run and give them two choices. They can send a message in this session from a trusted device, which may let calls on ${…}, other than a background agent's, run without a card for that turn. Or they can switch from plan mode to a mode that asks them, such as default. Do not leave plan mode yourself for this.

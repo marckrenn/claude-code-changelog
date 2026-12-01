@@ -6,7 +6,7 @@ ${…} In this order:
 
 ## 2. Review
 
-${…} Unless step 1 set it, TARGET is `${…}/${…}...HEAD`, after `${…}`, so that the review covers the local head and its unpushed commits.
+${…} Unless step 1 set it, TARGET is `${…}/${…}...HEAD`, after `${…}${…}`, so that the review covers the local head and its unpushed commits.
 
 If the tool says that the review runs in the background, say so in one line and end your turn, with no wake-up: the findings begin the next turn.
 

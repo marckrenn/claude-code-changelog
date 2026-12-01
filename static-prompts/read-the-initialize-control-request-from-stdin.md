@@ -1,0 +1,1 @@
+Read the initialize control request from stdin during startup so its launch-scoped fields (plugins, mcpServers) apply like their command-line flags. Pass it only from the process that writes that request as the first stdin line, at spawn or as soon as it can (only works with --input-format=stream-json)
