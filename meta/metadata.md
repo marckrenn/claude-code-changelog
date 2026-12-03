@@ -7,13 +7,13 @@
 
 ## Bundle
 
-- Entry bytes: 96494858 bytes
-- Entry lines: 1320252
+- Entry bytes: 97707163 bytes
+- Entry lines: 1324531
 
 ## Inventory
 
 - File count: 4
-- Size bytes: 417154178
+- Size bytes: 420070530
 
 ### Extension Counts
 
@@ -33,11 +33,11 @@ _None detected_
 
 ## Snapshot Scan Provenance
 
-- Snapshot generated at: 2026-12-01 22:20:16 UTC
+- Snapshot generated at: 2026-12-03 00:20:16 UTC
 - Node runtime: `v24.22.3`
-- Config hash: `59ddd1cec0f99f2f5b7ca917765663a016561e30e8dfaedd506dc56d4ded7aae`
-- Embedded build timestamp: 2026-12-01 17:13:32 UTC
-- Relative to embedded build timestamp: 5h 6m 44s (2026-12-01 17:13:32 UTC → 2026-12-01 22:20:16 UTC)
+- Config hash: `ca1896a7f4c76be971b81af84418e483c6621b2294d293eb42e405a184e988e7`
+- Embedded build timestamp: 2026-12-02 18:07:37 UTC
+- Relative to embedded build timestamp: 6h 12m 39s (2026-12-02 18:07:37 UTC → 2026-12-03 00:20:16 UTC)
 
 ## Prompt Token Distribution
 

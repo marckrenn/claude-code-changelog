@@ -1,0 +1,1 @@
+Under your organization's MCP policy hearthbot serves only Claude's answers, reads of this Project and thread starts in it. Leave project_id and project_decision_id out of any call, and leave out of a read or a thread start every argument that its schema does not list (device and computer among them).

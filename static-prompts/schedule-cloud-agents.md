@@ -78,11 +78,7 @@ When attaching connectors to a scheduled task, use the `connector_uuid` and `nam
 
 ## Environments
 
-Every scheduled task requires an `environment_id` in the job config. This determines where the cloud agent runs. Ask the user which environment to use.
-
 ${…}
-
-Use the `id` value as the `environment_id` in `job_config.ccr.environment_id`.
 ${…}
 
 ## API Field Reference

@@ -2,13 +2,13 @@
 
 ## Summary
 
-- Commands: 58
-- Options: 134
-- Env vars: 403
+- Commands: 59
+- Options: 135
+- Env vars: 404
 - Config keys: 0
 - Tools: 23
 - Skills: 13
-- Models: 224
+- Models: 226
 - Providers: 8
 
 ## Commands
@@ -54,6 +54,7 @@
 - `prune`
 - `purge`
 - `remote-control`
+- `remote-control-only-plugins`
 - `remove`
 - `reset`
 - `reset-project-choices`
@@ -121,6 +122,7 @@
 - `prune`
 - `purge [path]`
 - `remote-control`
+- `remote-control-only-plugins`
 - `remove <name>`
 - `reset`
 - `reset-project-choices`
@@ -258,6 +260,7 @@
 - `--tmux`
 - `--tools`
 - `--transport`
+- `--trust-only`
 - `--trust-plugin`
 - `--trust-workspace`
 - `--trusted-folder`
@@ -387,6 +390,7 @@
 - `--timeout <minutes>`
 - `--tmux`
 - `--tools <tools...>`
+- `--trust-only`
 - `--trust-plugin`
 - `--trust-workspace`
 - `--trusted-folder <absolute>`
@@ -802,6 +806,7 @@
 - `TSC_WATCHFILE`
 - `TZ`
 - `USER`
+- `USER_TYPE`
 - `V`
 - `VERBOSE_SSR`
 - `VERCEL`
@@ -886,12 +891,14 @@ _None detected_
 - `claude-3-opus-latest`
 - `claude-3-sonnet`
 - `claude-3-sonnet-20240229`
+- `claude-admin-settings`
 - `claude-agent-proxy`
 - `claude-ai`
 - `claude-ai-external-token`
 - `claude-ai-oauth`
 - `claude-ai:`
 - `claude-api`
+- `claude-api-offer-line`
 - `claude-approvals`
 - `claude-apps-gateway`
 - `claude-artifact-preview-`

@@ -1,0 +1,1 @@
+from a repository's settings Claude Desktop takes only haiku, sonnet or opus, or a full model ID of those families when those settings choose no other provider, gateway or base URL. It ignores any other model and the switch that forces it, and both when managed settings choose a provider or turn that switch on. To use another model, set it in your user settings.
