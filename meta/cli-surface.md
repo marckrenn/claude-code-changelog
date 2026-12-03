@@ -4,11 +4,11 @@
 
 - Commands: 59
 - Options: 135
-- Env vars: 404
+- Env vars: 405
 - Config keys: 0
 - Tools: 23
 - Skills: 13
-- Models: 226
+- Models: 230
 - Providers: 8
 
 ## Commands
@@ -566,6 +566,7 @@
 - `CLAUDE_CODE_PROVIDER_MANAGED_BY_HOST`
 - `CLAUDE_CODE_RATE_LIMIT_TIER`
 - `CLAUDE_CODE_REFUSAL_FALLBACK_CATCH_ALL`
+- `CLAUDE_CODE_RELAUNCH_FOLDERS_LEFT_OUT`
 - `CLAUDE_CODE_REMOTE`
 - `CLAUDE_CODE_REMOTE_ENVIRONMENT_TYPE`
 - `CLAUDE_CODE_REMOTE_MEMORY_DIR`
@@ -992,6 +993,7 @@ _None detected_
 - `claude-mythos-5-2`
 - `claude-mythos-preview`
 - `claude-nfa-`
+- `claude-only-plugins-`
 - `claude-opus-4`
 - `claude-opus-4-0`
 - `claude-opus-4-1`
@@ -1030,6 +1032,8 @@ _None detected_
 - `claude-runner-prep-`
 - `claude-runner-upstream-`
 - `claude-sandbox-`
+- `claude-science`
+- `claude-science-config.json`
 - `claude-security`
 - `claude-security-plugin`
 - `claude-security-review-closing`
@@ -1076,6 +1080,7 @@ _None detected_
 - `haiku-3-5`
 - `haiku-4-5`
 - `haiku-5-5`
+- `o3-sH`
 - `o5-bmin`
 - `opus-3`
 - `opus-4`

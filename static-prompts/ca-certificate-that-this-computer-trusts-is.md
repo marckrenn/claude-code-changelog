@@ -1,0 +1,1 @@
+${…} A CA certificate that this computer trusts is missing its issuer. This often happens after a CA certificate is renewed. Add the issuer to the system certificate store or the NODE_EXTRA_CA_CERTS file, or remove that CA certificate. If you can't, ask your IT administrator. Then start Claude Code again.

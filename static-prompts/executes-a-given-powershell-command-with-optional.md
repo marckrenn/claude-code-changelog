@@ -60,8 +60,7 @@ Second line with $literal dollar signs.
 Usage notes:
   - The command argument is required.
   - You can specify an optional timeout in milliseconds (up to ${…}ms / ${…} minutes for a foreground command). If not specified, commands will timeout after ${…}ms (${…} minutes).
-  - It is very helpful if you write a clear, concise description of what this command does.
-  - If the output exceeds ${…} characters, output will be truncated before being returned to you.
+${…}  - If the output exceeds ${…} characters, output will be truncated before being returned to you.
 ${…}  - Avoid using PowerShell to run commands that have dedicated tools, unless explicitly instructed:
     - File search: Use ${…} (NOT Get-ChildItem -Recurse)
     - Content search: Use ${…} (NOT Select-String)

@@ -1,0 +1,1 @@
+ If you have nothing else to do meanwhile, tell the user in one sentence what is running. Tell them too that if they hear nothing, they can send any message here to check on it. Then end your reply. This chat stays up for the task for up to ${…} minutes: its end starts you again with the result. Do not wait for it with a sleep or by calling the server's tools again.

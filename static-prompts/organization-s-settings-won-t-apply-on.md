@@ -1,0 +1,1 @@
+${…} The organization's settings won't apply on this computer, because the computer's own managed settings take priority. The organization's settings apply here only if those managed settings name the organization (forceLoginOrgUUID or allowedAdminConsoleOrgUUIDs). If you expected them to apply, ask your IT administrator.
