@@ -1,0 +1,1 @@
+No runner was started: setup can't tell which Claude account to lock it to. If you are not signed in, run `claude auth login`, then run setup again. Otherwise start one by hand: `claude self-hosted-runner --environment-secret-file <key file> --base-dir <folder> --lock-to-account <your email>`. Without the lock it runs any colleague's session as your user on this machine.

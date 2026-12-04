@@ -14,7 +14,7 @@ _Sorted by last edit (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Guidelines for authorized security testing. | 4,123 | 2.1.332 | 2.1.336 |
+| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Guidelines for authorized security testing. | 4,123 | 2.1.332 | 2.1.337 |
 
 ## Tool prompts (23)
 
@@ -52,8 +52,8 @@ _Sorted by last edit (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 4,322 | 2.1.332 | 2.1.336 |
-| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,070 | 2.1.332 | 2.1.336 |
-| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 955 | 2.1.332 | 2.1.336 |
-| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 940 | 2.1.332 | 2.1.336 |
-| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 800 | 2.1.332 | 2.1.336 |
+| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 4,322 | 2.1.332 | 2.1.337 |
+| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,070 | 2.1.332 | 2.1.337 |
+| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 955 | 2.1.332 | 2.1.337 |
+| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 940 | 2.1.332 | 2.1.337 |
+| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 800 | 2.1.332 | 2.1.337 |

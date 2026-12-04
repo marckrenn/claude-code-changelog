@@ -2,19 +2,20 @@
 
 ## Summary
 
-- Commands: 59
-- Options: 135
+- Commands: 65
+- Options: 146
 - Env vars: 405
 - Config keys: 0
 - Tools: 23
 - Skills: 13
-- Models: 230
+- Models: 229
 - Providers: 8
 
 ## Commands
 
 ### Names
 
+- `accept-program`
 - `add`
 - `add-from-claude-desktop`
 - `add-json`
@@ -22,6 +23,7 @@
 - `auth`
 - `auto-mode`
 - `clear`
+- `code-review`
 - `config`
 - `configure`
 - `critique`
@@ -38,12 +40,15 @@
 - `edit-skill-overrides`
 - `enable`
 - `eval`
+- `export`
+- `find`
 - `gateway`
 - `get`
 - `import`
 - `import-conversations`
 - `init`
 - `install`
+- `label`
 - `list`
 - `login`
 - `logout`
@@ -59,6 +64,7 @@
 - `reset`
 - `reset-project-choices`
 - `restore-set-aside`
+- `run`
 - `sandbox`
 - `serve`
 - `setup`
@@ -77,6 +83,7 @@
 
 ### Specs
 
+- `accept-program [path]`
 - `add <name> <commandOrUrl> [args...]`
 - `add <source>`
 - `add-from-claude-desktop`
@@ -85,6 +92,7 @@
 - `auth`
 - `auto-mode`
 - `clear`
+- `code-review`
 - `config`
 - `configure <plugin>`
 - `critique`
@@ -100,16 +108,21 @@
 - `edit-sandbox-settings`
 - `edit-skill-overrides`
 - `enable <plugin>`
+- `eval`
 - `eval [target]`
+- `export`
+- `find`
 - `gateway`
 - `get <name>`
 - `import`
 - `import-conversations <exportPath>`
+- `init`
 - `init [name]`
 - `init <name>`
 - `install`
 - `install [target]`
 - `install <plugin>`
+- `label <answer> <ids...>`
 - `list`
 - `login`
 - `login <name>`
@@ -127,11 +140,13 @@
 - `reset`
 - `reset-project-choices`
 - `restore-set-aside <plugin>`
+- `run`
 - `sandbox`
 - `serve`
 - `setup`
 - `setup-token`
 - `show`
+- `show [names...]`
 - `status`
 - `tag [path]`
 - `test [dir]`
@@ -151,6 +166,7 @@
 ### Flags
 
 - `--ablation`
+- `--add-cases`
 - `--add-dir`
 - `--agent`
 - `--agents`
@@ -172,10 +188,12 @@
 - `--claudeai`
 - `--client-id`
 - `--client-secret`
+- `--compare`
 - `--concurrency`
 - `--config`
 - `--console`
 - `--continue`
+- `--controls-for`
 - `--cwd`
 - `--dangerously-skip-permissions`
 - `--data-size`
@@ -193,6 +211,7 @@
 - `--email`
 - `--env`
 - `--eval-dir`
+- `--extras`
 - `--fallback-model`
 - `--file`
 - `--force`
@@ -200,6 +219,7 @@
 - `--forward-subagent-text`
 - `--from-pr`
 - `--header`
+- `--history`
 - `--id-token`
 - `--ide`
 - `--include-hook-events`
@@ -210,7 +230,9 @@
 - `--keep-data`
 - `--keep-temp`
 - `--label`
+- `--limit`
 - `--marketplace`
+- `--max-cost`
 - `--max-cost-usd`
 - `--mcp-config`
 - `--message`
@@ -238,10 +260,13 @@
 - `--remote-control-session-name-prefix`
 - `--replay-user-messages`
 - `--report`
+- `--resolve`
 - `--restricted`
 - `--resume`
+- `--run`
 - `--runs`
 - `--safe-mode`
+- `--sample`
 - `--scaffold`
 - `--scope`
 - `--session-id`
@@ -259,6 +284,7 @@
 - `--timeout`
 - `--tmux`
 - `--tools`
+- `--trace`
 - `--transport`
 - `--trust-only`
 - `--trust-plugin`
@@ -289,6 +315,7 @@
 ### Specs
 
 - `--ablation <mode>`
+- `--add-cases <file>`
 - `--add-dir <directories...>`
 - `--add-dir <directory>`
 - `--agent <agent>`
@@ -310,8 +337,11 @@
 - `--claudeai`
 - `--client-id <clientId>`
 - `--client-secret`
+- `--compare`
 - `--config <key=value>`
 - `--console`
+- `--continue`
+- `--controls-for <ref>`
 - `--cwd <dir>`
 - `--cwd <path>`
 - `--dangerously-skip-permissions`
@@ -327,12 +357,14 @@
 - `--effort <level>`
 - `--email <email>`
 - `--eval-dir <dir>`
+- `--extras`
 - `--fallback-model <model>`
 - `--file <specs...>`
 - `--force`
 - `--fork-session`
 - `--forward-subagent-text`
 - `--from-pr [value]`
+- `--history`
 - `--id-token <jwt>`
 - `--ide`
 - `--include-hook-events`
@@ -343,7 +375,9 @@
 - `--keep-data`
 - `--keep-temp`
 - `--label <prefix>`
+- `--limit <n>`
 - `--marketplace <source>`
+- `--max-cost <dollars>`
 - `--max-cost-usd <usd>`
 - `--mcp-config <config>`
 - `--mcp-config <configs...>`
@@ -358,6 +392,7 @@
 - `--no-session-persistence`
 - `--output-dir <dir>`
 - `--path <absolute>`
+- `--path <path...>`
 - `--permission-mode <mode>`
 - `--plugin-dir <path>`
 - `--plugin-url <url>`
@@ -370,9 +405,12 @@
 - `--remote-control-session-name-prefix <prefix>`
 - `--replay-user-messages`
 - `--report <path>`
+- `--resolve <ref...>`
 - `--restricted`
+- `--run <run>`
 - `--runs <n>`
 - `--safe-mode`
+- `--sample <n>`
 - `--scaffold`
 - `--scope <scope>`
 - `--session-id <uuid>`
@@ -390,6 +428,7 @@
 - `--timeout <minutes>`
 - `--tmux`
 - `--tools <tools...>`
+- `--trace <ref...>`
 - `--trust-only`
 - `--trust-plugin`
 - `--trust-workspace`
@@ -902,7 +941,6 @@ _None detected_
 - `claude-api-offer-line`
 - `claude-approvals`
 - `claude-apps-gateway`
-- `claude-artifact-preview-`
 - `claude-artifacts`
 - `claude-audio-`
 - `claude-channel-`
@@ -944,6 +982,7 @@ _None detected_
 - `claude-code-tools`
 - `claude-code-url-handler.desktop`
 - `claude-code-userE`
+- `claude-code:typed-install`
 - `claude-code.hostOnlyNativeTool`
 - `claude-code.js`
 - `claude-code.state.atom`
@@ -1019,7 +1058,6 @@ _None detected_
 - `claude-pr-steward-`
 - `claude-pr-steward-is-working`
 - `claude-pr-steward-watching`
-- `claude-preview-`
 - `claude-proactive`
 - `claude-process-`
 - `claude-prod`

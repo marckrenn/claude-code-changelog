@@ -1,0 +1,1 @@
+This artifact is not shared with the organization or by link. Its owner may have given people access or added it to a project or channel, which this result does not show, so do not call it private or ask the user to share it on this result alone. ${…} Read the artifact before you say who can open it.

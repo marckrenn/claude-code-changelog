@@ -1,0 +1,1 @@
+${…} runs ${…} only inside the linked folder, ${…}. This path is outside it, does not exist, or uses a short name, a stream or a hidden link. Nothing was searched. Do not retry it. Give the linked folder, or something that exists inside it, by its full name. If the linked folder itself is refused, or for one file elsewhere, use Read.

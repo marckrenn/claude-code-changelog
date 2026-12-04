@@ -6,6 +6,12 @@ ${…} **How to load a library**: `<script src="https://cdnjs.cloudflare.com/aja
 
 **Size**: The rendered page must be ${…}MB or smaller, and embedded data: URIs count toward that. Put any dataset over about 100KB beside the page as a .csv file, or a .json file of one array with a record per line, and `fetch()` it by relative URL, since whoever changes the page next usually reads all its HTML.
 
+**What people outside the organization cannot open**: Each file of a version is reviewed for sharing outside the owner's organization. The review runs after publishing, so a successful publish doesn't mean people outside can open the version. If one file can't be reviewed, no one outside that organization can open the version, by invitation or public link. People inside still can. To fix it, change or remove the file and publish again. A file stays in the version until it's removed, even if the page stops using it. If the page is shared at an earlier version, viewers stay on it until the owner moves the shared version forward from the page's share menu on claude.ai. Files that can't be reviewed include:
+
+- A file that embeds several hundred different data: URIs. The limit is per file, and few pages come near it. To stay under it, embed far fewer. Where the Artifact tool has a `files` parameter, you can instead move some images into files of their own or spread them over several files.
+- Media in a format such as AVIF, HEIC, or M4A: use JPEG, PNG, GIF, or WebP for images, MP4 or WebM for video, and MP3 or WAV for audio.
+- An HTML document with a `<head>` tag held in an attribute, such as `<iframe srcdoc>`. Where the Artifact tool has a `files` parameter, give the inner page its own file and load it with `<iframe src>`.
+
 ${…}
 
 **Sideways movement**: A carousel, gallery, slider or deck that moves sideways is a native scroller: `overflow-x: auto` with `scroll-snap-type: x mandatory`, one snap child per item, `min-width: 0` on every flex or grid child that holds it, and Previous/Next buttons and left and right arrow keys that call `scrollIntoView` or `scrollTo`.

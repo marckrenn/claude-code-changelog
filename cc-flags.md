@@ -1,4 +1,4 @@
-# Claude Code Flags 2.1.336
+# Claude Code Flags 2.1.337
 
 ## Feature Gates
 
@@ -43,7 +43,6 @@
 - `tengu_bg_settled_crash_restart`
 - `tengu_bg_spare_enable`
 - `tengu_bg_worker_ctty`
-- `tengu_binary_cerf`
 - `tengu_binary_mango`
 - `tengu_binary_parasol`
 - `tengu_binary_reef`
@@ -151,7 +150,6 @@
 - `tengu_cobalt_harbor`
 - `tengu_cobalt_harbor_notice`
 - `tengu_cobalt_plinth_alder`
-- `tengu_cobalt_plinth_aspen`
 - `tengu_cobalt_plinth_campion`
 - `tengu_cobalt_plinth_damson`
 - `tengu_cobalt_plinth_dataviz`
@@ -221,6 +219,7 @@
 - `tengu_dapper_platypus`
 - `tengu_dazzling_garden`
 - `tengu_dazzling_glacier`
+- `tengu_dazzling_squirrel`
 - `tengu_declarative_hippo`
 - `tengu_deep_feather`
 - `tengu_deep_lemur`
@@ -271,6 +270,7 @@
 - `tengu_eventual_tome`
 - `tengu_expressive_quail`
 - `tengu_expressive_whistle`
+- `tengu_fancy_creek`
 - `tengu_federated_flask`
 - `tengu_federated_petal`
 - `tengu_fizzy_adleman`
@@ -286,6 +286,7 @@
 - `tengu_floofy_dragonfly`
 - `tengu_fluffy_wren`
 - `tengu_fluttering_planet`
+- `tengu_foamy_newell`
 - `tengu_foamy_pond`
 - `tengu_foamy_treehouse`
 - `tengu_framed_osprey`
@@ -293,7 +294,6 @@
 - `tengu_fuzzy_oasis`
 - `tengu_fuzzy_pond`
 - `tengu_fuzzy_teapot`
-- `tengu_generic_ember`
 - `tengu_generic_yao`
 - `tengu_gentle_brooks`
 - `tengu_gentle_hummingbird`
@@ -321,11 +321,11 @@
 - `tengu_graceful_pudding`
 - `tengu_gravel_chorus`
 - `tengu_greedy_crane`
+- `tengu_greedy_kitten`
 - `tengu_groovy_eclipse`
 - `tengu_gypsum_kite`
 - `tengu_happy_ocean`
 - `tengu_happy_tarjan`
-- `tengu_happy_thimble`
 - `tengu_harbor`
 - `tengu_harbor_kite`
 - `tengu_harbor_kite_mode_emit`
@@ -478,7 +478,6 @@
 - `tengu_mellow_ember`
 - `tengu_mellow_kestrel`
 - `tengu_mellow_keyring`
-- `tengu_mellow_kite`
 - `tengu_mellow_minsky`
 - `tengu_mellow_petal`
 - `tengu_mellow_pulse`
@@ -501,6 +500,7 @@
 - `tengu_merry_crescent`
 - `tengu_merry_lake`
 - `tengu_merry_sprout`
+- `tengu_merry_umbrella`
 - `tengu_mighty_hippo`
 - `tengu_mighty_thimble`
 - `tengu_mint_lanes`
@@ -521,7 +521,6 @@
 - `tengu_moonlit_toucan`
 - `tengu_moss_anchor`
 - `tengu_mossy_anvil`
-- `tengu_mossy_castle`
 - `tengu_mossy_crown`
 - `tengu_mossy_dijkstra`
 - `tengu_mossy_ember`
@@ -538,15 +537,14 @@
 - `tengu_nankeen_kestrel`
 - `tengu_native_cursor`
 - `tengu_neapolitan`
-- `tengu_nested_wozniak`
 - `tengu_nifty_canyon`
 - `tengu_nifty_fog`
 - `tengu_nifty_harbor`
-- `tengu_nifty_lemon`
 - `tengu_nifty_lobster`
 - `tengu_nimble_wren`
 - `tengu_noble_mountain`
 - `tengu_noble_spring`
+- `tengu_noble_turtle`
 - `tengu_noble_wozniak`
 - `tengu_observer_agents_enabled`
 - `tengu_observer_subagent_fanout`
@@ -596,8 +594,8 @@
 - `tengu_plugin_official_mkt_git_fallback`
 - `tengu_plum_gannet`
 - `tengu_plum_vx3`
+- `tengu_polished_mountain`
 - `tengu_polished_tulip`
-- `tengu_prancy_charm`
 - `tengu_precious_brook`
 - `tengu_precious_crab`
 - `tengu_precious_ember`
@@ -635,7 +633,6 @@
 - `tengu_quizzical_mango`
 - `tengu_quizzical_thimble`
 - `tengu_radiant_heron`
-- `tengu_radiant_lemur`
 - `tengu_radiant_teapot`
 - `tengu_reactive_heron`
 - `tengu_reactive_quilt`
@@ -653,6 +650,7 @@
 - `tengu_repl_mcp_undeclared_args_refuse`
 - `tengu_repl_unwritable_args_refuse`
 - `tengu_replicated_pearl`
+- `tengu_resilient_reddy`
 - `tengu_resilient_waffle`
 - `tengu_rippling_map`
 - `tengu_rippling_orbit`
@@ -721,6 +719,7 @@
 - `tengu_snappy_parasol`
 - `tengu_snappy_pelican`
 - `tengu_snappy_plum`
+- `tengu_snappy_ritchie`
 - `tengu_snazzy_graham`
 - `tengu_snazzy_hare`
 - `tengu_snazzy_hopper`
@@ -733,6 +732,7 @@
 - `tengu_snuggly_meadow`
 - `tengu_snuggly_snail`
 - `tengu_sociable_wren`
+- `tengu_soft_clock`
 - `tengu_soft_spindle`
 - `tengu_sorrel_trellis`
 - `tengu_sorted_hopper`
@@ -768,6 +768,7 @@
 - `tengu_structured_snowglobe`
 - `tengu_sturdy_plover`
 - `tengu_subagent_cache_evict`
+- `tengu_sunny_coral`
 - `tengu_sunny_mountain`
 - `tengu_sunny_pearl`
 - `tengu_sunny_perlis`
@@ -777,6 +778,7 @@
 - `tengu_swift_sloth`
 - `tengu_swift_whistle`
 - `tengu_swirling_meteor`
+- `tengu_swirling_pinwheel`
 - `tengu_swirling_squid`
 - `tengu_synthetic_graham`
 - `tengu_tab_read_sep`
@@ -792,6 +794,7 @@
 - `tengu_thinking_block_resumption`
 - `tengu_thrifty_heron`
 - `tengu_ticklish_coral`
+- `tengu_ticklish_feather`
 - `tengu_ticklish_pnueli`
 - `tengu_ticklish_pretzel`
 - `tengu_ticklish_whisper`
@@ -829,6 +832,7 @@
 - `tengu_twinkling_cosmos`
 - `tengu_twinkling_crown`
 - `tengu_twinkling_hoare`
+- `tengu_twinkling_marble`
 - `tengu_twinkling_robin`
 - `tengu_twinkling_thunder`
 - `tengu_twinkly_brook`
@@ -909,6 +913,7 @@
 - `tengu_vscode_stored_startup_config`
 - `tengu_walnut_tiller`
 - `tengu_warm_crescent`
+- `tengu_warm_kernighan`
 - `tengu_watchdog_skip_nonstreaming_fallback`
 - `tengu_whimsical_marble`
 - `tengu_wiggly_crystal`
@@ -921,11 +926,10 @@
 - `tengu_wild_crayon`
 - `tengu_wild_forest`
 - `tengu_wild_gosling`
-- `tengu_wild_orbit`
-- `tengu_wild_spindle`
 - `tengu_wild_tome`
 - `tengu_wise_kite`
 - `tengu_witty_hearth`
+- `tengu_wobbly_orbit`
 - `tengu_wobbly_pinwheel`
 - `tengu_wobbly_sundae`
 - `tengu_wobbly_wall`
@@ -958,6 +962,7 @@
 - `ccr_ccs_tool_interface_min_version`
 - `tengu-model-error-overrides`
 - `tengu-off-switch`
+- `tengu_abstract_lark`
 - `tengu_agents_md_mod`
 - `tengu_agile_glade`
 - `tengu_amber_lattice`
@@ -1087,6 +1092,7 @@
 - `tengu_quirky_shore`
 - `tengu_quirky_volcano`
 - `tengu_radiant_fern`
+- `tengu_radiant_lemur`
 - `tengu_rc_long_turn_nudge`
 - `tengu_rc_permission_nudge`
 - `tengu_reactive_compact_remote`
@@ -1123,6 +1129,7 @@
 - `tengu_ultraplan_timeout_seconds`
 - `tengu_velvet_crab`
 - `tengu_velvet_ibis`
+- `tengu_velvety_wren`
 - `tengu_version_config`
 - `tengu_violin_bridge`
 - `tengu_violin_courier`
@@ -1132,7 +1139,6 @@
 - `tengu_virtual_pancake`
 - `tengu_virtual_parasol`
 - `tengu_vivid_treehouse`
-- `tengu_warm_newt`
 - `tengu_webfetch_deadline_ms`
 - `tengu_wise_newt`
 - `tengu_wise_salamander`
