@@ -1,15 +1,15 @@
-# Prompt Stats 2.1.337
+# Prompt Stats 2.1.341
 
 | Kind | Prompt | Chars | Tokens | Init | Last edit |
 |---|---|---:|---:|---|---|
-| agent | [Claude](../system-prompts/agent-prompt-claude.md) | 3862 | 940 | 2.1.332 | 2.1.337 |
-| agent | [Explore](../system-prompts/agent-prompt-explore.md) | 3973 | 955 | 2.1.332 | 2.1.337 |
-| agent | [General Purpose](../system-prompts/agent-prompt-general-purpose.md) | 3463 | 800 | 2.1.332 | 2.1.337 |
-| agent | [Plan](../system-prompts/agent-prompt-plan.md) | 4333 | 1070 | 2.1.332 | 2.1.337 |
-| agent | [Statusline Setup](../system-prompts/agent-prompt-statusline-setup.md) | 15340 | 4322 | 2.1.332 | 2.1.337 |
-| system | [Main](../system-prompts/system-prompt-main.md) | 16400 | 4123 | 2.1.332 | 2.1.337 |
-| tool | [Agent](../system-prompts/tool-description-agent.md) | 5520 | 1370 | 2.1.332 | 2.1.332 |
-| tool | [Bash](../system-prompts/tool-description-bash.md) | 3998 | 1080 | 2.1.332 | 2.1.332 |
+| agent | [Claude](../system-prompts/agent-prompt-claude.md) | 3862 | 940 | 2.1.332 | 2.1.341 |
+| agent | [Explore](../system-prompts/agent-prompt-explore.md) | 3973 | 955 | 2.1.332 | 2.1.341 |
+| agent | [General Purpose](../system-prompts/agent-prompt-general-purpose.md) | 3463 | 800 | 2.1.332 | 2.1.341 |
+| agent | [Plan](../system-prompts/agent-prompt-plan.md) | 4333 | 1070 | 2.1.332 | 2.1.341 |
+| agent | [Statusline Setup](../system-prompts/agent-prompt-statusline-setup.md) | 15340 | 4322 | 2.1.332 | 2.1.341 |
+| system | [Main](../system-prompts/system-prompt-main.md) | 16400 | 4123 | 2.1.332 | 2.1.341 |
+| tool | [Agent](../system-prompts/tool-description-agent.md) | 5642 | 1370 | 2.1.332 | 2.1.341 |
+| tool | [Bash](../system-prompts/tool-description-bash.md) | 4287 | 1080 | 2.1.332 | 2.1.341 |
 | tool | [Cron Create](../system-prompts/tool-description-cron-create.md) | 5252 | 1582 | 2.1.332 | 2.1.332 |
 | tool | [Cron Delete](../system-prompts/tool-description-cron-delete.md) | 384 | 127 | 2.1.332 | 2.1.332 |
 | tool | [Cron List](../system-prompts/tool-description-cron-list.md) | 194 | 64 | 2.1.332 | 2.1.332 |

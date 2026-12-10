@@ -14,7 +14,7 @@ _Sorted by init (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Guidelines for authorized security testing. | 4,123 | 2.1.332 | 2.1.337 |
+| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Guidelines for authorized security testing. | 4,123 | 2.1.332 | 2.1.341 |
 
 ## Tool prompts (23)
 
@@ -26,9 +26,9 @@ _Sorted by init (newest first)._
 | [`tool-description-send-message.md`](../system-prompts/tool-description-send-message.md) | Send a message to another agent. | 1,633 | 2.1.332 | 2.1.332 |
 | [`tool-description-cron-create.md`](../system-prompts/tool-description-cron-create.md) | Schedule a prompt for future execution. | 1,582 | 2.1.332 | 2.1.332 |
 | [`tool-description-workflow.md`](../system-prompts/tool-description-workflow.md) | Execute a workflow script that orchestrates subagents. | 1,554 | 2.1.332 | 2.1.332 |
-| [`tool-description-agent.md`](../system-prompts/tool-description-agent.md) | Create a new agent for complex tasks. | 1,370 | 2.1.332 | 2.1.332 |
+| [`tool-description-agent.md`](../system-prompts/tool-description-agent.md) | Create a new agent for complex tasks. | 1,370 | 2.1.332 | 2.1.341 |
 | [`tool-description-schedule-wakeup.md`](../system-prompts/tool-description-schedule-wakeup.md) | Tool schedules when to resume work dynamically. | 1,351 | 2.1.332 | 2.1.332 |
-| [`tool-description-bash.md`](../system-prompts/tool-description-bash.md) | Run a bash command and return its output. | 1,080 | 2.1.332 | 2.1.332 |
+| [`tool-description-bash.md`](../system-prompts/tool-description-bash.md) | Run a bash command and return its output. | 1,080 | 2.1.332 | 2.1.341 |
 | [`tool-description-enter-worktree.md`](../system-prompts/tool-description-enter-worktree.md) | Create an isolated git worktree. | 1,018 | 2.1.332 | 2.1.332 |
 | [`tool-description-report-findings.md`](../system-prompts/tool-description-report-findings.md) | Report code-review findings as a typed list. | 863 | 2.1.332 | 2.1.332 |
 | [`tool-description-exit-worktree.md`](../system-prompts/tool-description-exit-worktree.md) | Exit a worktree session and return to the original directory. | 769 | 2.1.332 | 2.1.332 |
@@ -52,8 +52,8 @@ _Sorted by init (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 4,322 | 2.1.332 | 2.1.337 |
-| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,070 | 2.1.332 | 2.1.337 |
-| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 955 | 2.1.332 | 2.1.337 |
-| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 940 | 2.1.332 | 2.1.337 |
-| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 800 | 2.1.332 | 2.1.337 |
+| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 4,322 | 2.1.332 | 2.1.341 |
+| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,070 | 2.1.332 | 2.1.341 |
+| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 955 | 2.1.332 | 2.1.341 |
+| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 940 | 2.1.332 | 2.1.341 |
+| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 800 | 2.1.332 | 2.1.341 |

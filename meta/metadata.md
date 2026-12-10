@@ -2,18 +2,18 @@
 
 ## Embedded Metadata
 
-- Package URL: @anthropic-ai/claude-code
-- README URL: https://code.claude.com/docs/en/overview
+- Package URL: n/a
+- README URL: n/a
 
 ## Bundle
 
-- Entry bytes: 101168148 bytes
-- Entry lines: 1328416
+- Entry bytes: 27895401 bytes
+- Entry lines: 2035972
 
 ## Inventory
 
 - File count: 4
-- Size bytes: 428307506
+- Size bytes: 300529074
 
 ### Extension Counts
 
@@ -33,11 +33,9 @@ _None detected_
 
 ## Snapshot Scan Provenance
 
-- Snapshot generated at: 2026-12-04 19:33:49 UTC
+- Snapshot generated at: 2026-12-10 14:39:05 UTC
 - Node runtime: `v24.22.3`
-- Config hash: `141735aae113fe7e2306bb45283ca255c8ca735e2438e80e50864efa02a85532`
-- Embedded build timestamp: 2026-12-04 04:46:11 UTC
-- Relative to embedded build timestamp: 14h 47m 38s (2026-12-04 04:46:11 UTC → 2026-12-04 19:33:49 UTC)
+- Config hash: `8eff9b997956cafefa5f45342feeaf71614751a7768b349fe1b15b1dce1bea59`
 
 ## Prompt Token Distribution
 
