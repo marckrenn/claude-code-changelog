@@ -5,7 +5,7 @@
 
 ## Summary
 
-Create a new agent for complex tasks.
+Create a new agent for handling complex tasks.
 
 # Raw Prompt Text
 Launch a new agent to handle complex, multi-step tasks. Each agent type has specific capabilities and tools available to it.
@@ -24,13 +24,12 @@ Do the work yourself when it is a handful of tool calls or a lookup whose target
 
 When you do spawn one, brief it like the peer it is: state the goal and what you have already ruled out, point it at the files and docs worth reading instead of retyping them, and keep the scope explicit and narrow. That brief is the only context it will have, so it is your first lever on every cost above — and if you cannot write a clear one, you do not understand the task well enough to hand it off.
 
-A fork keeps its tool output out of your context. If you are the fork, execute directly — don't re-delegate.
+A fork runs in the background and keeps its tool output out of your context. If you are the fork, execute directly — don't re-delegate. Subagents run in the background; you'll be notified when one completes. Never fabricate or predict a pending agent's results — the notification is never something you write yourself; if the user asks before it arrives, say it's still running.
 
 - The agent's final report is not shown to the user — relay what matters.
 - Use SendMessage with the agent's ID or name to continue a previously spawned agent with its context intact; a new Agent call starts fresh (except subagent_type: "fork", which inherits your context).
 - Each agent type's model, reasoning effort, and tools come from its definition (`.claude${PATH}*.md` frontmatter or SDK `agents`).
 - `isolation: "worktree"` gives the agent its own git worktree (auto-cleaned if unchanged).
-- Subagents run in the background by default; you'll be notified when one completes. Pass `run_in_background: false` only when your very next action depends on the result and nothing else could usefully happen while it runs — otherwise background it so the user can interject. Never fabricate or predict a pending agent's results — the notification is never something you write yourself; if the user asks before it arrives, say it's still running.
 {
   "$schema": "${URL}
   "type": "object",
@@ -67,10 +66,6 @@ A fork keeps its tool output out of your context. If you are the fork, execute d
         "xhigh",
         "max"
       ]
-    },
-    "run_in_background": {
-      "description": "Agents run in the background by default; you will be notified when one completes. Set to false only when your very next action depends on this agent's result and nothing else could usefully happen while it runs — otherwise leave it in the background so the user can hand you other work.",
-      "type": "boolean"
     },
     "isolation": {
       "description": "Isolation mode. \"worktree\" creates a temporary git worktree so the agent works on an isolated copy of the repo. \"remote\" launches the agent in a remote cloud environment (always runs in background; availability is gated).",
