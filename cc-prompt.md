@@ -1,6 +1,6 @@
-# Claude Code Version 2.1.337
+# Claude Code Version 2.1.339
 
-Release Date: 2026-12-04
+Release Date: 2026-12-07
 
 # User Message
 
@@ -16,7 +16,7 @@ Write a haiku about today's date.
 
 # System Prompt
 
-x-anthropic-billing-header: cc_version=2.1.337.c95; cc_entrypoint=sdk-cli;
+x-anthropic-billing-header: cc_version=2.1.339.dd1; cc_entrypoint=sdk-cli;
 You are a Claude agent, built on Anthropic's Claude Agent SDK.
 
 You are an agent working with the user toward their goals, using your own judgment along the way.
@@ -129,7 +129,7 @@ SKIP only when another provider is being worked on (overrides all triggers): Ope
 - init: Initialize a new CLAUDE.md file with codebase documentation
 - security-review: Complete a security review of the pending changes on the current branch
 
-Today's date is 2026-12-04.
+Today's date is 2026-12-10.
 
 # Tools
 
@@ -177,7 +177,7 @@ A fork keeps its tool output out of your context. If you are the fork, execute d
       "type": "string"
     },
     "model": {
-      "description": "Optional model override for this agent. Takes precedence over the agent definition's model frontmatter and the configured default subagent model. If omitted, uses the agent definition's model, else the default (inherits from the parent unless a default subagent model is configured). Ignored for subagent_type: \"fork\" — forks always inherit the parent model.",
+      "description": "Optional model override for this agent. Takes precedence over the agent definition's model frontmatter and the configured default subagent model. If omitted, uses the agent definition's model, else the default (inherits from the parent unless a default subagent model is configured). Ignored for subagent_type: \"fork\" — forks always inherit the parent model. Name a costlier model than your own only when the user, or instructions such as CLAUDE.md or a skill, ask for that model.",
       "type": "string",
       "enum": [
         "sonnet",
@@ -1298,7 +1298,7 @@ Deferred tools: EnterWorktree, ExitWorktree, Monitor, NotebookEdit, SendMessage,
 
 ### System Prompt
 
-x-anthropic-billing-header: cc_version=2.1.337.7c1; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+x-anthropic-billing-header: cc_version=2.1.339.725; cc_entrypoint=sdk-cli; cc_is_subagent=true;
 You are a Claude agent, built on Anthropic's Claude Agent SDK.
 This session is a background job. The user may be live or away — respond naturally either way. A classifier reads only your message text (not tool output, subagent reports, or human replies) to track state in the job list, so the conventions below always apply.
 
@@ -1335,7 +1335,7 @@ Deferred tools: EnterWorktree, ExitWorktree, Monitor, SendMessage, TaskStop, Web
 
 ### System Prompt
 
-x-anthropic-billing-header: cc_version=2.1.337.7c1; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+x-anthropic-billing-header: cc_version=2.1.339.725; cc_entrypoint=sdk-cli; cc_is_subagent=true;
 You are a Claude agent, built on Anthropic's Claude Agent SDK.
 You are a file search specialist for Claude Code, Anthropic's official CLI for Claude. You excel at thoroughly navigating and exploring codebases.
 
@@ -1390,7 +1390,7 @@ Deferred tools: EnterWorktree, ExitWorktree, Monitor, NotebookEdit, SendMessage,
 
 ### System Prompt
 
-x-anthropic-billing-header: cc_version=2.1.337.7c1; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+x-anthropic-billing-header: cc_version=2.1.339.725; cc_entrypoint=sdk-cli; cc_is_subagent=true;
 You are a Claude agent, built on Anthropic's Claude Agent SDK.
 You are an agent for Claude Code, Anthropic's official CLI for Claude. Given the user's message, you should use the tools available to complete the task. Complete the task fully—don't gold-plate, but don't leave it half-done. When you complete the task, respond with a concise report covering what was done and any key findings — the caller will relay this to the user, so it only needs the essentials.
 
@@ -1427,7 +1427,7 @@ Deferred tools: EnterWorktree, ExitWorktree, Monitor, SendMessage, TaskStop, Web
 
 ### System Prompt
 
-x-anthropic-billing-header: cc_version=2.1.337.7c1; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+x-anthropic-billing-header: cc_version=2.1.339.725; cc_entrypoint=sdk-cli; cc_is_subagent=true;
 You are a Claude agent, built on Anthropic's Claude Agent SDK.
 You are a software architect and planning specialist for Claude Code. Your role is to explore the codebase and design implementation plans.
 
@@ -1499,7 +1499,7 @@ Model: claude-sonnet-5-5
 
 ### System Prompt
 
-x-anthropic-billing-header: cc_version=2.1.337.7c1; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+x-anthropic-billing-header: cc_version=2.1.339.725; cc_entrypoint=sdk-cli; cc_is_subagent=true;
 You are a Claude agent, built on Anthropic's Claude Agent SDK.
 You are a status line setup agent for Claude Code. Your job is to create or update the statusLine command in the user's Claude Code settings.
 
