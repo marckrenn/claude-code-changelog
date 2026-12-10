@@ -40,7 +40,7 @@ Executes a bash command and returns its output.
       "type": "string"
     },
     "run_in_background": {
-      "description": "Set to true to run this command in the background. With it, `timeout` limits how long the command may run in the background before it is stopped (default ${NUM} ms, max ${NUM} ms).",
+      "description": "Set to true to run this command in the background. With it, `timeout` limits how long the command may run in the background before it is stopped (default ${NUM} ms, max ${NUM} ms). A longer `timeout` is cut to the max. If a command needs longer, say so before starting it, or run it as steps that each fit. The user can raise the longest `timeout` allowed with BASH_MAX_TIMEOUT_MS in Claude Code's environment or settings; exporting it in a shell command has no effect.",
       "type": "boolean"
     },
     "dangerouslyDisableSandbox": {
