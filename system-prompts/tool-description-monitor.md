@@ -88,7 +88,7 @@ Prefer this over `command: 'websocat wss://…'` — it avoids the extra process
       "type": "string"
     },
     "timeout_ms": {
-      "description": "Kill the monitor after this deadline. Default 300000ms. Deadlines above 600000ms are capped to 600000ms. You are notified at expiry and can re-arm.",
+      "description": "Kill the monitor after this deadline. Default 300000ms. Deadlines above 1800000ms are capped to 1800000ms. You are notified at expiry and can re-arm.",
       "default": ${NUM},
       "type": "number",
       "minimum": ${NUM},
