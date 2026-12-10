@@ -1,62 +1,870 @@
 # Claude Code CLI Surface x.y.z
 
+<!-- source-unavailable-note -->
+> **Note:** Releases after 2.1.337 ship the Claude Code binary without its JavaScript source, so commands, options, environment variables and models can no longer be read from it. This file shows 2.1.337, the last release where they could.
+
 ## Summary
 
-- Commands: 0
-- Options: 0
-- Env vars: 24
+- Commands: 65
+- Options: 146
+- Env vars: 405
 - Config keys: 0
 - Tools: 23
 - Skills: 13
-- Models: 26
+- Models: 229
 - Providers: 8
 
 ## Commands
 
 ### Names
 
-_None detected_
+- `accept-program`
+- `add`
+- `add-from-claude-desktop`
+- `add-json`
+- `agents`
+- `auth`
+- `auto-mode`
+- `clear`
+- `code-review`
+- `config`
+- `configure`
+- `critique`
+- `defaults`
+- `design-login`
+- `details`
+- `disable`
+- `doctor`
+- `edit-chrome-settings`
+- `edit-hook`
+- `edit-memory-settings`
+- `edit-permission-rules`
+- `edit-sandbox-settings`
+- `edit-skill-overrides`
+- `enable`
+- `eval`
+- `export`
+- `find`
+- `gateway`
+- `get`
+- `import`
+- `import-conversations`
+- `init`
+- `install`
+- `label`
+- `list`
+- `login`
+- `logout`
+- `marketplace`
+- `mcp`
+- `plugin`
+- `project`
+- `prune`
+- `purge`
+- `remote-control`
+- `remote-control-only-plugins`
+- `remove`
+- `reset`
+- `reset-project-choices`
+- `restore-set-aside`
+- `run`
+- `sandbox`
+- `serve`
+- `setup`
+- `setup-token`
+- `show`
+- `status`
+- `tag`
+- `test`
+- `ultrareview`
+- `uninstall`
+- `update`
+- `validate`
+- `workspace-trust`
+- `worktree-hook`
+- `xaa`
 
 ### Specs
 
-_None detected_
+- `accept-program [path]`
+- `add <name> <commandOrUrl> [args...]`
+- `add <source>`
+- `add-from-claude-desktop`
+- `add-json <name> <json>`
+- `agents`
+- `auth`
+- `auto-mode`
+- `clear`
+- `code-review`
+- `config`
+- `configure <plugin>`
+- `critique`
+- `defaults`
+- `design-login`
+- `details <name>`
+- `disable [plugin]`
+- `doctor`
+- `edit-chrome-settings`
+- `edit-hook`
+- `edit-memory-settings`
+- `edit-permission-rules`
+- `edit-sandbox-settings`
+- `edit-skill-overrides`
+- `enable <plugin>`
+- `eval`
+- `eval [target]`
+- `export`
+- `find`
+- `gateway`
+- `get <name>`
+- `import`
+- `import-conversations <exportPath>`
+- `init`
+- `init [name]`
+- `init <name>`
+- `install`
+- `install [target]`
+- `install <plugin>`
+- `label <answer> <ids...>`
+- `list`
+- `login`
+- `login <name>`
+- `logout`
+- `logout <name>`
+- `marketplace`
+- `mcp`
+- `plugin`
+- `project`
+- `prune`
+- `purge [path]`
+- `remote-control`
+- `remote-control-only-plugins`
+- `remove <name>`
+- `reset`
+- `reset-project-choices`
+- `restore-set-aside <plugin>`
+- `run`
+- `sandbox`
+- `serve`
+- `setup`
+- `setup-token`
+- `show`
+- `show [names...]`
+- `status`
+- `tag [path]`
+- `test [dir]`
+- `ultrareview [target]`
+- `uninstall`
+- `uninstall <plugin>`
+- `update`
+- `update [name]`
+- `update <plugin>`
+- `validate <path>`
+- `workspace-trust`
+- `worktree-hook`
+- `xaa`
 
 ## Options
 
 ### Flags
 
-_None detected_
+- `--ablation`
+- `--add-cases`
+- `--add-dir`
+- `--agent`
+- `--agents`
+- `--all`
+- `--allow-dangerously-skip-permissions`
+- `--allow-real-servers`
+- `--allow-tools`
+- `--allowed-tools`
+- `--allowedTools`
+- `--author`
+- `--author-email`
+- `--available`
+- `--bare`
+- `--betas`
+- `--callback-port`
+- `--case`
+- `--check`
+- `--chrome`
+- `--claudeai`
+- `--client-id`
+- `--client-secret`
+- `--compare`
+- `--concurrency`
+- `--config`
+- `--console`
+- `--continue`
+- `--controls-for`
+- `--cwd`
+- `--dangerously-skip-permissions`
+- `--data-size`
+- `--debug`
+- `--debug-file`
+- `--description`
+- `--desktop`
+- `--disable-slash-commands`
+- `--disallow-tools`
+- `--disallowed-tools`
+- `--disallowedTools`
+- `--discard`
+- `--dry-run`
+- `--effort`
+- `--email`
+- `--env`
+- `--eval-dir`
+- `--extras`
+- `--fallback-model`
+- `--file`
+- `--force`
+- `--fork-session`
+- `--forward-subagent-text`
+- `--from-pr`
+- `--header`
+- `--history`
+- `--id-token`
+- `--ide`
+- `--include-hook-events`
+- `--include-partial-messages`
+- `--interactive`
+- `--json`
+- `--judge-model`
+- `--keep-data`
+- `--keep-temp`
+- `--label`
+- `--limit`
+- `--marketplace`
+- `--max-cost`
+- `--max-cost-usd`
+- `--mcp-config`
+- `--message`
+- `--mocks`
+- `--model`
+- `--name`
+- `--no-browser`
+- `--no-chrome`
+- `--no-post`
+- `--no-publish`
+- `--no-scaffold`
+- `--no-session-persistence`
+- `--output-dir`
+- `--path`
+- `--permission-mode`
+- `--plugin-dir`
+- `--plugin-url`
+- `--port`
+- `--post`
+- `--print`
+- `--prune`
+- `--publish-report`
+- `--push`
+- `--remote`
+- `--remote-control-session-name-prefix`
+- `--replay-user-messages`
+- `--report`
+- `--resolve`
+- `--restricted`
+- `--resume`
+- `--run`
+- `--runs`
+- `--safe-mode`
+- `--sample`
+- `--scaffold`
+- `--scope`
+- `--session-id`
+- `--session-tunnel`
+- `--setting-sources`
+- `--settings`
+- `--sparse`
+- `--sso`
+- `--status`
+- `--strict`
+- `--strict-mcp-config`
+- `--tag`
+- `--text`
+- `--threshold`
+- `--timeout`
+- `--tmux`
+- `--tools`
+- `--trace`
+- `--transport`
+- `--trust-only`
+- `--trust-plugin`
+- `--trust-workspace`
+- `--trusted-folder`
+- `--values-stdin`
+- `--verbose`
+- `--with`
+- `--worktree`
+- `--yes`
+- `-a`
+- `-c`
+- `-d`
+- `-e`
+- `-f`
+- `-H`
+- `-i`
+- `-j`
+- `-m`
+- `-n`
+- `-p`
+- `-r`
+- `-s`
+- `-t`
+- `-w`
+- `-y`
 
 ### Specs
 
-_None detected_
+- `--ablation <mode>`
+- `--add-cases <file>`
+- `--add-dir <directories...>`
+- `--add-dir <directory>`
+- `--agent <agent>`
+- `--agents <json-or-file>`
+- `--all`
+- `--allow-dangerously-skip-permissions`
+- `--allow-real-servers`
+- `--allow-tools <tools...>`
+- `--allowedTools, --allowed-tools <tools...>`
+- `--author <name>`
+- `--author-email <email>`
+- `--available`
+- `--bare`
+- `--betas <betas...>`
+- `--callback-port <port>`
+- `--case <glob>`
+- `--check <checks...>`
+- `--chrome`
+- `--claudeai`
+- `--client-id <clientId>`
+- `--client-secret`
+- `--compare`
+- `--config <key=value>`
+- `--console`
+- `--continue`
+- `--controls-for <ref>`
+- `--cwd <dir>`
+- `--cwd <path>`
+- `--dangerously-skip-permissions`
+- `--data-size [plugin]`
+- `--debug-file <path>`
+- `--description <text>`
+- `--desktop`
+- `--disable-slash-commands`
+- `--disallow-tools <tools...>`
+- `--disallowedTools, --disallowed-tools <tools...>`
+- `--discard`
+- `--dry-run`
+- `--effort <level>`
+- `--email <email>`
+- `--eval-dir <dir>`
+- `--extras`
+- `--fallback-model <model>`
+- `--file <specs...>`
+- `--force`
+- `--fork-session`
+- `--forward-subagent-text`
+- `--from-pr [value]`
+- `--history`
+- `--id-token <jwt>`
+- `--ide`
+- `--include-hook-events`
+- `--include-partial-messages`
+- `--json`
+- `--json [path]`
+- `--judge-model <model>`
+- `--keep-data`
+- `--keep-temp`
+- `--label <prefix>`
+- `--limit <n>`
+- `--marketplace <source>`
+- `--max-cost <dollars>`
+- `--max-cost-usd <usd>`
+- `--mcp-config <config>`
+- `--mcp-config <configs...>`
+- `--mocks <mode>`
+- `--model <model>`
+- `--name <slug>`
+- `--no-browser`
+- `--no-chrome`
+- `--no-post`
+- `--no-publish`
+- `--no-scaffold`
+- `--no-session-persistence`
+- `--output-dir <dir>`
+- `--path <absolute>`
+- `--path <path...>`
+- `--permission-mode <mode>`
+- `--plugin-dir <path>`
+- `--plugin-url <url>`
+- `--port <port>`
+- `--post`
+- `--prune`
+- `--publish-report`
+- `--push`
+- `--remote <name>`
+- `--remote-control-session-name-prefix <prefix>`
+- `--replay-user-messages`
+- `--report <path>`
+- `--resolve <ref...>`
+- `--restricted`
+- `--run <run>`
+- `--runs <n>`
+- `--safe-mode`
+- `--sample <n>`
+- `--scaffold`
+- `--scope <scope>`
+- `--session-id <uuid>`
+- `--session-tunnel`
+- `--setting-sources <sources>`
+- `--settings <file-or-json>`
+- `--sparse <paths...>`
+- `--sso`
+- `--status`
+- `--strict`
+- `--strict-mcp-config`
+- `--tag <tag...>`
+- `--text`
+- `--threshold <0..1>`
+- `--timeout <minutes>`
+- `--tmux`
+- `--tools <tools...>`
+- `--trace <ref...>`
+- `--trust-only`
+- `--trust-plugin`
+- `--trust-workspace`
+- `--trusted-folder <absolute>`
+- `--values-stdin`
+- `--verbose`
+- `--with <components...>`
+- `--yes`
+- `-a, --all`
+- `-c, --continue`
+- `-d, --debug`
+- `-d, --debug [filter]`
+- `-e, --env <env...>`
+- `-f, --force`
+- `-H, --header <header...>`
+- `-i, --interactive`
+- `-j, --concurrency <n>`
+- `-m, --message <msg>`
+- `-n, --name <name>`
+- `-p, --print`
+- `-r, --resume [value]`
+- `-s, --scope <scope>`
+- `-t, --transport <transport>`
+- `-w, --worktree [name]`
+- `-y, --yes`
 
 ## Env Vars
 
+- `__CFB`
 - `__MINIMATCH_TESTING_PLATFORM__`
+- `AI_AGENT`
+- `ALACRITTY_LOG`
+- `ALL_PROXY`
+- `ANTHROPIC_API_KEY`
+- `ANTHROPIC_AUTH_TOKEN`
+- `ANTHROPIC_AWS_API_KEY`
+- `ANTHROPIC_AWS_BASE_URL`
+- `ANTHROPIC_BASE_URL`
+- `ANTHROPIC_BEDROCK_BASE_URL`
+- `ANTHROPIC_BEDROCK_MANTLE_BASE_URL`
+- `ANTHROPIC_BEDROCK_SERVICE_TIER`
+- `ANTHROPIC_CONFIG_DIR`
+- `ANTHROPIC_CUSTOM_HEADERS`
+- `ANTHROPIC_FEDERATION_RULE_ID`
+- `ANTHROPIC_FOUNDRY_API_KEY`
 - `ANTHROPIC_LOG`
+- `ANTHROPIC_MODEL`
+- `ANTHROPIC_ORGANIZATION_ID`
+- `ANTHROPIC_PROFILE`
+- `ANTHROPIC_SMALL_FAST_MODEL`
+- `ANTHROPIC_UNIX_SOCKET`
+- `ANTHROPIC_VERTEX_BASE_URL`
+- `APP_URL`
+- `APPDATA`
+- `AUTOMODE_DECISION_LOG`
+- `AWS_ACCESS_KEY_ID`
+- `AWS_CONFIG_FILE`
+- `AWS_DEFAULT_REGION`
+- `AWS_EXECUTION_ENV`
+- `AWS_LAMBDA_BENCHMARK_MODE`
+- `AWS_LAMBDA_FUNCTION_NAME`
+- `AWS_LOGIN_CACHE_DIRECTORY`
+- `AWS_PROFILE`
+- `AWS_REGION`
+- `AWS_SECRET_ACCESS_KEY`
+- `AWS_SESSION_TOKEN`
+- `AWS_SHARED_CREDENTIALS_FILE`
+- `AWS_WEB_IDENTITY_TOKEN_FILE`
+- `AZURE_ADDITIONALLY_ALLOWED_TENANTS`
+- `AZURE_AUTHORITY_HOST`
+- `AZURE_CLIENT_CERTIFICATE_PASSWORD`
+- `AZURE_CLIENT_CERTIFICATE_PATH`
+- `AZURE_CLIENT_ID`
+- `AZURE_CLIENT_SECRET`
+- `AZURE_CLIENT_SEND_CERTIFICATE_CHAIN`
+- `AZURE_FEDERATED_TOKEN_FILE`
+- `AZURE_FUNCTIONS_ENVIRONMENT`
+- `AZURE_IDENTITY_DISABLE_MULTITENANTAUTH`
+- `AZURE_PASSWORD`
+- `AZURE_POD_IDENTITY_AUTHORITY_HOST`
+- `AZURE_REGIONAL_AUTHORITY_NAME`
+- `AZURE_TENANT_ID`
+- `AZURE_TOKEN_CREDENTIALS`
+- `AZURE_USERNAME`
+- `BASH_MAX_OUTPUT_LENGTH`
+- `BETA_TRACING_ENDPOINT`
+- `BUGHUNTER_DEV_BUNDLE_B64`
+- `BUGHUNTER_FLEET_SIZE`
+- `BUILDKITE`
+- `BUN_CRASH_REPORT_URL`
 - `BUN_DISABLE_DYNAMIC_CHUNK_SIZE`
 - `BUN_ENV`
 - `BUN_INSPECT_NOTIFY`
+- `BUN_OPTIONS`
+- `C`
+- `C9_PID`
+- `C9_USER`
+- `CCR_AGENT_PROXY_TOKEN_FILE_DESCRIPTOR`
+- `CCR_ON_BRANCH_DEFAULT_GUARD`
+- `CCR_SHR_SSE_HINTS`
+- `CCR_SPAWN_TIMESTAMP_MS`
+- `CF_PAGES`
+- `CIRCLECI`
+- `CLAUDE_AGENT_SDK_CLIENT_APP`
+- `CLAUDE_AGENT_SDK_VERSION`
+- `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE`
+- `CLAUDE_AX_SCREEN_READER`
+- `CLAUDE_BASH_MAINTAIN_PROJECT_WORKING_DIR`
+- `CLAUDE_BG_AUTH_SNAPSHOT_PATH`
+- `CLAUDE_BG_BACKEND`
+- `CLAUDE_BG_PTY_AUTH`
+- `CLAUDE_BG_SOCKET_TOKENS_PATH`
+- `CLAUDE_BG_SOURCE`
+- `CLAUDE_BRIDGE_REATTACH_GROUPING`
+- `CLAUDE_BRIDGE_REATTACH_SEQ`
+- `CLAUDE_BRIDGE_REATTACH_SESSION`
+- `CLAUDE_BYTE_STREAM_IDLE_TIMEOUT_MS`
+- `CLAUDE_CODE_ACCOUNT_UUID`
+- `CLAUDE_CODE_ALT_SCREEN_FULL_REPAINT`
+- `CLAUDE_CODE_API_BASE_URL`
+- `CLAUDE_CODE_API_KEY_FILE_DESCRIPTOR`
+- `CLAUDE_CODE_ATTRIBUTION_HEADER`
+- `CLAUDE_CODE_BLOCKING_LIMIT_OVERRIDE`
+- `CLAUDE_CODE_BRIDGE_MCP_CARRIER`
+- `CLAUDE_CODE_BYOC_ENABLE_DATADOG`
+- `CLAUDE_CODE_CHILD_SESSION`
+- `CLAUDE_CODE_CLASSIFIER_SUMMARY`
+- `CLAUDE_CODE_CONTAINER_ID`
+- `CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS`
+- `CLAUDE_CODE_COORDINATOR_MODE`
+- `CLAUDE_CODE_COUNT_GARBAGE_COLLECTIONS`
+- `CLAUDE_CODE_CUSTOM_OAUTH_URL`
+- `CLAUDE_CODE_DAEMON_COLD_START`
+- `CLAUDE_CODE_DISABLE_AUTO_MEMORY`
+- `CLAUDE_CODE_DISABLE_FEATURE_FLAGS`
+- `CLAUDE_CODE_DISABLE_NESTED_SESSION_ID`
+- `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`
+- `CLAUDE_CODE_DONT_INHERIT_ENV`
+- `CLAUDE_CODE_ENABLE_APPEND_SUBAGENT_PROMPT`
+- `CLAUDE_CODE_ENABLE_AWAY_SUMMARY`
+- `CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION`
+- `CLAUDE_CODE_ENABLE_PROXY_AUTH_HELPER`
+- `CLAUDE_CODE_ENABLE_TELEMETRY`
+- `CLAUDE_CODE_ENHANCED_TELEMETRY_BETA`
+- `CLAUDE_CODE_ENTRYPOINT`
+- `CLAUDE_CODE_ENVIRONMENT_KIND`
+- `CLAUDE_CODE_ENVIRONMENT_RUNNER_VERSION`
+- `CLAUDE_CODE_EXTRA_BODY`
+- `CLAUDE_CODE_EXTRA_METADATA`
+- `CLAUDE_CODE_FORCE_WINDOWS_CREDMAN`
+- `CLAUDE_CODE_GLOB_HIDDEN`
+- `CLAUDE_CODE_GLOB_NO_IGNORE`
+- `CLAUDE_CODE_HOST_AUTH_ENV_VAR`
+- `CLAUDE_CODE_HOST_AUTH_REFRESH_TIMEOUT_MS`
+- `CLAUDE_CODE_HOST_CHECKED_FOLDER`
+- `CLAUDE_CODE_HOST_PLATFORM`
+- `CLAUDE_CODE_HOVER_REST`
+- `CLAUDE_CODE_IDLE_THRESHOLD_MINUTES`
+- `CLAUDE_CODE_IDLE_TOKEN_THRESHOLD`
+- `CLAUDE_CODE_IGNORE_PERSISTED_TRUST`
+- `CLAUDE_CODE_JIT_POLICY_AFTER_STARTUP`
+- `CLAUDE_CODE_MAX_OUTPUT_TOKENS`
+- `CLAUDE_CODE_MAX_TURNS`
+- `CLAUDE_CODE_MEMORY_PUSH_DELETE_MODE`
+- `CLAUDE_CODE_OAUTH_CLIENT_ID`
+- `CLAUDE_CODE_OAUTH_REFRESH_TOKEN`
+- `CLAUDE_CODE_OAUTH_SCOPES`
+- `CLAUDE_CODE_OAUTH_TOKEN`
+- `CLAUDE_CODE_ORGANIZATION_UUID`
+- `CLAUDE_CODE_OTEL_HEADERS_HELPER_DEBOUNCE_MS`
+- `CLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATE`
+- `CLAUDE_CODE_PLUGIN_DIRS`
+- `CLAUDE_CODE_PROJECT_DIR_NAME`
+- `CLAUDE_CODE_PROVIDER_MANAGED_BY_HOST`
+- `CLAUDE_CODE_RATE_LIMIT_TIER`
+- `CLAUDE_CODE_REFUSAL_FALLBACK_CATCH_ALL`
+- `CLAUDE_CODE_RELAUNCH_FOLDERS_LEFT_OUT`
+- `CLAUDE_CODE_REMOTE`
+- `CLAUDE_CODE_REMOTE_ENVIRONMENT_TYPE`
+- `CLAUDE_CODE_REMOTE_MEMORY_DIR`
+- `CLAUDE_CODE_REMOTE_SESSION_ID`
+- `CLAUDE_CODE_REMOTE_SESSION_ORIGIN`
+- `CLAUDE_CODE_RESTRICTED`
+- `CLAUDE_CODE_SAFE_MODE`
+- `CLAUDE_CODE_SCRIPT_CAPS`
+- `CLAUDE_CODE_SESSION_ACCESS_TOKEN`
+- `CLAUDE_CODE_SESSION_ID`
+- `CLAUDE_CODE_SESSION_KIND`
+- `CLAUDE_CODE_SHELL`
+- `CLAUDE_CODE_SIMPLE`
+- `CLAUDE_CODE_SKIP_PROMPT_HISTORY`
+- `CLAUDE_CODE_SLOW_OPERATION_THRESHOLD_MS`
+- `CLAUDE_CODE_SPAWN_TIMESTAMP_MS`
+- `CLAUDE_CODE_SPAWNED_BY_SERVER`
+- `CLAUDE_CODE_STARTUP_FAILURE_RESULTS`
+- `CLAUDE_CODE_SUBPROCESS_ENV_SCRUB`
+- `CLAUDE_CODE_SUBSCRIPTION_TYPE`
+- `CLAUDE_CODE_SUPERVISED`
+- `CLAUDE_CODE_TAGS`
+- `CLAUDE_CODE_THREAD_CPU_ONE_IN`
+- `CLAUDE_CODE_TMPDIR`
+- `CLAUDE_CODE_USE_ANTHROPIC_AWS`
+- `CLAUDE_CODE_USE_ANTHROPIC_GOOGLE_CLOUD`
+- `CLAUDE_CODE_USE_BEDROCK`
+- `CLAUDE_CODE_USE_FOUNDRY`
+- `CLAUDE_CODE_USE_MANTLE`
+- `CLAUDE_CODE_USE_POWERSHELL_TOOL`
+- `CLAUDE_CODE_USE_VERTEX`
+- `CLAUDE_CODE_WORKER_EPOCH`
+- `CLAUDE_CONFIG_DIR`
+- `CLAUDE_COWORK_MEMORY_EXTRA_GUIDELINES`
+- `CLAUDE_INTERNAL_ASSISTANT_TEAM_NAME`
+- `CLAUDE_INTERNAL_FC_OVERRIDES`
+- `CLAUDE_JOB_DIR`
+- `CLAUDE_MEMORY_STORES`
+- `CLAUDE_PTY_HEARTBEAT_MS`
+- `CLAUDE_PTY_HOST_EXEC`
+- `CLAUDE_PTY_ORPHAN_CHECK_MS`
+- `CLAUDE_PTY_RECORD`
+- `CLAUDE_REMOTE_CONTROL_SESSION_NAME_PREFIX`
+- `CLAUDE_RUNNER_ACTIVITY_FD`
+- `CLAUDE_RUNNER_SKIP_GIT_VERIFY`
+- `CLAUDE_RUNNER_USE_GIT_PROXY`
+- `CLAUDE_SECURESTORAGE_CONFIG_DIR`
+- `CLAUDE_SESSION_INGRESS_TOKEN_FILE`
+- `CLAUDE_SLOW_FIRST_BYTE_MS`
+- `CLAUDE_SSH_DAEMON_CHILD`
+- `CLAUDE_SSH_RUN_DIR`
+- `CLAUDE_TMPDIR`
+- `CLAUDE_TRUSTED_DEVICE_TOKEN`
+- `CLAUDECODE`
+- `CLOUD_ML_REGION`
+- `CLOUD_RUN_JOB`
+- `CLOUDSDK_CONFIG`
+- `CODER`
+- `CODER_WORKSPACE_NAME`
+- `CODESPACES`
+- `COMPUTER_USE_SWIFT_NODE_PATH`
+- `COMSPEC`
+- `COREPACK_ENABLE_AUTO_PIN`
+- `CURSOR_TRACE_ID`
+- `DAYTONA_WS_ID`
+- `DEBUG`
+- `DEBUG_AUTH`
+- `DENO_DEPLOYMENT_ID`
+- `DETECT_GCP_RETRIES`
+- `DEVPOD`
+- `DEVPOD_WORKSPACE_UID`
+- `DISABLE_AUTOUPDATER`
+- `DISABLE_COMPACT`
+- `DISABLE_ERROR_REPORTING`
+- `DISABLE_GROWTHBOOK`
+- `DISABLE_INSTALLATION_CHECKS`
+- `DISABLE_TELEMETRY`
+- `DISPLAY`
+- `DO_NOT_TRACK`
 - `DS_CHROMIUM_PATH`
+- `DYNO`
+- `ENABLE_ENHANCED_TELEMETRY_BETA`
+- `ENABLE_TOOL_SEARCH`
+- `FLY_APP_NAME`
+- `FLY_MACHINE_ID`
+- `FORCE_CODE_TERMINAL`
 - `FORCE_COLOR`
+- `FUNCTION_NAME`
+- `FUNCTION_TARGET`
+- `GAE_MODULE_NAME`
+- `GAE_SERVICE`
+- `GCE_METADATA_HOST`
+- `GCE_METADATA_IP`
+- `GCLOUD_PROJECT`
+- `GH_ENTERPRISE_TOKEN`
+- `GH_HOST`
+- `GH_TOKEN`
+- `GIT_CEILING_DIRECTORIES`
+- `GIT_CONFIG_COUNT`
+- `GIT_CONFIG_GLOBAL`
+- `GIT_DIR`
+- `GIT_DISCOVERY_ACROSS_FILESYSTEM`
+- `GIT_SSH_COMMAND`
+- `GITHUB_ACTION_PATH`
+- `GITHUB_ACTIONS`
+- `GITHUB_ENTERPRISE_TOKEN`
+- `GITHUB_ENV`
+- `GITHUB_EVENT_NAME`
+- `GITHUB_EVENT_PATH`
+- `GITHUB_TOKEN`
+- `GITHUB_WORKSPACE`
+- `GITLAB_CI`
+- `GITPOD_WORKSPACE_ID`
+- `GNOME_TERMINAL_SERVICE`
+- `GOOGLE_APPLICATION_CREDENTIALS`
+- `GOOGLE_CLOUD_PROJECT`
+- `GOOGLE_CLOUD_QUOTA_PROJECT`
+- `GOOGLE_CLOUD_WORKSTATIONS`
+- `HOME`
 - `HTTP_PROXY`
 - `HTTPS_PROXY`
+- `INK_SCREEN_READER`
+- `INTELLIJ_TERMINAL_COMMAND_BLOCKS`
+- `INTELLIJ_TERMINAL_COMMAND_BLOCKS_REWORKED`
+- `IS_SANDBOX`
+- `JAVA_TOOL_OPTIONS`
+- `K_CONFIGURATION`
+- `K_SERVICE`
+- `KITTY_WINDOW_ID`
+- `KONSOLE_VERSION`
+- `KUBERNETES_SERVICE_HOST`
+- `LOCALAPPDATA`
+- `MAX_THINKING_TOKENS`
+- `MCP_CLIENT_SECRET`
+- `METADATA_SERVER_DETECTION`
+- `MSYSTEM`
+- `N`
+- `NETLIFY`
+- `NO_PROXY`
 - `NODE`
 - `NODE_CHANNEL_FD`
 - `NODE_CLUSTER_SCHED_POLICY`
 - `NODE_DEBUG`
 - `NODE_ENV`
 - `NODE_EXTRA_CA_CERTS`
-- `NODE_PATH`
+- `NODE_INSPECTOR_IPC`
+- `NODE_OPTIONS`
+- `NODE_REPL_EXTERNAL_MODULE`
 - `NODE_TEST_CONTEXT`
 - `NODE_TEST_WORKER_ID`
 - `NODE_TLS_REJECT_UNAUTHORIZED`
 - `NODE_UNIQUE_ID`
 - `NODE_USE_ENV_PROXY`
 - `NODE_USE_SYSTEM_CA`
+- `OSTYPE`
+- `OTEL_EXPORTER_PROMETHEUS_HOST`
+- `OTEL_LOG_TOOL_CONTENT`
+- `OTEL_LOGS_EXPORT_INTERVAL`
+- `P`
+- `P4PORT`
+- `PATH`
+- `PATHEXT`
+- `PROJECT_DOMAIN`
+- `RAILWAY_ENVIRONMENT_NAME`
+- `RAILWAY_SERVICE_NAME`
+- `RENDER`
+- `REPL_ID`
+- `REPL_SLUG`
+- `RUNNER_ENVIRONMENT`
+- `RUNNER_OS`
+- `S`
+- `SDK_NATIVE_BIN`
+- `SELF_HOSTED_RUNNER_BASE_DIR`
+- `SELF_HOSTED_RUNNER_CHECKOUT_HOOK_TIMEOUT_MS`
+- `SELF_HOSTED_RUNNER_CLIENT_LABEL`
+- `SELF_HOSTED_RUNNER_CONFIGURE_GIT`
+- `SELF_HOSTED_RUNNER_CONFINE_REPO_SETTINGS`
+- `SELF_HOSTED_RUNNER_DEBUG_DIR`
+- `SELF_HOSTED_RUNNER_DEBUG_TOKEN_DIR`
+- `SELF_HOSTED_RUNNER_DEFER_SHUTDOWN_MAX_MS`
+- `SELF_HOSTED_RUNNER_DIFF_FINDS_NESTED_REPOSITORY`
+- `SELF_HOSTED_RUNNER_DRAIN_GRACE_MS`
+- `SELF_HOSTED_RUNNER_DRAIN_MARKER_FILE`
+- `SELF_HOSTED_RUNNER_DRAIN_WAIT_MS`
+- `SELF_HOSTED_RUNNER_ENVIRONMENT_SECRET`
+- `SELF_HOSTED_RUNNER_EXEC_PATH`
+- `SELF_HOSTED_RUNNER_HEALTH_PORT`
+- `SELF_HOSTED_RUNNER_HOLD_IDLE_FILE`
+- `SELF_HOSTED_RUNNER_HOOKS_DIR`
+- `SELF_HOSTED_RUNNER_HOST_CONFIG_DIR`
+- `SELF_HOSTED_RUNNER_HOST_CONFIG_SNAPSHOT`
+- `SELF_HOSTED_RUNNER_IDLE_SHUTDOWN_MS`
+- `SELF_HOSTED_RUNNER_LOCK_TO_ACCOUNT`
+- `SELF_HOSTED_RUNNER_LOG_FILE`
+- `SELF_HOSTED_RUNNER_MAX_HOLD_MS`
+- `SELF_HOSTED_RUNNER_MAX_LIFETIME_MS`
+- `SELF_HOSTED_RUNNER_NESTED_MODEL_ACCESS`
+- `SELF_HOSTED_RUNNER_NESTED_MODEL_ALLOW`
+- `SELF_HOSTED_RUNNER_NESTED_MODEL_CALL_BUDGET`
+- `SELF_HOSTED_RUNNER_POOL_SECRET`
+- `SELF_HOSTED_RUNNER_POST_SESSION_HOOK_TIMEOUT_MS`
+- `SELF_HOSTED_RUNNER_PUSH_OUTCOME_ON_RELEASE`
+- `SELF_HOSTED_RUNNER_REMOVE_SESSION_STATE`
+- `SELF_HOSTED_RUNNER_REPOSITORY_FOLDER`
+- `SELF_HOSTED_RUNNER_RETIRE_AT`
+- `SELF_HOSTED_RUNNER_SERVER_AUTO_MODE_LISTS`
+- `SELF_HOSTED_RUNNER_SESSION_IDLE_MS`
+- `SELF_HOSTED_RUNNER_SESSION_STOP_GRACE_MS`
+- `SELF_HOSTED_RUNNER_SIGKILL_TIMEOUT_MS`
+- `SELF_HOSTED_RUNNER_SKIP_AGENT_PROXY_CHECK`
+- `SELF_HOSTED_RUNNER_START_DIR`
+- `SELF_HOSTED_RUNNER_STARTUP_TIMEOUT_MS`
+- `SELF_HOSTED_RUNNER_TRUST_WORKSPACE`
+- `SELF_HOSTED_RUNNER_USE_ANTHROPIC_GH`
+- `SESSION_INGRESS_URL`
+- `SESSIONNAME`
+- `SHELL`
+- `SLASH_COMMAND_TOOL_CHAR_BUDGET`
+- `SPACE_CREATOR_USER_ID`
+- `SRT_DEBUG`
+- `SSH_CLIENT`
+- `SSH_CONNECTION`
+- `SSH_TTY`
+- `SSL_CERT_FILE`
+- `STY`
+- `SWE_BENCH_INSTANCE_ID`
+- `SWE_BENCH_RUN_ID`
+- `SWE_BENCH_TASK_ID`
+- `SYSTEMROOT`
 - `TERM`
+- `TERM_PROGRAM`
+- `TERMINAL_EMULATOR`
+- `TERMINATOR_UUID`
+- `TILIX_ID`
+- `TMUX`
+- `TSC_NONPOLLING_WATCHER`
+- `TSC_WATCHDIRECTORY`
+- `TSC_WATCHFILE`
+- `TZ`
+- `USER`
+- `USER_TYPE`
+- `V`
 - `VERBOSE_SSR`
+- `VERCEL`
+- `VSCODE_GIT_ASKPASS_MAIN`
+- `VSCODE_INSPECTOR_OPTIONS`
+- `VTE_VERSION`
+- `WAYLAND_DISPLAY`
+- `WEBSITE_SITE_NAME`
+- `WEBSITE_SKU`
+- `WSL_DISTRO_NAME`
+- `WT_SESSION`
+- `XDG_CONFIG_HOME`
+- `XDG_RUNTIME_DIR`
+- `XTERM_VERSION`
+- `ZELLIJ`
 
 ## Config Keys
 
@@ -106,32 +914,235 @@ _None detected_
 
 ## Models
 
-- `claude-aL9`
+- `claude-2.0`
+- `claude-2.1`
+- `claude-3-`
+- `claude-3-5-haiku`
+- `claude-3-5-haiku-20241022`
+- `claude-3-5-haiku-latest`
+- `claude-3-5-sonnet`
+- `claude-3-5-sonnet-20240620`
+- `claude-3-5-sonnet-20241022`
+- `claude-3-5-sonnet-latest`
+- `claude-3-7-sonnet`
+- `claude-3-7-sonnet-20250219`
+- `claude-3-7-sonnet-latest`
+- `claude-3-haiku`
+- `claude-3-haiku-20240307`
+- `claude-3-opus`
+- `claude-3-opus-20240229`
+- `claude-3-opus-latest`
+- `claude-3-sonnet`
+- `claude-3-sonnet-20240229`
+- `claude-admin-settings`
+- `claude-agent-proxy`
+- `claude-ai`
+- `claude-ai-external-token`
+- `claude-ai-oauth`
+- `claude-ai:`
+- `claude-api`
+- `claude-api-offer-line`
+- `claude-approvals`
+- `claude-apps-gateway`
+- `claude-artifacts`
+- `claude-audio-`
+- `claude-channel-`
+- `claude-chrome-screenshots-`
+- `claude-cli`
+- `claude-cli-design-sync`
+- `claude-cli-design-tool`
+- `claude-cli-native-`
+- `claude-cloud-trash`
+- `claude-code`
+- `claude-code-20250219`
+- `claude-code-android-emulator`
+- `claude-code-bash`
+- `claude-code-cli`
+- `claude-code-client-data-v1`
+- `claude-code-debug.txt`
+- `claude-code-desktop`
+- `claude-code-device`
+- `claude-code-docs`
+- `claude-code-error-tracking`
+- `claude-code-github-action`
+- `claude-code-guide`
+- `claude-code-ios-simulator`
+- `claude-code-jetbrains-plugin`
+- `claude-code-keeper`
+- `claude-code-manifest-v1`
+- `claude-code-marketplace`
+- `claude-code-mcp`
+- `claude-code-model-catalog-v1`
+- `Claude-Code-Plugin-Manager`
+- `claude-code-plugins`
+- `claude-code-previous`
+- `claude-code-release-signing-key`
+- `claude-code-remote`
+- `claude-code-sessions`
+- `claude-code-settings-signing-key`
+- `claude-code-side-query-2026-09-29`
+- `claude-code-sparse-paths.json`
+- `claude-code-tools`
+- `claude-code-url-handler.desktop`
+- `claude-code-userE`
+- `claude-code:typed-install`
+- `claude-code.hostOnlyNativeTool`
+- `claude-code.js`
+- `claude-code.state.atom`
+- `claude-code.state.derived`
+- `claude-community`
+- `claude-context`
+- `claude-coworker`
+- `claude-coworker-terminal`
+- `Claude-Data`
+- `claude-design-command`
+- `claude-design-contextual`
 - `claude-desktop`
 - `claude-desktop-3p`
+- `claude-dev`
+- `claude-device`
+- `claude-device-hooks-`
+- `claude-empty-`
+- `claude-eval-9`
+- `claude-eval-auth-`
+- `claude-export-import`
+- `claude-fable-`
+- `claude-fable-5`
+- `claude-fable-5-1`
 - `claude-fable-5-2`
-- `claude-fL9`
+- `claude-for-chrome`
+- `claude-for-financial-services`
+- `claude-for-legal`
+- `claude-gateway`
+- `claude-haiku-3-55`
 - `claude-haiku-4-5`
+- `claude-haiku-4-5-20251001`
+- `claude-haiku-5-5`
+- `claude-host-`
+- `claude-http-`
+- `claude-in-chrome`
+- `claude-in-slack`
+- `claude-in-teams`
+- `claude-local`
+- `claude-mcp-browser-bridge-`
+- `claude-md`
+- `claude-md-and-agents-md`
+- `claude-md-or-agents-md`
+- `claude-mods`
+- `claude-mythos-`
+- `claude-mythos-5`
+- `claude-mythos-5-1`
 - `claude-mythos-5-2`
+- `claude-mythos-preview`
+- `claude-nfa-`
+- `claude-only-plugins-`
+- `claude-opus-4`
 - `claude-opus-4-0`
 - `claude-opus-4-1`
+- `claude-opus-4-20250514`
 - `claude-opus-4-5`
 - `claude-opus-4-6`
 - `claude-opus-4-7`
 - `claude-opus-4-8`
 - `claude-opus-5`
 - `claude-opus-5-5`
-- `claude-pL9`
-- `claude-rL9`
+- `claude-paste-`
+- `claude-pdf-`
+- `claude-platform`
+- `claude-plugin-`
+- `claude-plugin-directory`
+- `claude-plugin-npm-view-`
+- `claude-plugin-session-`
+- `claude-plugin-telemetry-v1`
+- `claude-plugin-test`
+- `claude-plugin-test-`
+- `claude-plugins-community`
+- `claude-plugins-official`
+- `claude-pr-steward-`
+- `claude-pr-steward-is-working`
+- `claude-pr-steward-watching`
+- `claude-proactive`
+- `claude-process-`
+- `claude-prod`
+- `claude-prompt`
+- `claude-publish-`
+- `claude-pwd-ps-`
+- `claude-resume-`
+- `claude-review`
+- `claude-runner-`
+- `claude-runner-prep-`
+- `claude-runner-upstream-`
+- `claude-sandbox-`
+- `claude-science`
+- `claude-science-config.json`
+- `claude-security`
+- `claude-security-plugin`
+- `claude-security-review-closing`
+- `claude-seed`
+- `claude-seed-admin-`
+- `claude-seed-attrs-`
+- `claude-seed-ids-`
+- `claude-seed-index-`
+- `claude-seed-listings-`
+- `claude-seed-reads-`
+- `claude-seed-stage-`
+- `claude-self-hosted-runner`
+- `claude-settings`
+- `claude-ship-`
+- `claude-ship-watchingy`
+- `claude-skill-`
+- `claude-socks-`
+- `claude-sonnet-3-7`
+- `claude-sonnet-4`
 - `claude-sonnet-4-0`
 - `claude-sonnet-4-5`
+- `claude-sonnet-4-5-20250929`
 - `claude-sonnet-4-6`
 - `claude-sonnet-5`
 - `claude-sonnet-5-5`
+- `claude-sparse-`
+- `claude-ssh-config-`
+- `claude-staging.ai`
+- `claude-staging.fedstart.com`
+- `claude-staging.palantirfedstart.com`
+- `claude-swarm`
+- `claude-swarm-`
+- `claude-tag-data-viz`
+- `claude-tag-oncall`
+- `claude-tag-plugins`
+- `claude-tag-troubleshoot`
+- `claude-team-lead-entry-v1`
+- `claude-test`
+- `claude-upload-`
 - `claude-vscode`
-- `o2-J3`
+- `claude-wt-admin-`
+- `gemini-extension.json`
+- `haiku-3`
+- `haiku-3-5`
+- `haiku-4-5`
+- `haiku-5-5`
 - `o3-sH`
-- `o5-bbmin`
+- `o5-bmin`
+- `opus-3`
+- `opus-4`
+- `opus-4-0`
+- `opus-4-1`
+- `opus-4-5`
+- `opus-4-6`
+- `opus-4-7`
+- `opus-4-8`
+- `opus-5`
+- `opus-5-5`
+- `sonnet-3`
+- `sonnet-3-5`
+- `sonnet-3-7`
+- `sonnet-4`
+- `sonnet-4-0`
+- `sonnet-4-5`
+- `sonnet-4-5-20250929`
+- `sonnet-4-6`
+- `sonnet-5`
+- `sonnet-5-5`
 
 ## Providers
 
