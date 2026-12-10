@@ -33,17 +33,17 @@ _None detected_
 
 ## Snapshot Scan Provenance
 
-- Snapshot generated at: 2026-12-10 14:39:05 UTC
+- Snapshot generated at: 2026-12-10 16:26:52 UTC
 - Node runtime: `v24.22.3`
 - Config hash: `8eff9b997956cafefa5f45342feeaf71614751a7768b349fe1b15b1dce1bea59`
 
 ## Prompt Token Distribution
 
-- Total prompt tokens: 29,713
-- Token p95 / p99: 2,156 / 4,123
+- Total prompt tokens: 47,941
+- Token p95 / p99: 4,123 / 4,322
 
 ### By Kind
 
-- `tool`: 17,503 tokens (58.9%)
-- `agent`: 8,087 tokens (27.2%)
-- `system`: 4,123 tokens (13.9%)
+- `tool`: 21,605 tokens (45.1%)
+- `agent`: 19,282 tokens (40.2%)
+- `system`: 7,054 tokens (14.7%)

@@ -1,30 +1,35 @@
 # System Prompts Index – by last edit
 
-- Total prompt files: **29**
+- Total prompt files: **35**
 
 ## Categories
 
-- System prompts (1)
-- Tool prompts (23)
-- Agent prompts (5)
+- System prompts (3)
+- Tool prompts (26)
+- Agent prompts (6)
 
-## System prompts (1)
+## System prompts (3)
 
 _Sorted by last edit (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
 | [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Guidelines for authorized security testing. | 4,123 | 2.1.332 | 2.1.341 |
+| [`system-prompt-compaction.md`](../system-prompts/system-prompt-compaction.md) | Creating a detailed summary of the conversation. | 1,931 | 2.1.341 | 2.1.341 |
+| [`system-prompt-session-title.md`](../system-prompts/system-prompt-session-title.md) | Naming a coding session for user identification. | 1,000 | 2.1.341 | 2.1.341 |
 
-## Tool prompts (23)
+## Tool prompts (26)
 
 _Sorted by last edit (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`tool-description-agent.md`](../system-prompts/tool-description-agent.md) | Create a new agent for complex tasks. | 1,370 | 2.1.332 | 2.1.341 |
-| [`tool-description-bash.md`](../system-prompts/tool-description-bash.md) | Run a bash command and return its output. | 1,080 | 2.1.332 | 2.1.341 |
-| [`tool-description-monitor.md`](../system-prompts/tool-description-monitor.md) | Stream events from a long-running script. | 2,156 | 2.1.332 | 2.1.332 |
+| [`tool-description-monitor.md`](../system-prompts/tool-description-monitor.md) | Stream events from a long-running script. | 2,156 | 2.1.332 | 2.1.341 |
+| [`tool-description-ask-user-question.md`](../system-prompts/tool-description-ask-user-question.md) | Clarifying user decisions when blocked. | 1,682 | 2.1.341 | 2.1.341 |
+| [`tool-description-enter-plan-mode.md`](../system-prompts/tool-description-enter-plan-mode.md) | Guidance for user approval on implementation plans. | 1,540 | 2.1.341 | 2.1.341 |
+| [`tool-description-agent.md`](../system-prompts/tool-description-agent.md) | Create a new agent for handling complex tasks. | 1,370 | 2.1.332 | 2.1.341 |
+| [`tool-description-bash.md`](../system-prompts/tool-description-bash.md) | Executing bash commands and returning output. | 1,080 | 2.1.332 | 2.1.341 |
+| [`tool-description-exit-plan-mode.md`](../system-prompts/tool-description-exit-plan-mode.md) | Ready for user approval of the plan. | 880 | 2.1.341 | 2.1.341 |
 | [`tool-description-send-message.md`](../system-prompts/tool-description-send-message.md) | Send a message to another agent. | 1,633 | 2.1.332 | 2.1.332 |
 | [`tool-description-cron-create.md`](../system-prompts/tool-description-cron-create.md) | Schedule a prompt for future execution. | 1,582 | 2.1.332 | 2.1.332 |
 | [`tool-description-workflow.md`](../system-prompts/tool-description-workflow.md) | Execute a workflow script that orchestrates subagents. | 1,554 | 2.1.332 | 2.1.332 |
@@ -46,12 +51,13 @@ _Sorted by last edit (newest first)._
 | [`tool-description-cron-list.md`](../system-prompts/tool-description-cron-list.md) | Display all scheduled cron jobs. | 64 | 2.1.332 | 2.1.332 |
 | [`tool-description-deferred-tool-placeholder.md`](../system-prompts/tool-description-deferred-tool-placeholder.md) | A placeholder for deferred tool loading. | 33 | 2.1.332 | 2.1.332 |
 
-## Agent prompts (5)
+## Agent prompts (6)
 
 _Sorted by last edit (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
+| [`agent-prompt-claude-code-guide.md`](../system-prompts/agent-prompt-claude-code-guide.md) | Helping users understand Claude Code and API. | 11,195 | 2.1.341 | 2.1.341 |
 | [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 4,322 | 2.1.332 | 2.1.341 |
 | [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,070 | 2.1.332 | 2.1.341 |
 | [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 955 | 2.1.332 | 2.1.341 |
