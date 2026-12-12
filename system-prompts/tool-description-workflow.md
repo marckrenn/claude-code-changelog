@@ -12,7 +12,7 @@ Execute a workflow script that orchestrates subagents.
 | Expression | Hint | Reference |
 | --- | --- | --- |
 | `EXPR_1` | None | None |
-| `EXPR_2` | None | None |
+| `EXPR_2` | JSON stringified value | None |
 | `EXPR_3` | None | None |
 
 # Raw Prompt Text
@@ -39,14 +39,12 @@ The canonical multi-stage pattern — pipeline by default, each dimension verifi
   const results = await pipeline(
     DIMENSIONS,
     d => agent(d.prompt, {label: `review:${EXPR_1}`, phase: 'Review', schema: FINDINGS_SCHEMA}),
-    review => parallel(review.findings.map(f => () =>
-      agent(`Adversarially verify: ${EXPR_2}`, {label: `verify:${EXPR_3}`, phase: 'Verify', schema: VERDICT_SCHEMA})
-        .then(v => ({...f, verdict: v}))
-    ))
+    // One verifier per reviewer, not per finding, so more findings don't mean more agents.
+    ({findings}, d) => findings.length &&
+      agent(`Adversarially verify each: ${EXPR_2}`, {label: `verify:${EXPR_3}`, phase: 'Verify', schema: VERDICTS_SCHEMA})
+        .then(v => ({verdicts: v, findings}), e => ({error: e.message, findings}))
   )
-  const confirmed = results.flat().filter(Boolean).filter(f => f.verdict?.isReal)
-  return { confirmed }
-  // Dimension 'bugs' findings verify while dimension 'perf' is still reviewing. No wasted wall-clock.
+  return results.filter(Boolean)
 
 Before writing a script, load the `workflow-authoring` skill — the workflow authoring reference: script API and gotchas, resume, the **Ultracode** section, quality patterns, worked examples.
 
