@@ -28,7 +28,7 @@ If called outside an EnterWorktree session, the tool is a **no-op**: it reports 
 
 - `action` (required): `"keep"` or `"remove"`
   - `"keep"` — leave the worktree directory and branch intact on disk. Use this if the user wants to come back to the work later, or if there are changes to preserve.
-  - `"remove"` — delete the worktree directory, and its branch too unless a hook made the worktree or git refuses the delete. Use this for a clean exit when the work is done or abandoned.
+  - `"remove"` — delete the worktree directory, and its branch too unless a hook made the worktree or git refuses the delete; the result says if the branch could not be deleted. Use this for a clean exit when the work is done or abandoned.
 - `discard_changes` (optional, default false): only meaningful with `action: "remove"`. If the worktree has uncommitted files or commits not on the original branch, the tool will REFUSE to remove it unless this is set to `true`. If the tool returns an error listing changes, confirm with the user before re-invoking with `discard_changes: true`. The tool also refuses while a task may be running in the worktree: wait for the task, or ask the user before stopping it, then call the tool again, or use `keep`.
 
 #### Behavior
@@ -43,7 +43,7 @@ If called outside an EnterWorktree session, the tool is a **no-op**: it reports 
   "type": "object",
   "properties": {
     "action": {
-      "description": "\"keep\" leaves the worktree and branch on disk; \"remove\" deletes the worktree and, unless a hook made it or git refuses, its branch.",
+      "description": "\"keep\" leaves the worktree and branch on disk; \"remove\" deletes the worktree and, unless a hook made it or git refuses, its branch; the result says if the branch could not be deleted.",
       "type": "string",
       "enum": [
         "keep",
