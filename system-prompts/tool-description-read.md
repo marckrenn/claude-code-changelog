@@ -5,7 +5,7 @@
 
 ## Summary
 
-Reads files from the local filesystem.
+Tool reads a file from the local filesystem.
 
 # Raw Prompt Text
 Reads a file from the local filesystem.
@@ -14,7 +14,7 @@ Reads a file from the local filesystem.
 - Reads up to ${NUM} lines by default.
 - When you already know which part of the file you need, only read that part. This can be important for larger files.
 - Results are returned using cat -n format, with line numbers starting at ${NUM}
-- Reads images (PNG, JPG, …) and presents them visually. Reads PDFs via the `pages` parameter (e.g. "${NUM}-${NUM}", max ${NUM} pages${PATH}; required for PDFs over ${NUM} pages). Reads Jupyter notebooks (.ipynb) as cells with outputs.
+- Reads images (PNG, JPG, …) and presents them visually. Reads PDFs via the `pages` parameter (e.g. "${NUM}-${NUM}", max ${NUM} pages${PATH}; not needed up to ${NUM} pages). Reads Jupyter notebooks (.ipynb) as cells with outputs.
 - Reading a directory, a missing file, or an empty file returns an error or system reminder rather than content.
 - Do NOT re-read a file you just edited to verify — Edit${PATH} would have errored if the change failed, and the harness tracks file state for you.
 {
