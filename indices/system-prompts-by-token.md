@@ -1,11 +1,11 @@
 # System Prompts Index – by tokens
 
-- Total prompt files: **35**
+- Total prompt files: **36**
 
 ## Categories
 
 - System prompts (3)
-- Tool prompts (26)
+- Tool prompts (27)
 - Agent prompts (6)
 
 ## System prompts (3)
@@ -14,11 +14,11 @@ _Sorted by tokens (desc)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Guidelines for authorized security testing. | 4,123 | 2.1.332 | 2.1.346 |
-| [`system-prompt-compaction.md`](../system-prompts/system-prompt-compaction.md) | Creating a detailed summary of the conversation. | 1,931 | 2.1.341 | 2.1.346 |
+| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Guidelines for authorized security testing. | 4,123 | 2.1.332 | 2.1.347 |
+| [`system-prompt-compaction.md`](../system-prompts/system-prompt-compaction.md) | Creating a detailed summary of the conversation. | 1,931 | 2.1.341 | 2.1.347 |
 | [`system-prompt-session-title.md`](../system-prompts/system-prompt-session-title.md) | Naming a coding session for easy identification. | 1,000 | 2.1.341 | 2.1.346 |
 
-## Tool prompts (26)
+## Tool prompts (27)
 
 _Sorted by tokens (desc)._
 
@@ -37,7 +37,7 @@ _Sorted by tokens (desc)._
 | [`tool-description-exit-plan-mode.md`](../system-prompts/tool-description-exit-plan-mode.md) | Ready for user approval of the plan. | 880 | 2.1.341 | 2.1.346 |
 | [`tool-description-report-findings.md`](../system-prompts/tool-description-report-findings.md) | Report code-review findings as a typed list. | 863 | 2.1.332 | 2.1.332 |
 | [`tool-description-exit-worktree.md`](../system-prompts/tool-description-exit-worktree.md) | Exit a worktree session and return to the original directory. | 769 | 2.1.332 | 2.1.346 |
-| [`tool-description-read.md`](../system-prompts/tool-description-read.md) | Reads files from the local filesystem. | 643 | 2.1.332 | 2.1.332 |
+| [`tool-description-read.md`](../system-prompts/tool-description-read.md) | Tool reads a file from the local filesystem. | 643 | 2.1.332 | 2.1.347 |
 | [`tool-description-notebook-edit.md`](../system-prompts/tool-description-notebook-edit.md) | Modify a cell in a Jupyter notebook. | 518 | 2.1.332 | 2.1.332 |
 | [`tool-description-list-agents.md`](../system-prompts/tool-description-list-agents.md) | List agents available for messaging. | 512 | 2.1.332 | 2.1.332 |
 | [`tool-description-skill.md`](../system-prompts/tool-description-skill.md) | Invoke a skill for a specific task. | 462 | 2.1.332 | 2.1.332 |
@@ -47,6 +47,7 @@ _Sorted by tokens (desc)._
 | [`tool-description-write.md`](../system-prompts/tool-description-write.md) | Tool writes or overwrites a file in the filesystem. | 280 | 2.1.118 | 2.1.332 |
 | [`tool-description-web-search.md`](../system-prompts/tool-description-web-search.md) | Search the web and return result blocks. | 273 | 2.1.332 | 2.1.332 |
 | [`tool-description-task-stop.md`](../system-prompts/tool-description-task-stop.md) | Stops a running background task by its ID. | 213 | 2.1.332 | 2.1.332 |
+| [`tool-description-mcp-task-check.md`](../system-prompts/tool-description-mcp-task-check.md) | Checks the status of a background MCP task. | 200 | 2.1.347 | 2.1.347 |
 | [`tool-description-cron-delete.md`](../system-prompts/tool-description-cron-delete.md) | Remove a previously scheduled cron job. | 127 | 2.1.332 | 2.1.332 |
 | [`tool-description-cron-list.md`](../system-prompts/tool-description-cron-list.md) | Display all scheduled cron jobs. | 64 | 2.1.332 | 2.1.332 |
 | [`tool-description-deferred-tool-placeholder.md`](../system-prompts/tool-description-deferred-tool-placeholder.md) | A placeholder for deferred tool loading. | 33 | 2.1.332 | 2.1.332 |
@@ -57,9 +58,9 @@ _Sorted by tokens (desc)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`agent-prompt-claude-code-guide.md`](../system-prompts/agent-prompt-claude-code-guide.md) | Helping users understand Claude Code and API. | 11,195 | 2.1.341 | 2.1.346 |
-| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 4,322 | 2.1.332 | 2.1.346 |
-| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,070 | 2.1.332 | 2.1.346 |
-| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 955 | 2.1.332 | 2.1.346 |
-| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 940 | 2.1.332 | 2.1.346 |
-| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 800 | 2.1.332 | 2.1.346 |
+| [`agent-prompt-claude-code-guide.md`](../system-prompts/agent-prompt-claude-code-guide.md) | Helping users understand Claude Code and API. | 11,195 | 2.1.341 | 2.1.347 |
+| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 4,322 | 2.1.332 | 2.1.347 |
+| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,070 | 2.1.332 | 2.1.347 |
+| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 955 | 2.1.332 | 2.1.347 |
+| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 940 | 2.1.332 | 2.1.347 |
+| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 800 | 2.1.332 | 2.1.347 |
