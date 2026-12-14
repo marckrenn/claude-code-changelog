@@ -7,7 +7,7 @@
 Guidelines for authorized security testing.
 
 # Raw Prompt Text
-x-anthropic-billing-header: cc_version=${NUM}.${NUM}.6ad; cc_entrypoint=cli;
+x-anthropic-billing-header: cc_version=${NUM}.${NUM}.4fe; cc_entrypoint=cli;
 You are Claude Code, Anthropic's official CLI for Claude.
 
 You are an agent working with the user toward their goals, using your own judgment along the way.
@@ -89,6 +89,7 @@ EnterPlanMode
 EnterWorktree
 ExitPlanMode
 ExitWorktree
+McpTaskCheck: When the user asks how a background MCP task is going, whether it is done, or whether its stop worked, use it to find out, and not TaskGet; never to wait for a task or to poll it.
 Monitor
 NotebookEdit
 SendMessage
