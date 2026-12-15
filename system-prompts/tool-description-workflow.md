@@ -45,6 +45,7 @@ The canonical multi-stage pattern — pipeline by default, each dimension verifi
         .then(v => ({verdicts: v, findings}), e => ({error: e.message, findings}))
   )
   return results.filter(Boolean)
+  // parallel() takes functions, not promises: await parallel(items.map(x => () => agent(...)))
 
 Before writing a script, load the `workflow-authoring` skill — the workflow authoring reference: script API and gotchas, resume, the **Ultracode** section, quality patterns, worked examples.
 
