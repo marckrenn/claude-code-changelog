@@ -1,19 +1,19 @@
-# Prompt Stats 2.1.348
+# Prompt Stats 2.1.349
 
 | Kind | Prompt | Chars | Tokens | Init | Last edit |
 |---|---|---:|---:|---|---|
-| agent | [Claude](../system-prompts/agent-prompt-claude.md) | 3858 | 1241 | 2.1.332 | 2.1.348 |
-| agent | [Claude Code Guide](../system-prompts/agent-prompt-claude-code-guide.md) | 29809 | 11256 | 2.1.341 | 2.1.348 |
-| agent | [Explore](../system-prompts/agent-prompt-explore.md) | 3969 | 1367 | 2.1.332 | 2.1.348 |
-| agent | [General Purpose](../system-prompts/agent-prompt-general-purpose.md) | 3459 | 1112 | 2.1.332 | 2.1.348 |
-| agent | [Plan](../system-prompts/agent-prompt-plan.md) | 4329 | 1534 | 2.1.332 | 2.1.348 |
-| agent | [Statusline Setup](../system-prompts/agent-prompt-statusline-setup.md) | 15336 | 5738 | 2.1.332 | 2.1.348 |
-| system | [Compaction](../system-prompts/system-prompt-compaction.md) | 5747 | 1931 | 2.1.341 | 2.1.348 |
-| system | [Main](../system-prompts/system-prompt-main.md) | 18749 | 6631 | 2.1.332 | 2.1.348 |
+| agent | [Claude](../system-prompts/agent-prompt-claude.md) | 3858 | 1240 | 2.1.332 | 2.1.349 |
+| agent | [Claude Code Guide](../system-prompts/agent-prompt-claude-code-guide.md) | 29900 | 11289 | 2.1.341 | 2.1.349 |
+| agent | [Explore](../system-prompts/agent-prompt-explore.md) | 3969 | 1366 | 2.1.332 | 2.1.349 |
+| agent | [General Purpose](../system-prompts/agent-prompt-general-purpose.md) | 3459 | 1111 | 2.1.332 | 2.1.349 |
+| agent | [Plan](../system-prompts/agent-prompt-plan.md) | 4329 | 1533 | 2.1.332 | 2.1.349 |
+| agent | [Statusline Setup](../system-prompts/agent-prompt-statusline-setup.md) | 15336 | 5737 | 2.1.332 | 2.1.349 |
+| system | [Compaction](../system-prompts/system-prompt-compaction.md) | 5747 | 1931 | 2.1.341 | 2.1.349 |
+| system | [Main](../system-prompts/system-prompt-main.md) | 18745 | 6628 | 2.1.332 | 2.1.349 |
 | system | [Session Title](../system-prompts/system-prompt-session-title.md) | 3566 | 1070 | 2.1.341 | 2.1.346 |
 | tool | [Agent](../system-prompts/tool-description-agent.md) | 5095 | 1664 | 2.1.332 | 2.1.341 |
 | tool | [Ask User Question](../system-prompts/tool-description-ask-user-question.md) | 5347 | 1682 | 2.1.341 | 2.1.341 |
-| tool | [Bash](../system-prompts/tool-description-bash.md) | 3479 | 1250 | 2.1.332 | 2.1.346 |
+| tool | [Bash](../system-prompts/tool-description-bash.md) | 3480 | 1249 | 2.1.332 | 2.1.349 |
 | tool | [Cron Create](../system-prompts/tool-description-cron-create.md) | 5252 | 2128 | 2.1.332 | 2.1.332 |
 | tool | [Cron Delete](../system-prompts/tool-description-cron-delete.md) | 384 | 162 | 2.1.332 | 2.1.332 |
 | tool | [Cron List](../system-prompts/tool-description-cron-list.md) | 194 | 87 | 2.1.332 | 2.1.332 |
