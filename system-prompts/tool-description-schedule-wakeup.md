@@ -5,7 +5,7 @@
 
 ## Summary
 
-Tool schedules when to resume work dynamically.
+Schedules dynamic resumption of work tasks.
 
 ## Placeholder Hints (source-backed)
 
@@ -13,8 +13,6 @@ Tool schedules when to resume work dynamically.
 | --- | --- | --- |
 | `EXPR_1` | None | None |
 | `EXPR_2` | None | None |
-| `EXPR_3` | None | None |
-| `EXPR_4` | None | None |
 
 # Raw Prompt Text
 Schedule when to resume work in ${PATH} dynamic mode — the user invoked ${PATH} without an interval, asking you to self-pace iterations of a specific task.
@@ -57,7 +55,7 @@ One short sentence on what you chose and why. Goes to telemetry and is shown bac
       "type": "string"
     },
     "prompt": {
-      "description": "The ${PATH} input to fire on wake-up. Pass the same ${PATH} input verbatim each turn so the next firing re-enters the skill and continues the loop. For autonomous ${PATH} (no user prompt), pass the literal sentinel `${EXPR_3}` instead (the dynamic-pacing variant, not the CronCreate-mode `${EXPR_4}`). Required unless `stop` is true.",
+      "description": "The ${PATH} input to fire on wake-up, exactly as ${PATH}'s instructions or the latest loop reminder gives it. Required unless `stop` is true.",
       "type": "string"
     },
     "stop": {
