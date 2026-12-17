@@ -11,7 +11,7 @@ Tool reads a file from the local filesystem.
 Reads a file from the local filesystem.
 
 - `file_path` must be an absolute path.
-- Reads up to ${NUM} lines by default.
+- By default, returns up to ${NUM},${NUM} tokens a call, however many lines that is. A longer file comes as its first page, or as an error that says how to read it.
 - When you already know which part of the file you need, only read that part. This can be important for larger files.
 - Results are returned using cat -n format, with line numbers starting at ${NUM}
 - Reads images (PNG, JPG, …) and presents them visually. Reads PDFs via the `pages` parameter (e.g. "${NUM}-${NUM}", max ${NUM} pages${PATH}; not needed up to ${NUM} pages). Reads Jupyter notebooks (.ipynb) as cells with outputs.
