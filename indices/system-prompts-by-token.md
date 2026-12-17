@@ -14,8 +14,8 @@ _Sorted by tokens (desc)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Guidelines for authorized security testing. | 6,632 | 2.1.332 | 2.1.351 |
-| [`system-prompt-compaction.md`](../system-prompts/system-prompt-compaction.md) | Creating a detailed summary of the conversation. | 1,931 | 2.1.341 | 2.1.351 |
+| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Assists users with security testing and goals. | 6,768 | 2.1.332 | 2.1.352 |
+| [`system-prompt-compaction.md`](../system-prompts/system-prompt-compaction.md) | Creating a detailed summary of the conversation. | 1,931 | 2.1.341 | 2.1.352 |
 | [`system-prompt-session-title.md`](../system-prompts/system-prompt-session-title.md) | Naming a coding session for easy identification. | 1,070 | 2.1.341 | 2.1.346 |
 
 ## Tool prompts (27)
@@ -28,16 +28,16 @@ _Sorted by tokens (desc)._
 | [`tool-description-send-message.md`](../system-prompts/tool-description-send-message.md) | Send a message to another agent. | 2,139 | 2.1.332 | 2.1.332 |
 | [`tool-description-cron-create.md`](../system-prompts/tool-description-cron-create.md) | Schedule a prompt for future execution. | 2,128 | 2.1.332 | 2.1.332 |
 | [`tool-description-workflow.md`](../system-prompts/tool-description-workflow.md) | Execute a workflow script that orchestrates subagents. | 2,096 | 2.1.332 | 2.1.348 |
-| [`tool-description-schedule-wakeup.md`](../system-prompts/tool-description-schedule-wakeup.md) | Tool schedules when to resume work dynamically. | 1,880 | 2.1.332 | 2.1.332 |
+| [`tool-description-schedule-wakeup.md`](../system-prompts/tool-description-schedule-wakeup.md) | Schedules dynamic resumption of work tasks. | 1,794 | 2.1.332 | 2.1.352 |
 | [`tool-description-ask-user-question.md`](../system-prompts/tool-description-ask-user-question.md) | Clarifying user decisions when blocked. | 1,682 | 2.1.341 | 2.1.341 |
 | [`tool-description-agent.md`](../system-prompts/tool-description-agent.md) | Create a new agent for handling complex tasks. | 1,664 | 2.1.332 | 2.1.341 |
 | [`tool-description-enter-worktree.md`](../system-prompts/tool-description-enter-worktree.md) | Create an isolated git worktree. | 1,330 | 2.1.332 | 2.1.332 |
 | [`tool-description-bash.md`](../system-prompts/tool-description-bash.md) | Executing bash commands and returning output. | 1,249 | 2.1.332 | 2.1.349 |
-| [`tool-description-report-findings.md`](../system-prompts/tool-description-report-findings.md) | Report code-review findings as a typed list. | 1,082 | 2.1.332 | 2.1.332 |
+| [`tool-description-report-findings.md`](../system-prompts/tool-description-report-findings.md) | Report code-review findings as a typed list. | 1,123 | 2.1.332 | 2.1.352 |
 | [`tool-description-exit-worktree.md`](../system-prompts/tool-description-exit-worktree.md) | Exit a worktree session and return to the original directory. | 1,006 | 2.1.332 | 2.1.346 |
 | [`tool-description-enter-plan-mode.md`](../system-prompts/tool-description-enter-plan-mode.md) | Transitions to plan mode for user input. | 956 | 2.1.341 | 2.1.346 |
 | [`tool-description-exit-plan-mode.md`](../system-prompts/tool-description-exit-plan-mode.md) | Ready for user approval of the plan. | 872 | 2.1.341 | 2.1.346 |
-| [`tool-description-read.md`](../system-prompts/tool-description-read.md) | Tool reads a file from the local filesystem. | 827 | 2.1.332 | 2.1.347 |
+| [`tool-description-read.md`](../system-prompts/tool-description-read.md) | Tool reads a file from the local filesystem. | 867 | 2.1.332 | 2.1.352 |
 | [`tool-description-list-agents.md`](../system-prompts/tool-description-list-agents.md) | List agents available for messaging. | 658 | 2.1.332 | 2.1.332 |
 | [`tool-description-notebook-edit.md`](../system-prompts/tool-description-notebook-edit.md) | Modify a cell in a Jupyter notebook. | 655 | 2.1.332 | 2.1.332 |
 | [`tool-description-skill.md`](../system-prompts/tool-description-skill.md) | Invoke a skill for a specific task. | 617 | 2.1.332 | 2.1.332 |
@@ -58,9 +58,9 @@ _Sorted by tokens (desc)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`agent-prompt-claude-code-guide.md`](../system-prompts/agent-prompt-claude-code-guide.md) | Helping users understand Claude Code and API. | 11,290 | 2.1.341 | 2.1.351 |
-| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 5,738 | 2.1.332 | 2.1.351 |
-| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,534 | 2.1.332 | 2.1.351 |
-| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 1,367 | 2.1.332 | 2.1.351 |
-| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 1,241 | 2.1.332 | 2.1.351 |
-| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 1,112 | 2.1.332 | 2.1.351 |
+| [`agent-prompt-claude-code-guide.md`](../system-prompts/agent-prompt-claude-code-guide.md) | Helping users understand Claude Code and API. | 11,315 | 2.1.341 | 2.1.352 |
+| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 5,737 | 2.1.332 | 2.1.352 |
+| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,533 | 2.1.332 | 2.1.352 |
+| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 1,366 | 2.1.332 | 2.1.352 |
+| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 1,240 | 2.1.332 | 2.1.352 |
+| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 1,111 | 2.1.332 | 2.1.352 |
