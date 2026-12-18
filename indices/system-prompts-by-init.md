@@ -14,9 +14,9 @@ _Sorted by init (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`system-prompt-compaction.md`](../system-prompts/system-prompt-compaction.md) | Creating a detailed summary of the conversation. | 1,931 | 2.1.341 | 2.1.352 |
+| [`system-prompt-compaction.md`](../system-prompts/system-prompt-compaction.md) | Creating a detailed summary of the conversation. | 1,931 | 2.1.341 | 2.1.353 |
 | [`system-prompt-session-title.md`](../system-prompts/system-prompt-session-title.md) | Naming a coding session for easy identification. | 1,070 | 2.1.341 | 2.1.346 |
-| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Assists users with security testing and goals. | 6,768 | 2.1.332 | 2.1.352 |
+| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Assists users with security testing and goals. | 6,791 | 2.1.332 | 2.1.353 |
 
 ## Tool prompts (27)
 
@@ -58,9 +58,9 @@ _Sorted by init (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`agent-prompt-claude-code-guide.md`](../system-prompts/agent-prompt-claude-code-guide.md) | Helping users understand Claude Code and API. | 11,315 | 2.1.341 | 2.1.352 |
-| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 5,737 | 2.1.332 | 2.1.352 |
-| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,533 | 2.1.332 | 2.1.352 |
-| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 1,366 | 2.1.332 | 2.1.352 |
-| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 1,240 | 2.1.332 | 2.1.352 |
-| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 1,111 | 2.1.332 | 2.1.352 |
+| [`agent-prompt-claude-code-guide.md`](../system-prompts/agent-prompt-claude-code-guide.md) | Helping users understand Claude Code and API. | 11,619 | 2.1.341 | 2.1.353 |
+| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 5,734 | 2.1.332 | 2.1.353 |
+| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,530 | 2.1.332 | 2.1.353 |
+| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 1,363 | 2.1.332 | 2.1.353 |
+| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 1,237 | 2.1.332 | 2.1.353 |
+| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 1,108 | 2.1.332 | 2.1.353 |
