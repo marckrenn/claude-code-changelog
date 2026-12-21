@@ -14,9 +14,9 @@ _Sorted by init (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`system-prompt-compaction.md`](../system-prompts/system-prompt-compaction.md) | Creating a detailed summary of the conversation. | 1,931 | 2.1.341 | 2.1.353 |
+| [`system-prompt-compaction.md`](../system-prompts/system-prompt-compaction.md) | Creating a detailed summary of the conversation. | 1,931 | 2.1.341 | 2.1.354 |
 | [`system-prompt-session-title.md`](../system-prompts/system-prompt-session-title.md) | Naming a coding session for easy identification. | 1,070 | 2.1.341 | 2.1.346 |
-| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Assists users with security testing and goals. | 6,791 | 2.1.332 | 2.1.353 |
+| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Guides users in authorized security testing. | 6,800 | 2.1.332 | 2.1.354 |
 
 ## Tool prompts (27)
 
@@ -28,7 +28,7 @@ _Sorted by init (newest first)._
 | [`tool-description-ask-user-question.md`](../system-prompts/tool-description-ask-user-question.md) | Clarifying user decisions when blocked. | 1,682 | 2.1.341 | 2.1.341 |
 | [`tool-description-enter-plan-mode.md`](../system-prompts/tool-description-enter-plan-mode.md) | Transitions to plan mode for user input. | 956 | 2.1.341 | 2.1.346 |
 | [`tool-description-exit-plan-mode.md`](../system-prompts/tool-description-exit-plan-mode.md) | Ready for user approval of the plan. | 872 | 2.1.341 | 2.1.346 |
-| [`tool-description-monitor.md`](../system-prompts/tool-description-monitor.md) | Stream events from a long-running script. | 2,921 | 2.1.332 | 2.1.341 |
+| [`tool-description-monitor.md`](../system-prompts/tool-description-monitor.md) | Stream events from a long-running script. | 2,908 | 2.1.332 | 2.1.354 |
 | [`tool-description-send-message.md`](../system-prompts/tool-description-send-message.md) | Send a message to another agent. | 2,139 | 2.1.332 | 2.1.332 |
 | [`tool-description-cron-create.md`](../system-prompts/tool-description-cron-create.md) | Schedule a prompt for future execution. | 2,128 | 2.1.332 | 2.1.332 |
 | [`tool-description-workflow.md`](../system-prompts/tool-description-workflow.md) | Execute a workflow script that orchestrates subagents. | 2,096 | 2.1.332 | 2.1.348 |
@@ -58,9 +58,9 @@ _Sorted by init (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`agent-prompt-claude-code-guide.md`](../system-prompts/agent-prompt-claude-code-guide.md) | Helping users understand Claude Code and API. | 11,619 | 2.1.341 | 2.1.353 |
-| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 5,734 | 2.1.332 | 2.1.353 |
-| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,530 | 2.1.332 | 2.1.353 |
-| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 1,363 | 2.1.332 | 2.1.353 |
-| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 1,237 | 2.1.332 | 2.1.353 |
-| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 1,108 | 2.1.332 | 2.1.353 |
+| [`agent-prompt-claude-code-guide.md`](../system-prompts/agent-prompt-claude-code-guide.md) | Helping users understand Claude Code and API. | 11,622 | 2.1.341 | 2.1.354 |
+| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 5,737 | 2.1.332 | 2.1.354 |
+| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,533 | 2.1.332 | 2.1.354 |
+| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 1,366 | 2.1.332 | 2.1.354 |
+| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 1,240 | 2.1.332 | 2.1.354 |
+| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 1,111 | 2.1.332 | 2.1.354 |

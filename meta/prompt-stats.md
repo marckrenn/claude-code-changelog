@@ -1,15 +1,15 @@
-# Prompt Stats 2.1.353
+# Prompt Stats 2.1.354
 
 | Kind | Prompt | Chars | Tokens | Init | Last edit |
 |---|---|---:|---:|---|---|
-| agent | [Claude](../system-prompts/agent-prompt-claude.md) | 3854 | 1237 | 2.1.332 | 2.1.353 |
-| agent | [Claude Code Guide](../system-prompts/agent-prompt-claude-code-guide.md) | 30801 | 11619 | 2.1.341 | 2.1.353 |
-| agent | [Explore](../system-prompts/agent-prompt-explore.md) | 3965 | 1363 | 2.1.332 | 2.1.353 |
-| agent | [General Purpose](../system-prompts/agent-prompt-general-purpose.md) | 3455 | 1108 | 2.1.332 | 2.1.353 |
-| agent | [Plan](../system-prompts/agent-prompt-plan.md) | 4325 | 1530 | 2.1.332 | 2.1.353 |
-| agent | [Statusline Setup](../system-prompts/agent-prompt-statusline-setup.md) | 15332 | 5734 | 2.1.332 | 2.1.353 |
-| system | [Compaction](../system-prompts/system-prompt-compaction.md) | 5747 | 1931 | 2.1.341 | 2.1.353 |
-| system | [Main](../system-prompts/system-prompt-main.md) | 19249 | 6791 | 2.1.332 | 2.1.353 |
+| agent | [Claude](../system-prompts/agent-prompt-claude.md) | 3858 | 1240 | 2.1.332 | 2.1.354 |
+| agent | [Claude Code Guide](../system-prompts/agent-prompt-claude-code-guide.md) | 30805 | 11622 | 2.1.341 | 2.1.354 |
+| agent | [Explore](../system-prompts/agent-prompt-explore.md) | 3969 | 1366 | 2.1.332 | 2.1.354 |
+| agent | [General Purpose](../system-prompts/agent-prompt-general-purpose.md) | 3459 | 1111 | 2.1.332 | 2.1.354 |
+| agent | [Plan](../system-prompts/agent-prompt-plan.md) | 4329 | 1533 | 2.1.332 | 2.1.354 |
+| agent | [Statusline Setup](../system-prompts/agent-prompt-statusline-setup.md) | 15336 | 5737 | 2.1.332 | 2.1.354 |
+| system | [Compaction](../system-prompts/system-prompt-compaction.md) | 5747 | 1931 | 2.1.341 | 2.1.354 |
+| system | [Main](../system-prompts/system-prompt-main.md) | 19276 | 6800 | 2.1.332 | 2.1.354 |
 | system | [Session Title](../system-prompts/system-prompt-session-title.md) | 3566 | 1070 | 2.1.341 | 2.1.346 |
 | tool | [Agent](../system-prompts/tool-description-agent.md) | 5095 | 1664 | 2.1.332 | 2.1.341 |
 | tool | [Ask User Question](../system-prompts/tool-description-ask-user-question.md) | 5347 | 1682 | 2.1.341 | 2.1.341 |
@@ -25,7 +25,7 @@
 | tool | [Exit Worktree](../system-prompts/tool-description-exit-worktree.md) | 2997 | 1006 | 2.1.332 | 2.1.346 |
 | tool | [List Agents](../system-prompts/tool-description-list-agents.md) | 2012 | 658 | 2.1.332 | 2.1.332 |
 | tool | [Mcp Task Check](../system-prompts/tool-description-mcp-task-check.md) | 567 | 200 | 2.1.347 | 2.1.347 |
-| tool | [Monitor](../system-prompts/tool-description-monitor.md) | 7768 | 2921 | 2.1.332 | 2.1.341 |
+| tool | [Monitor](../system-prompts/tool-description-monitor.md) | 7740 | 2908 | 2.1.332 | 2.1.354 |
 | tool | [Notebook Edit](../system-prompts/tool-description-notebook-edit.md) | 1770 | 655 | 2.1.332 | 2.1.332 |
 | tool | [Read](../system-prompts/tool-description-read.md) | 2252 | 867 | 2.1.332 | 2.1.352 |
 | tool | [Report Findings](../system-prompts/tool-description-report-findings.md) | 3472 | 1123 | 2.1.332 | 2.1.352 |

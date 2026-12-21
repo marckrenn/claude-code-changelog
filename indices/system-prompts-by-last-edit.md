@@ -14,8 +14,8 @@ _Sorted by last edit (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Assists users with security testing and goals. | 6,791 | 2.1.332 | 2.1.353 |
-| [`system-prompt-compaction.md`](../system-prompts/system-prompt-compaction.md) | Creating a detailed summary of the conversation. | 1,931 | 2.1.341 | 2.1.353 |
+| [`system-prompt-main.md`](../system-prompts/system-prompt-main.md) | Guides users in authorized security testing. | 6,800 | 2.1.332 | 2.1.354 |
+| [`system-prompt-compaction.md`](../system-prompts/system-prompt-compaction.md) | Creating a detailed summary of the conversation. | 1,931 | 2.1.341 | 2.1.354 |
 | [`system-prompt-session-title.md`](../system-prompts/system-prompt-session-title.md) | Naming a coding session for easy identification. | 1,070 | 2.1.341 | 2.1.346 |
 
 ## Tool prompts (27)
@@ -24,6 +24,7 @@ _Sorted by last edit (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
+| [`tool-description-monitor.md`](../system-prompts/tool-description-monitor.md) | Stream events from a long-running script. | 2,908 | 2.1.332 | 2.1.354 |
 | [`tool-description-schedule-wakeup.md`](../system-prompts/tool-description-schedule-wakeup.md) | Schedules dynamic resumption of work tasks. | 1,794 | 2.1.332 | 2.1.352 |
 | [`tool-description-report-findings.md`](../system-prompts/tool-description-report-findings.md) | Report code-review findings as a typed list. | 1,123 | 2.1.332 | 2.1.352 |
 | [`tool-description-read.md`](../system-prompts/tool-description-read.md) | Tool reads a file from the local filesystem. | 867 | 2.1.332 | 2.1.352 |
@@ -33,7 +34,6 @@ _Sorted by last edit (newest first)._
 | [`tool-description-exit-worktree.md`](../system-prompts/tool-description-exit-worktree.md) | Exit a worktree session and return to the original directory. | 1,006 | 2.1.332 | 2.1.346 |
 | [`tool-description-enter-plan-mode.md`](../system-prompts/tool-description-enter-plan-mode.md) | Transitions to plan mode for user input. | 956 | 2.1.341 | 2.1.346 |
 | [`tool-description-exit-plan-mode.md`](../system-prompts/tool-description-exit-plan-mode.md) | Ready for user approval of the plan. | 872 | 2.1.341 | 2.1.346 |
-| [`tool-description-monitor.md`](../system-prompts/tool-description-monitor.md) | Stream events from a long-running script. | 2,921 | 2.1.332 | 2.1.341 |
 | [`tool-description-ask-user-question.md`](../system-prompts/tool-description-ask-user-question.md) | Clarifying user decisions when blocked. | 1,682 | 2.1.341 | 2.1.341 |
 | [`tool-description-agent.md`](../system-prompts/tool-description-agent.md) | Create a new agent for handling complex tasks. | 1,664 | 2.1.332 | 2.1.341 |
 | [`tool-description-send-message.md`](../system-prompts/tool-description-send-message.md) | Send a message to another agent. | 2,139 | 2.1.332 | 2.1.332 |
@@ -58,9 +58,9 @@ _Sorted by last edit (newest first)._
 
 | File | Summary | Tokens | Init | Last edit |
 | --- | --- | ---: | --- | --- |
-| [`agent-prompt-claude-code-guide.md`](../system-prompts/agent-prompt-claude-code-guide.md) | Helping users understand Claude Code and API. | 11,619 | 2.1.341 | 2.1.353 |
-| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 5,734 | 2.1.332 | 2.1.353 |
-| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,530 | 2.1.332 | 2.1.353 |
-| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 1,363 | 2.1.332 | 2.1.353 |
-| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 1,237 | 2.1.332 | 2.1.353 |
-| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 1,108 | 2.1.332 | 2.1.353 |
+| [`agent-prompt-claude-code-guide.md`](../system-prompts/agent-prompt-claude-code-guide.md) | Helping users understand Claude Code and API. | 11,622 | 2.1.341 | 2.1.354 |
+| [`agent-prompt-statusline-setup.md`](../system-prompts/agent-prompt-statusline-setup.md) | Creates or updates the statusLine command in settings. | 5,737 | 2.1.332 | 2.1.354 |
+| [`agent-prompt-plan.md`](../system-prompts/agent-prompt-plan.md) | Agent explores codebase for implementation planning. | 1,533 | 2.1.332 | 2.1.354 |
+| [`agent-prompt-explore.md`](../system-prompts/agent-prompt-explore.md) | Agent specializes in read-only file exploration. | 1,366 | 2.1.332 | 2.1.354 |
+| [`agent-prompt-claude.md`](../system-prompts/agent-prompt-claude.md) | Agent communicates in a read-only mode. | 1,240 | 2.1.332 | 2.1.354 |
+| [`agent-prompt-general-purpose.md`](../system-prompts/agent-prompt-general-purpose.md) | Agent completes user tasks with concise reporting. | 1,111 | 2.1.332 | 2.1.354 |

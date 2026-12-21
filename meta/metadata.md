@@ -7,13 +7,13 @@
 
 ## Bundle
 
-- Entry bytes: 29751594 bytes
-- Entry lines: 2201701
+- Entry bytes: 29912755 bytes
+- Entry lines: 2213003
 
 ## Inventory
 
 - File count: 4
-- Size bytes: 324371706
+- Size bytes: 326362362
 
 ### Extension Counts
 
@@ -33,17 +33,17 @@ _None detected_
 
 ## Snapshot Scan Provenance
 
-- Snapshot generated at: 2026-12-18 20:49:50 UTC
+- Snapshot generated at: 2026-12-21 19:41:20 UTC
 - Node runtime: `v24.22.1`
-- Config hash: `ed2bc3c4dfb97001736747f4c128a8ffbf5de65fecb076c0d7020bf14d662de2`
+- Config hash: `a5782228a7ee62723f1592340e2a518669b8dc94905168cc11fa40ebec87fb89`
 
 ## Prompt Token Distribution
 
-- Total prompt tokens: 58,754
-- Token p95 / p99: 5,734 / 6,791
+- Total prompt tokens: 58,768
+- Token p95 / p99: 5,737 / 6,800
 
 ### By Kind
 
-- `tool`: 26,371 tokens (44.9%)
-- `agent`: 22,591 tokens (38.5%)
-- `system`: 9,792 tokens (16.7%)
+- `tool`: 26,358 tokens (44.9%)
+- `agent`: 22,609 tokens (38.5%)
+- `system`: 9,801 tokens (16.7%)
