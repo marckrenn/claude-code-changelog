@@ -37,11 +37,11 @@ Your script's stdout is the event stream. Each line becomes a notification. Exit
   # Per-occurrence with a natural end: emit each CI check as it lands, exit when the run completes
   prev=""
   while true; do
-    s=$(gh pr checks ${NUM} --json name,bucket)
-    cur=$(jq -r '.[] | select(.bucket!="pending") | "\(.name): \(.bucket)"' <<<"$s" | sort)
+    s=$(gh pr checks ${NUM} --json name,bucket --jq '.[] | "\(.name): \(.bucket)"' | sort)
+    cur=$(grep -v ': pending$' <<<"$s")
     comm -${NUM} <(echo "$prev") <(echo "$cur")
     prev=$cur
-    jq -e 'all(.bucket!="pending")' <<<"$s" >${PATH} && break
+    [ -n "$s" ] && [ "$s" = "$cur" ] && break
     sleep ${NUM}
   done
 
