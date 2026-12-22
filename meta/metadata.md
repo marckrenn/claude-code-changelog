@@ -7,8 +7,8 @@
 
 ## Bundle
 
-- Entry bytes: 29912755 bytes
-- Entry lines: 2213003
+- Entry bytes: 29914663 bytes
+- Entry lines: 2213417
 
 ## Inventory
 
@@ -33,17 +33,17 @@ _None detected_
 
 ## Snapshot Scan Provenance
 
-- Snapshot generated at: 2026-12-21 19:41:20 UTC
+- Snapshot generated at: 2026-12-22 06:09:56 UTC
 - Node runtime: `v24.22.1`
-- Config hash: `a5782228a7ee62723f1592340e2a518669b8dc94905168cc11fa40ebec87fb89`
+- Config hash: `fe60aa09c5c5a0304526a83082f71eb5c619fd1fafe402840d7eb136ac84af22`
 
 ## Prompt Token Distribution
 
-- Total prompt tokens: 58,768
-- Token p95 / p99: 5,737 / 6,800
+- Total prompt tokens: 58,751
+- Token p95 / p99: 5,734 / 6,801
 
 ### By Kind
 
 - `tool`: 26,358 tokens (44.9%)
-- `agent`: 22,609 tokens (38.5%)
-- `system`: 9,801 tokens (16.7%)
+- `agent`: 22,591 tokens (38.5%)
+- `system`: 9,802 tokens (16.7%)
