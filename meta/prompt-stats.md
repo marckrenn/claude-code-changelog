@@ -1,15 +1,15 @@
-# Prompt Stats 2.1.357
+# Prompt Stats 2.1.358
 
 | Kind | Prompt | Chars | Tokens | Init | Last edit |
 |---|---|---:|---:|---|---|
-| agent | [Claude](../system-prompts/agent-prompt-claude.md) | 3858 | 1241 | 2.1.332 | 2.1.357 |
-| agent | [Claude Code Guide](../system-prompts/agent-prompt-claude-code-guide.md) | 30805 | 11623 | 2.1.341 | 2.1.357 |
-| agent | [Explore](../system-prompts/agent-prompt-explore.md) | 3969 | 1367 | 2.1.332 | 2.1.357 |
-| agent | [General Purpose](../system-prompts/agent-prompt-general-purpose.md) | 3459 | 1112 | 2.1.332 | 2.1.357 |
-| agent | [Plan](../system-prompts/agent-prompt-plan.md) | 4329 | 1534 | 2.1.332 | 2.1.357 |
-| agent | [Statusline Setup](../system-prompts/agent-prompt-statusline-setup.md) | 15336 | 5738 | 2.1.332 | 2.1.357 |
-| system | [Compaction](../system-prompts/system-prompt-compaction.md) | 5747 | 1931 | 2.1.341 | 2.1.357 |
-| system | [Main](../system-prompts/system-prompt-main.md) | 19276 | 6800 | 2.1.332 | 2.1.357 |
+| agent | [Claude](../system-prompts/agent-prompt-claude.md) | 3858 | 1241 | 2.1.332 | 2.1.358 |
+| agent | [Claude Code Guide](../system-prompts/agent-prompt-claude-code-guide.md) | 30805 | 11623 | 2.1.341 | 2.1.358 |
+| agent | [Explore](../system-prompts/agent-prompt-explore.md) | 3969 | 1367 | 2.1.332 | 2.1.358 |
+| agent | [General Purpose](../system-prompts/agent-prompt-general-purpose.md) | 3459 | 1112 | 2.1.332 | 2.1.358 |
+| agent | [Plan](../system-prompts/agent-prompt-plan.md) | 4329 | 1534 | 2.1.332 | 2.1.358 |
+| agent | [Statusline Setup](../system-prompts/agent-prompt-statusline-setup.md) | 15336 | 5738 | 2.1.332 | 2.1.358 |
+| system | [Compaction](../system-prompts/system-prompt-compaction.md) | 5747 | 1931 | 2.1.341 | 2.1.358 |
+| system | [Main](../system-prompts/system-prompt-main.md) | 19272 | 6797 | 2.1.332 | 2.1.358 |
 | system | [Session Title](../system-prompts/system-prompt-session-title.md) | 3566 | 1070 | 2.1.341 | 2.1.346 |
 | tool | [Agent](../system-prompts/tool-description-agent.md) | 5095 | 1664 | 2.1.332 | 2.1.341 |
 | tool | [Ask User Question](../system-prompts/tool-description-ask-user-question.md) | 5347 | 1682 | 2.1.341 | 2.1.341 |
